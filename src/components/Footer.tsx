@@ -1,5 +1,7 @@
+import { MouseEvent } from 'react';
 import { KATAKSH_LOGO_URL } from '../data/roadmapsData';
 import { AppView, DomainSubTab, RoadmapMode } from '../types/cyber';
+import { getViewHref } from '../utils/navigation';
 import { ResilientImage } from './ResilientImage';
 
 interface FooterProps {
@@ -7,6 +9,17 @@ interface FooterProps {
 }
 
 export function Footer({ onNavigate }: FooterProps) {
+  const handleLink = (
+    e: MouseEvent<HTMLAnchorElement>,
+    view: AppView,
+    opts?: { domainSubTab?: DomainSubTab; roadmapMode?: RoadmapMode }
+  ) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      onNavigate(view, opts);
+    }
+  };
+
   return (
     <footer className="border-t border-outline-variant/20 bg-surface-container-lowest">
       {/* Live DEFCON Status Strip */}
@@ -72,40 +85,40 @@ export function Footer({ onNavigate }: FooterProps) {
             </h4>
             <ul className="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('roadmaps', { roadmapMode: 'elite' })}
+                <a
+                  href={getViewHref('roadmaps', { roadmapMode: 'elite' })}
+                  onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'elite' })}
                   className="transition-colors hover:text-primary"
                 >
                   Mastery Track (L1–L3)
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('roadmaps', { roadmapMode: 'beginner' })}
+                <a
+                  href={getViewHref('roadmaps', { roadmapMode: 'beginner' })}
+                  onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'beginner' })}
                   className="transition-colors hover:text-primary"
                 >
                   Zero-to-First-Job Path
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('roadmaps', { roadmapMode: 'guide' })}
+                <a
+                  href={getViewHref('roadmaps', { roadmapMode: 'guide' })}
+                  onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'guide' })}
                   className="transition-colors hover:text-primary"
                 >
                   Beginner&apos;s Guide &amp; FAQ
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('mind-map')}
+                <a
+                  href={getViewHref('mind-map')}
+                  onClick={(e) => handleLink(e, 'mind-map')}
                   className="transition-colors hover:text-primary"
                 >
                   20-Role Taxonomy Map
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -117,40 +130,40 @@ export function Footer({ onNavigate }: FooterProps) {
             </h4>
             <ul className="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('domains', { domainSubTab: 'red-team' })}
+                <a
+                  href={getViewHref('domains', { domainSubTab: 'red-team' })}
+                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'red-team' })}
                   className="transition-colors hover:text-error"
                 >
                   Red Team Operations
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('domains', { domainSubTab: 'blue-team' })}
+                <a
+                  href={getViewHref('domains', { domainSubTab: 'blue-team' })}
+                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'blue-team' })}
                   className="transition-colors hover:text-primary"
                 >
                   Blue Team &amp; SOC Defense
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('domains', { domainSubTab: 'dfir' })}
+                <a
+                  href={getViewHref('domains', { domainSubTab: 'dfir' })}
+                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'dfir' })}
                   className="transition-colors hover:text-secondary-fixed"
                 >
                   DFIR &amp; Forensic Lab
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('domains', { domainSubTab: 'grc' })}
+                <a
+                  href={getViewHref('domains', { domainSubTab: 'grc' })}
+                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'grc' })}
                   className="transition-colors hover:text-tertiary-container"
                 >
                   GRC &amp; Risk Matrix
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -162,40 +175,40 @@ export function Footer({ onNavigate }: FooterProps) {
             </h4>
             <ul className="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('cyber-range')}
+                <a
+                  href={getViewHref('cyber-range')}
+                  onClick={(e) => handleLink(e, 'cyber-range')}
                   className="transition-colors hover:text-primary"
                 >
                   Virtual Cyber Range
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('vault')}
+                <a
+                  href={getViewHref('vault')}
+                  onClick={(e) => handleLink(e, 'vault')}
                   className="transition-colors hover:text-primary"
                 >
                   KEI™ Resource Vault
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('domains', { domainSubTab: 'overview' })}
+                <a
+                  href={getViewHref('domains', { domainSubTab: 'overview' })}
+                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'overview' })}
                   className="transition-colors hover:text-primary"
                 >
                   Domain Deep-Dive Matrix
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  type="button"
-                  onClick={() => onNavigate('hub')}
+                <a
+                  href={getViewHref('hub')}
+                  onClick={(e) => handleLink(e, 'hub')}
                   className="transition-colors hover:text-primary"
                 >
                   Command Center Overview
-                </button>
+                </a>
               </li>
             </ul>
           </div>

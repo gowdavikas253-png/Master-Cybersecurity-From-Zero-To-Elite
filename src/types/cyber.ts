@@ -92,6 +92,10 @@ export interface VaultResource {
   types: Exclude<ResourceFilter, 'all'>[];
   votes: number;
   ctaLabel: string;
+  externalUrl: string;
+  duration: string;
+  prerequisites: string;
+  syllabusModules: string[];
   targetView?: AppView;
 }
 

@@ -1,7 +1,7 @@
 import { BeginnerNodeDetail, CareerTrackId, BeginnerTrackId, EliteNodeDetail } from '../types/cyber';
 
 export const KATAKSH_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E';
+  '/src/assets/images/kataksh_emblem_logo_1795945709121.jpg';
 
 export const ELITE_TRACKS: { id: CareerTrackId; label: string; icon: string }[] = [
   { id: 'beginner', label: 'Complete Beginner', icon: 'school' },

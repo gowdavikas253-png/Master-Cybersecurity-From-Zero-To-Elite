@@ -136,7 +136,7 @@ export function MindMapView({ onNavigate, onNotify }: MindMapViewProps) {
             onClick={() => setCompactMode((prev) => !prev)}
             className="flex items-center gap-1.5 rounded-lg border border-outline-variant/40 bg-surface-container px-3.5 py-2 font-label-xs text-label-xs text-on-surface uppercase hover:border-primary-container"
           >
-            <span className="material-symbols-outlined text-[15px]">
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[15px]">
               {compactMode ? 'unfold_more' : 'unfold_less'}
             </span>
             <span>{compactMode ? 'Expanded View' : 'Compact View'}</span>
@@ -194,7 +194,7 @@ export function MindMapView({ onNavigate, onNotify }: MindMapViewProps) {
                         >
                           <div className="flex items-center justify-between gap-2">
                             <div className="flex items-center gap-2">
-                              <span className={`material-symbols-outlined text-[18px] ${dom.accent}`}>
+                              <span aria-hidden="true" className={`material-symbols-outlined select-none text-[18px] ${dom.accent}`}>
                                 {role.icon}
                               </span>
                               <span className="font-label-xs text-label-xs text-outline">
@@ -463,7 +463,7 @@ export function MindMapView({ onNavigate, onNotify }: MindMapViewProps) {
             onClick={handleExportJson}
             className="flex w-full items-center justify-center gap-2 rounded-lg border border-primary-container/40 bg-primary-container/15 px-4 py-2.5 font-label-md text-label-md text-primary-container uppercase hover:bg-primary-container/25"
           >
-            <span className="material-symbols-outlined text-[18px]">download</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">download</span>
             <span>Export 20-Role Taxonomy JSON</span>
           </button>
         </div>

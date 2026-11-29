@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { MouseEvent, useState } from 'react';
 import { CyberShaderCanvas } from '../components/CyberShaderCanvas';
 import { AppView, DomainSubTab, RoadmapMode } from '../types/cyber';
+import { getViewHref } from '../utils/navigation';
 import { soundEngine } from '../utils/soundEngine';
 
 interface HubViewProps {
@@ -24,6 +25,19 @@ const MINI_COMMANDS = [
 
 export function HubView({ onNavigate }: HubViewProps) {
   const [selectedCmdIdx, setSelectedCmdIdx] = useState(0);
+
+  const handleLink = (
+    e: MouseEvent<HTMLAnchorElement>,
+    view: AppView,
+    opts?: { domainSubTab?: DomainSubTab; roadmapMode?: RoadmapMode },
+    playSound = false
+  ) => {
+    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      if (playSound) soundEngine.playCommandExecute();
+      onNavigate(view, opts);
+    }
+  };
 
   return (
     <div className="relative">
@@ -54,38 +68,38 @@ export function HubView({ onNavigate }: HubViewProps) {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-              <button
-                type="button"
-                onClick={() => {
-                  soundEngine.playCommandExecute();
-                  onNavigate('roadmaps', { roadmapMode: 'elite' });
-                }}
+              <a
+                href={getViewHref('roadmaps', { roadmapMode: 'elite' })}
+                onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'elite' }, true)}
                 className="flex items-center gap-2.5 rounded-lg bg-primary-container px-7 py-3.5 font-label-lg text-label-lg font-bold text-on-primary-fixed uppercase shadow-[0_0_28px_rgba(0,243,255,0.35)] transition-all hover:bg-primary-fixed"
               >
-                <span className="material-symbols-outlined text-[20px]">route</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[20px]">
+                  route
+                </span>
                 <span>Explore Career Tracks</span>
-              </button>
+              </a>
 
-              <button
-                type="button"
-                onClick={() => {
-                  soundEngine.playCommandExecute();
-                  onNavigate('cyber-range');
-                }}
+              <a
+                href={getViewHref('cyber-range')}
+                onClick={(e) => handleLink(e, 'cyber-range', undefined, true)}
                 className="flex items-center gap-2.5 rounded-lg border border-secondary-container/50 bg-surface-container-low/85 px-7 py-3.5 font-label-lg text-label-lg font-bold text-secondary-fixed uppercase backdrop-blur-md transition-all hover:border-secondary-container hover:bg-secondary-container/15"
               >
-                <span className="material-symbols-outlined text-[20px]">terminal</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[20px]">
+                  terminal
+                </span>
                 <span>Launch Cyber Range</span>
-              </button>
+              </a>
 
-              <button
-                type="button"
-                onClick={() => onNavigate('roadmaps', { roadmapMode: 'guide' })}
+              <a
+                href={getViewHref('roadmaps', { roadmapMode: 'guide' })}
+                onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'guide' })}
                 className="flex items-center gap-2 rounded-lg border border-outline-variant/40 bg-surface-container-low/80 px-5 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase backdrop-blur-md transition-colors hover:border-primary-container/50 hover:text-primary"
               >
-                <span className="material-symbols-outlined text-[18px]">school</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">
+                  school
+                </span>
                 <span>Total Beginner? Start Here</span>
-              </button>
+              </a>
             </div>
           </div>
 
@@ -99,7 +113,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'account_tree',
                 color: 'text-primary-container',
                 border: 'border-primary-container/25',
-                target: () => onNavigate('mind-map'),
+                view: 'mind-map' as AppView,
               },
               {
                 label: 'INTERACTIVE NODES',
@@ -108,7 +122,8 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'hub',
                 color: 'text-secondary-fixed',
                 border: 'border-secondary-container/25',
-                target: () => onNavigate('roadmaps', { roadmapMode: 'elite' }),
+                view: 'roadmaps' as AppView,
+                opts: { roadmapMode: 'elite' as RoadmapMode },
               },
               {
                 label: 'ISOLATED ENCLAVES',
@@ -117,7 +132,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'dns',
                 color: 'text-tertiary-container',
                 border: 'border-tertiary-container/25',
-                target: () => onNavigate('cyber-range'),
+                view: 'cyber-range' as AppView,
               },
               {
                 label: 'LIVE CVE ALERTS',
@@ -126,18 +141,21 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'warning',
                 color: 'text-error',
                 border: 'border-error/25',
-                target: () => onNavigate('vault'),
+                view: 'vault' as AppView,
               },
             ].map((stat) => (
-              <button
+              <a
                 key={stat.label}
-                type="button"
-                onClick={stat.target}
-                className={`group rounded-xl border ${stat.border} bg-surface-container-low/85 p-5 text-left backdrop-blur-xl transition-all hover:-translate-y-1 hover:bg-surface-container`}
+                href={getViewHref(stat.view, stat.opts)}
+                onClick={(e) => handleLink(e, stat.view, stat.opts)}
+                className={`group block rounded-xl border ${stat.border} bg-surface-container-low/85 p-5 text-left backdrop-blur-xl transition-all hover:-translate-y-1 hover:bg-surface-container`}
               >
                 <div className="flex items-center justify-between">
                   <span className="font-label-xs text-label-xs text-outline">{stat.label}</span>
-                  <span className={`material-symbols-outlined text-[20px] ${stat.color}`}>
+                  <span
+                    aria-hidden="true"
+                    className={`material-symbols-outlined select-none text-[20px] ${stat.color}`}
+                  >
                     {stat.icon}
                   </span>
                 </div>
@@ -146,11 +164,14 @@ export function HubView({ onNavigate }: HubViewProps) {
                 </div>
                 <div className="mt-1 flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant">
                   <span>{stat.sub}</span>
-                  <span className="material-symbols-outlined text-[16px] text-outline transition-transform group-hover:translate-x-1">
+                  <span
+                    aria-hidden="true"
+                    className="material-symbols-outlined select-none text-[16px] text-outline transition-transform group-hover:translate-x-1"
+                  >
                     arrow_forward
                   </span>
                 </div>
-              </button>
+              </a>
             ))}
           </div>
         </div>
@@ -167,14 +188,16 @@ export function HubView({ onNavigate }: HubViewProps) {
               Three-Tier Mastery Progression
             </h2>
           </div>
-          <button
-            type="button"
-            onClick={() => onNavigate('roadmaps', { roadmapMode: 'beginner' })}
+          <a
+            href={getViewHref('roadmaps', { roadmapMode: 'beginner' })}
+            onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: 'beginner' })}
             className="inline-flex items-center gap-2 font-label-md text-label-md text-secondary-fixed uppercase hover:underline"
           >
             <span>Open Beginner Roadmap</span>
-            <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
-          </button>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+              arrow_forward
+            </span>
+          </a>
         </div>
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -226,7 +249,10 @@ export function HubView({ onNavigate }: HubViewProps) {
                       key={b}
                       className="flex items-center gap-2 font-label-md text-label-md text-on-surface"
                     >
-                      <span className={`material-symbols-outlined text-[16px] ${card.tagColor}`}>
+                      <span
+                        aria-hidden="true"
+                        className={`material-symbols-outlined select-none text-[16px] ${card.tagColor}`}
+                      >
                         check_circle
                       </span>
                       <span>{b}</span>
@@ -234,14 +260,16 @@ export function HubView({ onNavigate }: HubViewProps) {
                   ))}
                 </ul>
               </div>
-              <button
-                type="button"
-                onClick={() => onNavigate('roadmaps', { roadmapMode: card.mode })}
+              <a
+                href={getViewHref('roadmaps', { roadmapMode: card.mode })}
+                onClick={(e) => handleLink(e, 'roadmaps', { roadmapMode: card.mode })}
                 className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg border border-outline-variant/40 bg-surface-container px-4 py-2.5 font-label-md text-label-md text-on-surface uppercase transition-colors hover:border-primary-container/50 hover:text-primary"
               >
                 <span>{card.cta}</span>
-                <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </button>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+                  arrow_forward
+                </span>
+              </a>
             </div>
           ))}
         </div>
@@ -267,7 +295,8 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'swords',
                 accent: 'text-error border-error/25 hover:border-error/60',
                 desc: '8-stage Kill Chain, interactive Enterprise ATT&CK matrix, DCSync / Chisel / SharpHound playbooks, and OSCP-to-OSEP trajectory.',
-                onClick: () => onNavigate('domains', { domainSubTab: 'red-team' }),
+                view: 'domains' as AppView,
+                opts: { domainSubTab: 'red-team' as DomainSubTab },
               },
               {
                 title: 'Blue Team & SOC Defense',
@@ -275,7 +304,8 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'shield',
                 accent: 'text-primary-container border-primary-container/25 hover:border-primary-container/60',
                 desc: '14-min MTTD telemetry sparklines, Sigma / Splunk SPL / YARA detection workbench, and interactive NIST SP 800-61r2 response pipeline.',
-                onClick: () => onNavigate('domains', { domainSubTab: 'blue-team' }),
+                view: 'domains' as AppView,
+                opts: { domainSubTab: 'blue-team' as DomainSubTab },
               },
               {
                 title: 'DFIR & Malware Lab',
@@ -283,7 +313,8 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'biotech',
                 accent: 'text-secondary-fixed border-secondary-container/25 hover:border-secondary-container/60',
                 desc: 'Order of Volatility cascade, live Windows Prefetch / LNK / Shellbags / SRUM / USN artifact JSON extractor, and memory hunting.',
-                onClick: () => onNavigate('domains', { domainSubTab: 'dfir' }),
+                view: 'domains' as AppView,
+                opts: { domainSubTab: 'dfir' as DomainSubTab },
               },
               {
                 title: 'GRC & Quantitative Risk',
@@ -291,7 +322,8 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'policy',
                 accent: 'text-tertiary-container border-tertiary-container/25 hover:border-tertiary-container/60',
                 desc: 'Interactive 5x5 Likelihood vs Impact risk register, Monte Carlo loss exceedance curve, SOC 2 Type II readiness, and CIS v8 controls.',
-                onClick: () => onNavigate('domains', { domainSubTab: 'grc' }),
+                view: 'domains' as AppView,
+                opts: { domainSubTab: 'grc' as DomainSubTab },
               },
               {
                 title: '20-Role Taxonomy Mind-Map',
@@ -299,7 +331,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'account_tree',
                 accent: 'text-primary border-primary/25 hover:border-primary/60',
                 desc: 'Interactive role topology spanning Red, Blue, DFIR, and GRC with daily routines, L3–Principal compensation bands, and radar balance.',
-                onClick: () => onNavigate('mind-map'),
+                view: 'mind-map' as AppView,
               },
               {
                 title: 'KEI™ Resource Vault',
@@ -307,19 +339,21 @@ export function HubView({ onNavigate }: HubViewProps) {
                 icon: 'database',
                 accent: 'text-secondary-container border-secondary-container/25 hover:border-secondary-container/60',
                 desc: '24+ vetted courses, labs, and frameworks ranked by Kataksh Efficiency Index with live search, upvotes, bookmarks, and ROI chart.',
-                onClick: () => onNavigate('vault'),
+                view: 'vault' as AppView,
               },
             ].map((pillar) => (
-              <button
+              <a
                 key={pillar.title}
-                type="button"
-                onClick={pillar.onClick}
+                href={getViewHref(pillar.view, pillar.opts)}
+                onClick={(e) => handleLink(e, pillar.view, pillar.opts)}
                 className={`group flex flex-col justify-between rounded-xl border bg-surface-container-low p-6 text-left transition-all hover:-translate-y-1 hover:bg-surface-container ${pillar.accent}`}
               >
                 <div>
                   <div className="flex items-center justify-between">
                     <span className="font-label-xs text-label-xs opacity-90">{pillar.code}</span>
-                    <span className="material-symbols-outlined text-[24px]">{pillar.icon}</span>
+                    <span aria-hidden="true" className="material-symbols-outlined select-none text-[24px]">
+                      {pillar.icon}
+                    </span>
                   </div>
                   <h3 className="mt-3 font-headline-sm text-headline-sm text-on-surface">
                     {pillar.title}
@@ -330,11 +364,14 @@ export function HubView({ onNavigate }: HubViewProps) {
                 </div>
                 <div className="mt-5 flex items-center gap-1.5 font-label-md text-label-md uppercase">
                   <span>Enter Module</span>
-                  <span className="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1">
+                  <span
+                    aria-hidden="true"
+                    className="material-symbols-outlined select-none text-[16px] transition-transform group-hover:translate-x-1"
+                  >
                     arrow_forward
                   </span>
                 </div>
-              </button>
+              </a>
             ))}
           </div>
         </div>
@@ -354,13 +391,13 @@ export function HubView({ onNavigate }: HubViewProps) {
                   KALI-01 // QUICK TACTICAL DISPATCH
                 </span>
               </div>
-              <button
-                type="button"
-                onClick={() => onNavigate('cyber-range')}
+              <a
+                href={getViewHref('cyber-range')}
+                onClick={(e) => handleLink(e, 'cyber-range')}
                 className="font-label-xs text-label-xs text-primary-container uppercase hover:underline"
               >
                 Open Full Cyber Range →
-              </button>
+              </a>
             </div>
 
             <div className="mt-4 flex flex-wrap gap-2">
@@ -411,7 +448,7 @@ export function HubView({ onNavigate }: HubViewProps) {
             </div>
 
             <div className="my-4 flex items-center justify-center">
-              <svg viewBox="0 0 220 220" className="h-44 w-44">
+              <svg viewBox="0 0 220 220" className="h-44 w-44" aria-hidden="true">
                 <circle cx="110" cy="110" r="95" fill="none" stroke="#3a494b" strokeWidth="1" />
                 <circle cx="110" cy="110" r="65" fill="none" stroke="#3a494b" strokeWidth="1" strokeDasharray="4 4" />
                 <circle cx="110" cy="110" r="35" fill="none" stroke="#00f3ff" strokeWidth="1" opacity="0.5" />
@@ -429,13 +466,13 @@ export function HubView({ onNavigate }: HubViewProps) {
               </svg>
             </div>
 
-            <button
-              type="button"
-              onClick={() => onNavigate('cyber-range')}
-              className="w-full rounded-lg bg-secondary-container px-4 py-3 font-label-md text-label-md font-bold text-on-secondary-fixed uppercase transition-colors hover:bg-secondary-fixed"
+            <a
+              href={getViewHref('cyber-range')}
+              onClick={(e) => handleLink(e, 'cyber-range')}
+              className="block w-full rounded-lg bg-secondary-container px-4 py-3 text-center font-label-md text-label-md font-bold text-on-secondary-fixed uppercase transition-colors hover:bg-secondary-fixed"
             >
               Inspect Live Threat Stream
-            </button>
+            </a>
           </div>
         </div>
       </section>
@@ -456,20 +493,20 @@ export function HubView({ onNavigate }: HubViewProps) {
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigate('domains', { domainSubTab: 'overview' })}
+            <a
+              href={getViewHref('domains', { domainSubTab: 'overview' })}
+              onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'overview' })}
               className="rounded-lg border border-outline-variant/50 bg-surface-container-high px-5 py-3 font-label-md text-label-md text-on-surface uppercase hover:border-primary-container"
             >
               Domain Deep-Dives
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('cyber-range')}
+            </a>
+            <a
+              href={getViewHref('cyber-range')}
+              onClick={(e) => handleLink(e, 'cyber-range')}
               className="rounded-lg bg-primary-container px-6 py-3 font-label-md text-label-md font-bold text-on-primary-fixed uppercase shadow-[0_0_24px_rgba(0,243,255,0.28)] hover:bg-primary-fixed"
             >
               Boot Enclave Terminal
-            </button>
+            </a>
           </div>
         </div>
       </section>

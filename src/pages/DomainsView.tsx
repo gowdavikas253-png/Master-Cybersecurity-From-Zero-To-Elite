@@ -107,7 +107,7 @@ export function DomainsView({
                     : 'text-on-surface-variant hover:text-on-surface'
                 }`}
               >
-                <span className="material-symbols-outlined text-[17px]">{t.icon}</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[17px]">{t.icon}</span>
                 <span>{t.label}</span>
               </button>
             );
@@ -176,7 +176,7 @@ export function DomainsView({
                   className="mt-4 inline-flex items-center gap-1 font-label-xs text-label-xs text-primary-container uppercase hover:underline"
                 >
                   <span>Open Deep-Dive</span>
-                  <span className="material-symbols-outlined text-[14px]">arrow_forward</span>
+                  <span aria-hidden="true" className="material-symbols-outlined select-none text-[14px]">arrow_forward</span>
                 </button>
               </div>
             ))}
@@ -242,7 +242,8 @@ export function DomainsView({
                         className="flex items-start gap-2.5 font-body-sm text-body-sm text-on-surface-variant"
                       >
                         <span
-                          className={`material-symbols-outlined mt-0.5 text-[16px] ${spec.accent.split(' ')[1]}`}
+                          aria-hidden="true"
+                          className={`material-symbols-outlined select-none mt-0.5 text-[16px] ${spec.accent.split(' ')[1]}`}
                         >
                           check_circle
                         </span>
@@ -418,7 +419,7 @@ export function DomainsView({
                       onClick={() => handleCopy(snip.code, snip.id.toUpperCase())}
                       className="flex items-center gap-1 rounded border border-outline-variant/40 bg-surface-container px-2.5 py-1 font-label-xs text-label-xs text-on-surface hover:border-primary-container"
                     >
-                      <span className="material-symbols-outlined text-[14px]">content_copy</span>
+                      <span aria-hidden="true" className="material-symbols-outlined select-none text-[14px]">content_copy</span>
                       <span>Copy</span>
                     </button>
                   </div>
@@ -475,7 +476,7 @@ export function DomainsView({
                 onClick={() => handleCopy(activeRule[activeRuleFormat], `${activeRule.file}`)}
                 className="flex items-center gap-1.5 rounded-lg bg-primary-container px-4 py-2 font-label-xs text-label-xs font-bold text-on-primary-fixed uppercase hover:bg-primary-fixed"
               >
-                <span className="material-symbols-outlined text-[16px]">content_copy</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">content_copy</span>
                 <span>Copy {activeRuleFormat.toUpperCase()} Rule</span>
               </button>
             </div>
@@ -500,7 +501,7 @@ export function DomainsView({
                       }`}
                     >
                       <div className="flex items-center gap-3">
-                        <span className="material-symbols-outlined text-primary-container">
+                        <span aria-hidden="true" className="material-symbols-outlined select-none text-primary-container">
                           {rule.icon}
                         </span>
                         <div>
@@ -830,7 +831,7 @@ export function DomainsView({
                       key={c}
                       className="flex items-center gap-2 rounded-lg border border-outline-variant/20 bg-surface-container-lowest px-3 py-2 font-body-sm text-xs text-on-surface"
                     >
-                      <span className="material-symbols-outlined text-[16px] text-secondary-fixed">
+                      <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px] text-secondary-fixed">
                         verified_user
                       </span>
                       <span>{c}</span>
@@ -847,7 +848,7 @@ export function DomainsView({
                 }}
                 className="mt-5 flex w-full items-center justify-center gap-2 rounded-lg bg-tertiary-container px-4 py-2.5 font-label-md text-label-md font-bold text-on-tertiary uppercase hover:opacity-90"
               >
-                <span className="material-symbols-outlined text-[18px]">summarize</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">summarize</span>
                 <span>Copy Executive Board Deck Brief</span>
               </button>
             </div>

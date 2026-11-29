@@ -27,7 +27,7 @@ export function ToastBanner({ toast, onDismiss }: ToastBannerProps) {
       <div
         className={`flex items-center gap-3 rounded-lg border px-4 py-3 backdrop-blur-xl transition-all ${variantClasses}`}
       >
-        <span className="material-symbols-outlined shrink-0 text-[18px]">{iconName}</span>
+        <span aria-hidden="true" className="material-symbols-outlined select-none shrink-0 text-[18px]">{iconName}</span>
         <span className="font-label-md text-label-md tracking-normal">{toast.message}</span>
         <button
           type="button"
@@ -35,7 +35,7 @@ export function ToastBanner({ toast, onDismiss }: ToastBannerProps) {
           aria-label="Dismiss notification"
           className="ml-1 rounded p-0.5 text-on-surface-variant transition-colors hover:text-on-surface"
         >
-          <span className="material-symbols-outlined text-[16px]">close</span>
+          <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">close</span>
         </button>
       </div>
     </div>

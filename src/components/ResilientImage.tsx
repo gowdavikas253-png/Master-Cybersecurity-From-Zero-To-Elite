@@ -35,7 +35,11 @@ export function ResilientImage({
           }}
         />
         <div className="relative z-10 flex flex-col items-center gap-1.5 px-2 text-center">
-          <span className="material-symbols-outlined text-primary-container" style={{ fontSize: '26px' }}>
+          <span
+            aria-hidden="true"
+            className="material-symbols-outlined select-none text-primary-container"
+            style={{ fontSize: '26px' }}
+          >
             {fallbackIcon}
           </span>
           {fallbackLabel && (

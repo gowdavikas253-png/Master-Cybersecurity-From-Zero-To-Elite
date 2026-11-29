@@ -197,7 +197,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                     : 'text-on-surface-variant hover:text-on-surface'
                 }`}
               >
-                <span className="material-symbols-outlined text-[18px]">{tab.icon}</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">{tab.icon}</span>
                 <span>{tab.label}</span>
               </button>
             );
@@ -226,7 +226,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                       : 'border-outline-variant/30 bg-surface-container-low text-on-surface-variant hover:border-outline hover:text-on-surface'
                   }`}
                 >
-                  <span className="material-symbols-outlined text-[18px]">{tr.icon}</span>
+                  <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">{tr.icon}</span>
                   <span>{tr.label}</span>
                 </button>
               );
@@ -371,7 +371,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                         className="flex w-full items-center justify-between rounded-lg border border-outline-variant/25 bg-surface-container-highest/50 px-3 py-2 text-left transition-colors hover:border-primary-container/60"
                       >
                         <span className="font-body-sm text-body-sm text-primary">{lab.name}</span>
-                        <span className="material-symbols-outlined text-[16px] text-primary-container">
+                        <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px] text-primary-container">
                           open_in_new
                         </span>
                       </button>
@@ -432,7 +432,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                   onClick={() => onNavigate('cyber-range')}
                   className="flex w-full items-center justify-center gap-2 rounded-lg bg-primary-container px-4 py-3 font-label-md text-label-md font-bold text-on-primary-fixed uppercase shadow-[0_0_20px_rgba(0,243,255,0.25)] hover:bg-primary-fixed"
                 >
-                  <span className="material-symbols-outlined text-[18px]">terminal</span>
+                  <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">terminal</span>
                   <span>Launch Interactive Lab Sandbox</span>
                 </button>
               </div>
@@ -461,7 +461,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                       : 'border-outline-variant/30 bg-surface-container-low text-on-surface-variant hover:text-on-surface'
                   }`}
                 >
-                  <span className="material-symbols-outlined text-[18px]">{tr.icon}</span>
+                  <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">{tr.icon}</span>
                   <span>{tr.label}</span>
                 </button>
               );
@@ -562,7 +562,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                         key={g.name}
                         className="flex items-center gap-2 rounded-lg border border-outline-variant/20 bg-surface-container px-3 py-2 font-body-sm text-body-sm text-on-surface"
                       >
-                        <span className="material-symbols-outlined text-[16px] text-secondary-fixed">
+                        <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px] text-secondary-fixed">
                           play_circle
                         </span>
                         <span>{g.name}</span>
@@ -661,7 +661,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                       <span className={`font-label-xs text-label-xs ${color.split(' ')[1]}`}>
                         {step.step} // {step.time}
                       </span>
-                      <span className={`material-symbols-outlined ${color.split(' ')[1]}`}>
+                      <span aria-hidden="true" className={`material-symbols-outlined select-none ${color.split(' ')[1]}`}>
                         {step.icon}
                       </span>
                     </div>
@@ -695,7 +695,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                     <span className={`rounded px-2.5 py-1 font-label-xs text-label-xs ${dom.bg} ${dom.color}`}>
                       {dom.badge}
                     </span>
-                    <span className={`material-symbols-outlined text-[24px] ${dom.color}`}>
+                    <span aria-hidden="true" className={`material-symbols-outlined select-none text-[24px] ${dom.color}`}>
                       {dom.icon}
                     </span>
                   </div>
@@ -741,13 +741,13 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
                         <span
                           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${faq.accent}`}
                         >
-                          <span className="material-symbols-outlined text-[20px]">{faq.icon}</span>
+                          <span aria-hidden="true" className="material-symbols-outlined select-none text-[20px]">{faq.icon}</span>
                         </span>
                         <span className="font-headline-sm text-base font-bold text-on-surface">
                           {faq.q}
                         </span>
                       </div>
-                      <span className="material-symbols-outlined text-on-surface-variant">
+                      <span aria-hidden="true" className="material-symbols-outlined select-none text-on-surface-variant">
                         {open ? 'expand_less' : 'expand_more'}
                       </span>
                     </button>
@@ -776,7 +776,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
             onClick={handleExportMarkdown}
             className="flex items-center gap-2 rounded-lg border border-outline-variant/40 bg-surface-container px-4 py-2 font-label-md text-label-md text-on-surface hover:border-primary-container"
           >
-            <span className="material-symbols-outlined text-[18px]">download</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">download</span>
             <span>Export Markdown</span>
           </button>
           <button
@@ -784,7 +784,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
             onClick={handleForkTrack}
             className="flex items-center gap-2 rounded-lg border border-secondary-container/40 bg-secondary-container/10 px-4 py-2 font-label-md text-label-md text-secondary-fixed hover:bg-secondary-container/20"
           >
-            <span className="material-symbols-outlined text-[18px]">fork_right</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">fork_right</span>
             <span>Fork to Profile</span>
           </button>
           <button
@@ -792,7 +792,7 @@ export function RoadmapsView({ mode, onModeChange, onNavigate, onNotify }: Roadm
             onClick={handleSharePath}
             className="flex items-center gap-2 rounded-lg bg-primary-container px-4 py-2 font-label-md text-label-md font-bold text-on-primary-fixed hover:bg-primary-fixed"
           >
-            <span className="material-symbols-outlined text-[18px]">share</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">share</span>
             <span>Share Path</span>
           </button>
         </div>

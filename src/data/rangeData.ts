@@ -1,12 +1,11 @@
 import { RangeScenario, ThreatAlert } from '../types/cyber';
 
 export const SCENARIO_IMAGES = {
-  adForest:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuDsKD8u3xapaXrtG9C52Spki00Pzf4t2IIHIXAfR2Er7p1YNQUtikonLRCmdRZLGetGIfH0iZbOnlL3jPmBREK2nV322Ql9J5z5EEOyEH4XwFsNMwY_lJnnVDCH76wHUTscmpyiysTQyXM5aQQJKngP2_qqnzBkvn9wRm_6nULkUVAanZJt0RMweffOqQrazo53G52hrGKbAiO6uXYTap4HfPf06KarO70Imr592rA',
-  ransomware:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuCjRq3EQp-iZJO6jjLeHydc5-cuqyvniKtSzm4l_LWt4c0QzeYxqid_q4GHvyh4JHRoTRmgDTJ8CwWyMFHAUM2hvnY7BwHdv23rPM-zeGoufdt_eZPA1pkRhpBypdFw3RqX2ZGLfUFVoxhL0scQrEaNs3i4vGDB5vHXPfn-qjwf0evhirmng5BiiDvkGyC9FfY3wVKHXINZ0tmgsNw79UHr1HUxTiPUGfNoIbRc4yI',
-  apiBreach:
-    'https://lh3.googleusercontent.com/aida-public/AB6AXuA235XnqdGS4FKX2P8MPWn4ai6O2Dh-6LYFRUAGv2n1AWZMVDr85a5RlXAceGEr2l3YB34_mMDSMBBNekgwsBYaWgdauhOrmLr8oh3ifnfVTZLmYJZgms2TJl116cH6Pd_CdYYzR6dMNXjPDSDRNIAZ1Wqt03rKgxDN64OTrwOPKg0XR1WwMFC_051VFd1N6eAzL_DZun57VdEiKrxmNoI0DmVLD_Pbgv_Tzqzgx_w',
+  adForest: '/src/assets/images/ad_forest_scenario_1795945711375.jpg',
+  ransomware: '/src/assets/images/ransomware_dfir_scenario_1795945709753.jpg',
+  apiBreach: '/src/assets/images/api_breach_scenario_1795945710863.jpg',
+  cloudIam: '/src/assets/images/cloud_iam_scenario_1795945712091.jpg',
+  scadaOt: '/src/assets/images/scada_ot_scenario_1795945713012.jpg',
 };
 
 export const RANGE_SCENARIOS: RangeScenario[] = [
@@ -69,6 +68,7 @@ export const RANGE_SCENARIOS: RangeScenario[] = [
     difficulty: 'Hard',
     duration: '90 mins',
     mitre: 'T1078.004',
+    imageUrl: SCENARIO_IMAGES.cloudIam,
     fallbackIcon: 'cloud_sync',
     fallbackGradient: 'from-tertiary-container/25 via-surface-container-low to-surface-container-lowest',
     command: 'provision-scenario --target "Cloud IAM Privilege Escalation" --ip 10.240.12.204',
@@ -84,6 +84,7 @@ export const RANGE_SCENARIOS: RangeScenario[] = [
     difficulty: 'Expert',
     duration: '110 mins',
     mitre: 'T0855',
+    imageUrl: SCENARIO_IMAGES.scadaOt,
     fallbackIcon: 'precision_manufacturing',
     fallbackGradient: 'from-error-container/30 via-surface-container-low to-surface-container-lowest',
     command: 'provision-scenario --target "Industrial SCADA Modbus Interception" --ip 10.240.12.80',

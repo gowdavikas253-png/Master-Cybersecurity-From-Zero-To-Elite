@@ -170,7 +170,7 @@ export function CommandPaletteModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 border-b border-outline-variant/30 bg-surface-container px-4 py-3.5">
-          <span className="material-symbols-outlined text-primary-container">terminal</span>
+          <span aria-hidden="true" className="material-symbols-outlined select-none text-primary-container">terminal</span>
           <input
             ref={inputRef}
             type="text"
@@ -214,7 +214,7 @@ export function CommandPaletteModal({
                   className="flex w-full items-center justify-between rounded-lg px-3.5 py-2.5 text-left transition-colors hover:bg-surface-container-high"
                 >
                   <div className="flex items-center gap-3">
-                    <span className={`material-symbols-outlined text-[20px] ${item.accent}`}>
+                    <span aria-hidden="true" className={`material-symbols-outlined select-none text-[20px] ${item.accent}`}>
                       {item.icon}
                     </span>
                     <div>
@@ -230,7 +230,7 @@ export function CommandPaletteModal({
                         {item.shortcut}
                       </span>
                     )}
-                    <span className="material-symbols-outlined text-[16px] text-outline">
+                    <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px] text-outline">
                       arrow_forward
                     </span>
                   </div>

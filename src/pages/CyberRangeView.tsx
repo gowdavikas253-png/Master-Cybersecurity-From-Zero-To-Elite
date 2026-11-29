@@ -24,7 +24,7 @@ const INITIAL_TERMINAL: TerminalEntry[] = [
   {
     id: 'init-2',
     type: 'info',
-    text: 'Type "help" for available commands, or click Quick Tactical Dispatch buttons below.',
+    text: 'Type "help" for available commands, or click Quick Tactical Dispatch buttons above.',
   },
   {
     id: 'init-3',
@@ -55,11 +55,20 @@ export function CyberRangeView({
   const [credsModalOpen, setCredsModalOpen] = useState(false);
   const [teardownModalOpen, setTeardownModalOpen] = useState(false);
 
-  const terminalEndRef = useRef<HTMLDivElement | null>(null);
+  const terminalContainerRef = useRef<HTMLDivElement | null>(null);
   const terminalInputRef = useRef<HTMLInputElement | null>(null);
+  const didMountRef = useRef(false);
 
+  // Scroll only the internal terminal pane (never the outer viewport) when new output arrives
   useEffect(() => {
-    terminalEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
+    const container = terminalContainerRef.current;
+    if (container) {
+      container.scrollTop = container.scrollHeight;
+    }
   }, [terminalLines]);
 
   // Keyboard shortcuts 1-5 launch scenarios when not typing in inputs
@@ -149,7 +158,13 @@ export function CyberRangeView({
 
     if (cmd === 'clear') {
       soundEngine.playClear();
-      setTerminalLines([]);
+      setTerminalLines([
+        {
+          id: `cleared-${Date.now()}`,
+          type: 'cyan',
+          text: 'KATAKSH SHELL BUFFER CLEARED // READY FOR COMMANDS (type "help")',
+        },
+      ]);
       return;
     }
 
@@ -360,7 +375,9 @@ export function CyberRangeView({
             onClick={() => launchScenario(RANGE_SCENARIOS[0])}
             className="flex items-center gap-2 rounded-lg bg-primary-container px-4 py-2.5 font-label-xs text-label-xs font-bold text-on-primary-fixed uppercase hover:bg-primary-fixed"
           >
-            <span className="material-symbols-outlined text-[16px]">play_arrow</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+              play_arrow
+            </span>
             <span>Provision Fresh Sandbox</span>
           </button>
 
@@ -369,7 +386,9 @@ export function CyberRangeView({
             onClick={() => setCredsModalOpen(true)}
             className="flex items-center gap-2 rounded-lg border border-secondary-container/40 bg-secondary-container/10 px-4 py-2.5 font-label-xs text-label-xs text-secondary-fixed uppercase hover:bg-secondary-container/20"
           >
-            <span className="material-symbols-outlined text-[16px]">vpn_key</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+              vpn_key
+            </span>
             <span>SSH / WireGuard Keys</span>
           </button>
 
@@ -378,7 +397,9 @@ export function CyberRangeView({
             onClick={() => setTeardownModalOpen(true)}
             className="flex items-center gap-2 rounded-lg border border-error/40 bg-error-container/20 px-4 py-2.5 font-label-xs text-label-xs text-error uppercase hover:bg-error-container/35"
           >
-            <span className="material-symbols-outlined text-[16px]">delete_sweep</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+              delete_sweep
+            </span>
             <span>Teardown Enclaves</span>
           </button>
         </div>
@@ -431,8 +452,9 @@ export function CyberRangeView({
 
           {/* Terminal Stream */}
           <div
+            ref={terminalContainerRef}
             onClick={() => terminalInputRef.current?.focus()}
-            className="mt-3 h-72 flex-1 overflow-y-auto rounded-xl border border-outline-variant/20 bg-background p-4 font-code-md text-xs leading-relaxed"
+            className="mt-3 min-h-[18rem] max-h-[22rem] flex-1 overflow-y-auto rounded-xl border border-outline-variant/20 bg-background p-4 font-code-md text-xs leading-relaxed"
           >
             {terminalLines.map((line) => (
               <div
@@ -454,7 +476,6 @@ export function CyberRangeView({
                 {line.text}
               </div>
             ))}
-            <div ref={terminalEndRef} />
           </div>
 
           {/* Command Prompt Input */}
@@ -484,6 +505,7 @@ export function CyberRangeView({
                 }
               }}
               placeholder="Enter command (nmap, hydra, volatility, status, clear)..."
+              aria-label="Cyber Range shell command prompt"
               className="w-full rounded-lg border border-outline-variant/30 bg-surface-container px-3 py-2 font-code-md text-xs text-on-surface placeholder-outline focus:border-primary-container focus:outline-none"
             />
             <button
@@ -509,7 +531,12 @@ export function CyberRangeView({
               </div>
             </div>
 
-            <svg viewBox="0 0 700 245" className="w-full rounded-xl border border-outline-variant/20 bg-surface-container-lowest">
+            <svg
+              viewBox="0 0 700 245"
+              role="img"
+              aria-label="Enclave Network Topology Graph"
+              className="w-full rounded-xl border border-outline-variant/20 bg-surface-container-lowest"
+            >
               <line x1="90" y1="120" x2="260" y2="55" stroke="#3a494b" strokeWidth="2" />
               <line x1="90" y1="120" x2="260" y2="185" stroke="#3a494b" strokeWidth="2" />
               <line x1="260" y1="55" x2="450" y2="120" stroke="#00f3ff" strokeWidth="1.5" strokeDasharray="4 4" />
@@ -659,7 +686,9 @@ export function CyberRangeView({
                     onClick={() => launchScenario(scen)}
                     className="flex w-full items-center justify-center gap-2 rounded-lg bg-primary-container px-4 py-2.5 font-label-xs text-label-xs font-bold text-on-primary-fixed uppercase hover:bg-primary-fixed"
                   >
-                    <span className="material-symbols-outlined text-[16px]">rocket_launch</span>
+                    <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+                      rocket_launch
+                    </span>
                     <span>Launch VM Sandbox</span>
                   </button>
                 </div>
@@ -690,7 +719,7 @@ export function CyberRangeView({
             }}
             className="flex items-center gap-1.5 rounded-lg border border-outline-variant/40 bg-surface-container px-3.5 py-1.5 font-label-xs text-label-xs text-on-surface uppercase hover:border-primary-container"
           >
-            <span className="material-symbols-outlined text-[15px]">
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[15px]">
               {streamPaused ? 'play_arrow' : 'pause'}
             </span>
             <span>{streamPaused ? 'Resume Stream' : 'Pause Stream'}</span>
@@ -746,10 +775,13 @@ export function CyberRangeView({
               </h3>
               <button
                 type="button"
+                aria-label="Close credentials modal"
                 onClick={() => setCredsModalOpen(false)}
                 className="text-on-surface-variant hover:text-on-surface"
               >
-                <span className="material-symbols-outlined">close</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none">
+                  close
+                </span>
               </button>
             </div>
             <div className="mt-4 space-y-3 font-code-md text-xs">
@@ -798,7 +830,9 @@ export function CyberRangeView({
             className="w-full max-w-md rounded-2xl border border-error/45 bg-surface-container-low p-6"
           >
             <div className="flex items-center gap-3 text-error">
-              <span className="material-symbols-outlined text-2xl">warning</span>
+              <span aria-hidden="true" className="material-symbols-outlined select-none text-2xl">
+                warning
+              </span>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">
                 Confirm Enclave Teardown
               </h3>

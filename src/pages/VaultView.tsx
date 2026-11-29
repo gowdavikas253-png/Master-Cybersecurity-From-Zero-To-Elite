@@ -1,6 +1,7 @@
 import { FormEvent, useMemo, useState } from 'react';
 import { INITIAL_REVIEWS, KEI_VECTORS, VAULT_RESOURCES } from '../data/vaultData';
 import { AppView, PractitionerReview, ResourceFilter, VaultResource } from '../types/cyber';
+import { getViewHref } from '../utils/navigation';
 import { soundEngine } from '../utils/soundEngine';
 
 interface VaultViewProps {
@@ -26,6 +27,7 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
   );
   const [upvotedIds, setUpvotedIds] = useState<Record<string, boolean>>({});
   const [savedIds, setSavedIds] = useState<Record<string, boolean>>({});
+  const [activeSyllabus, setActiveSyllabus] = useState<VaultResource | null>(null);
 
   const [reviews, setReviews] = useState<PractitionerReview[]>(INITIAL_REVIEWS);
   const [reviewModalOpen, setReviewModalOpen] = useState(false);
@@ -132,7 +134,7 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
 
         <div className="flex w-full flex-col gap-3 sm:w-96">
           <div className="flex items-center gap-2 rounded-xl border border-outline-variant/40 bg-surface-container-low px-4 py-2.5 focus-within:border-primary-container">
-            <span className="material-symbols-outlined text-[20px] text-primary-container">
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[20px] text-primary-container">
               search
             </span>
             <input
@@ -140,6 +142,7 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search OSCP, PortSwigger, Splunk, Sigma, FAIR..."
+              aria-label="Search cybersecurity resources"
               className="w-full bg-transparent font-body-sm text-sm text-on-surface placeholder-outline focus:outline-none"
             />
           </div>
@@ -170,7 +173,7 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
             >
               <div className="flex items-center justify-between">
                 <span className={`font-label-xs text-label-xs ${v.accentText}`}>{v.code}</span>
-                <span className={`material-symbols-outlined text-[18px] ${v.iconColor}`}>
+                <span aria-hidden="true" className={`material-symbols-outlined select-none text-[18px] ${v.iconColor}`}>
                   {v.icon}
                 </span>
               </div>
@@ -212,7 +215,9 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
       {/* Filtered Resource Domains */}
       {filteredResources.length === 0 ? (
         <div className="rounded-2xl border border-outline-variant/30 bg-surface-container-low p-12 text-center">
-          <span className="material-symbols-outlined text-4xl text-outline">search_off</span>
+          <span aria-hidden="true" className="material-symbols-outlined select-none text-4xl text-outline">
+            search_off
+          </span>
           <h3 className="mt-3 font-headline-sm text-headline-sm text-on-surface">
             No matching resources found
           </h3>
@@ -267,7 +272,20 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
                           </div>
 
                           <h3 className="mt-3 font-headline-sm text-base font-bold text-on-surface">
-                            {res.title}
+                            <a
+                              href={res.externalUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 transition-colors hover:text-primary-container"
+                            >
+                              <span>{res.title}</span>
+                              <span
+                                aria-hidden="true"
+                                className="material-symbols-outlined select-none text-[15px] text-outline"
+                              >
+                                open_in_new
+                              </span>
+                            </a>
                           </h3>
                           <p className="mt-2 font-body-sm text-body-sm text-on-surface-variant">
                             {res.desc}
@@ -285,18 +303,19 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
                           </div>
                         </div>
 
-                        <div className="mt-5 flex items-center justify-between border-t border-outline-variant/20 pt-3">
+                        <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-outline-variant/20 pt-3">
                           <div className="flex items-center gap-2">
                             <button
                               type="button"
                               onClick={() => toggleVote(res)}
+                              aria-label={`Upvote ${res.title}`}
                               className={`flex items-center gap-1 rounded border px-2 py-1 font-label-xs text-label-xs transition-colors ${
                                 isUpvoted
                                   ? 'border-secondary-container bg-secondary-container/15 text-secondary-fixed'
                                   : 'border-outline-variant/30 bg-surface-container text-on-surface-variant hover:text-on-surface'
                               }`}
                             >
-                              <span className="material-symbols-outlined text-[14px]">
+                              <span aria-hidden="true" className="material-symbols-outlined select-none text-[14px]">
                                 thumb_up
                               </span>
                               <span>{voteCount}</span>
@@ -305,29 +324,46 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
                             <button
                               type="button"
                               onClick={() => toggleSave(res)}
-                              aria-label="Bookmark resource"
+                              aria-label={`Bookmark ${res.title}`}
                               className={`flex items-center rounded border p-1 transition-colors ${
                                 isSaved
                                   ? 'border-primary-container bg-primary-container/15 text-primary-container'
                                   : 'border-outline-variant/30 bg-surface-container text-on-surface-variant hover:text-on-surface'
                               }`}
                             >
-                              <span className="material-symbols-outlined text-[16px]">
+                              <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
                                 {isSaved ? 'bookmark' : 'bookmark_border'}
                               </span>
                             </button>
                           </div>
 
-                          <button
-                            type="button"
-                            onClick={() => onNavigate(res.targetView ?? 'domains')}
-                            className="flex items-center gap-1 font-label-xs text-label-xs text-primary-container uppercase hover:underline"
-                          >
-                            <span>{res.ctaLabel}</span>
-                            <span className="material-symbols-outlined text-[14px]">
-                              arrow_forward
-                            </span>
-                          </button>
+                          <div className="flex items-center gap-3">
+                            <a
+                              href={res.externalUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="flex items-center gap-1 font-label-xs text-label-xs text-secondary-fixed uppercase hover:underline"
+                            >
+                              <span>Official Site</span>
+                              <span aria-hidden="true" className="material-symbols-outlined select-none text-[13px]">
+                                open_in_new
+                              </span>
+                            </a>
+
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundEngine.playKeyClick();
+                                setActiveSyllabus(res);
+                              }}
+                              className="flex items-center gap-1 font-label-xs text-label-xs text-primary-container uppercase hover:underline"
+                            >
+                              <span>{res.ctaLabel}</span>
+                              <span aria-hidden="true" className="material-symbols-outlined select-none text-[14px]">
+                                menu_book
+                              </span>
+                            </button>
+                          </div>
                         </div>
                       </div>
                     );
@@ -348,7 +384,7 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
           <h3 className="mt-1 font-headline-sm text-headline-sm text-on-surface">
             Open Autodidact Stack ($0–$300) vs. Commercial Bootcamps ($12,000+)
           </h3>
-          <svg viewBox="0 0 560 210" className="mt-4 w-full">
+          <svg viewBox="0 0 560 210" className="mt-4 w-full" aria-hidden="true">
             <line x1="40" y1="175" x2="530" y2="175" stroke="#3a494b" strokeWidth="1" />
             <line x1="40" y1="25" x2="40" y2="175" stroke="#3a494b" strokeWidth="1" />
             <polyline
@@ -420,7 +456,9 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
             onClick={() => setReviewModalOpen(true)}
             className="flex items-center gap-2 rounded-lg bg-primary-container px-4 py-2.5 font-label-md text-label-md font-bold text-on-primary-fixed uppercase hover:bg-primary-fixed"
           >
-            <span className="material-symbols-outlined text-[18px]">rate_review</span>
+            <span aria-hidden="true" className="material-symbols-outlined select-none text-[18px]">
+              rate_review
+            </span>
             <span>Submit Review Log</span>
           </button>
         </div>
@@ -463,6 +501,125 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
         </div>
       </div>
 
+      {/* Resource Syllabus & Official Access Modal */}
+      {activeSyllabus && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-surface-container-lowest/85 px-4 backdrop-blur-md"
+          onClick={() => setActiveSyllabus(null)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="syllabus-modal-title"
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-2xl space-y-5 rounded-2xl border border-primary-container/40 bg-surface-container-low p-6 shadow-[0_0_48px_rgba(0,243,255,0.22)]"
+          >
+            <div className="flex items-start justify-between gap-4 border-b border-outline-variant/20 pb-4">
+              <div>
+                <div className="flex items-center gap-2">
+                  <span className="rounded border border-primary-container/35 bg-primary-container/15 px-2.5 py-0.5 font-label-xs text-label-xs text-primary-container">
+                    KEI {activeSyllabus.keiScore}
+                  </span>
+                  <span className="font-label-xs text-label-xs text-secondary-fixed uppercase">
+                    {activeSyllabus.badge}
+                  </span>
+                </div>
+                <h3
+                  id="syllabus-modal-title"
+                  className="mt-2 font-headline-sm text-headline-sm text-on-surface"
+                >
+                  {activeSyllabus.title}
+                </h3>
+              </div>
+              <button
+                type="button"
+                aria-label="Close syllabus modal"
+                onClick={() => setActiveSyllabus(null)}
+                className="rounded-lg p-1 text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
+              >
+                <span aria-hidden="true" className="material-symbols-outlined select-none">
+                  close
+                </span>
+              </button>
+            </div>
+
+            <p className="font-body-md text-body-md text-on-surface-variant">
+              {activeSyllabus.desc}
+            </p>
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div className="rounded-xl border border-outline-variant/25 bg-surface-container p-3.5">
+                <div className="font-label-xs text-label-xs text-outline uppercase">
+                  Estimated Effort
+                </div>
+                <div className="mt-1 font-body-sm text-sm font-semibold text-on-surface">
+                  {activeSyllabus.duration}
+                </div>
+              </div>
+              <div className="rounded-xl border border-outline-variant/25 bg-surface-container p-3.5">
+                <div className="font-label-xs text-label-xs text-outline uppercase">
+                  Prerequisites
+                </div>
+                <div className="mt-1 font-body-sm text-sm font-semibold text-on-surface">
+                  {activeSyllabus.prerequisites}
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div className="mb-2.5 font-label-xs text-label-xs text-primary-container uppercase">
+                Core Curriculum &amp; Lab Syllabus
+              </div>
+              <ul className="space-y-2">
+                {activeSyllabus.syllabusModules.map((mod, idx) => (
+                  <li
+                    key={mod}
+                    className="flex items-start gap-2.5 rounded-lg border border-outline-variant/20 bg-surface-container-lowest px-3.5 py-2.5 font-body-sm text-sm text-on-surface"
+                  >
+                    <span className="shrink-0 font-code-md text-xs text-secondary-fixed">
+                      0{idx + 1}.
+                    </span>
+                    <span>{mod}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-outline-variant/20 pt-4">
+              <a
+                href={getViewHref(activeSyllabus.targetView ?? 'roadmaps')}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    const target = activeSyllabus.targetView ?? 'roadmaps';
+                    setActiveSyllabus(null);
+                    onNavigate(target);
+                  }
+                }}
+                className="flex items-center gap-2 rounded-lg border border-outline-variant/40 bg-surface-container px-4 py-2.5 font-label-xs text-label-xs text-on-surface uppercase hover:border-primary-container"
+              >
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+                  explore
+                </span>
+                <span>Practice in Kataksh {activeSyllabus.targetView ?? 'roadmaps'}</span>
+              </a>
+
+              <a
+                href={activeSyllabus.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-lg bg-primary-container px-5 py-2.5 font-label-xs text-label-xs font-bold text-on-primary-fixed uppercase hover:bg-primary-fixed"
+              >
+                <span>Open Official Resource</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none text-[16px]">
+                  open_in_new
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Review Submission Modal */}
       {reviewModalOpen && (
         <div
@@ -480,10 +637,13 @@ export function VaultView({ onNavigate, onNotify }: VaultViewProps) {
               </h3>
               <button
                 type="button"
+                aria-label="Close review modal"
                 onClick={() => setReviewModalOpen(false)}
                 className="text-on-surface-variant hover:text-on-surface"
               >
-                <span className="material-symbols-outlined">close</span>
+                <span aria-hidden="true" className="material-symbols-outlined select-none">
+                  close
+                </span>
               </button>
             </div>
 
