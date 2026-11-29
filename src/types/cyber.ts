@@ -117,7 +117,7 @@ export interface RealLabLink {
   label: string;
   platform: string;
   url: string;
-  tier?: 'Free' | 'Freemium' | 'Open Source';
+  tier?: 'Free' | 'Premium' | 'Open Source';
 }
 
 export interface PracticePlatform {
