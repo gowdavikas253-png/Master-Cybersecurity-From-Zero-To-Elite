@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary":"#00373a","inverse-primary":"#00696f","on-tertiary-fixed":"#30004b","on-secondary-fixed-variant":"#00522f","surface-container":"#1d2025","secondary-container":"#16ff9e","inverse-surface":"#e2e2ea","surface-container-highest":"#33353b","tertiary-container":"#f1d1ff","surface-variant":"#33353b","on-background":"#e2e2ea","on-error":"#690005","inverse-on-surface":"#2e3036","background":"#111319","on-tertiary":"#4e0078","primary-fixed-dim":"#00dce6","surface-bright":"#37393f","primary-fixed":"#6ff6ff","on-primary-fixed-variant":"#004f53","primary-container":"#00f3ff","outline-variant":"#3a494b","outline":"#849495","secondary-fixed":"#56ffa8","on-surface-variant":"#b9cacb","on-tertiary-fixed-variant":"#7000a8","error-container":"#93000a","on-tertiary-container":"#9500df","primary":"#e3fdff","surface-dim":"#111319","secondary":"#f5fff4","secondary-fixed-dim":"#00e38b","tertiary":"#fff6fd","surface-container-lowest":"#0c0e13","surface-container-high":"#282a30","surface-tint":"#00dce6","error":"#ffb4ab","on-primary-fixed":"#002022","tertiary-fixed":"#f4d9ff","surface-container-low":"#191c21","tertiary-fixed-dim":"#e5b5ff","on-secondary-container":"#007243","on-surface":"#e2e2ea","on-secondary":"#00391f","surface":"#111319","on-error-container":"#ffdad6","on-primary-container":"#006b71","on-secondary-fixed":"#002110"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-mobile":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1.5rem","space-md":"1rem","margin":"2rem","gutter-mobile":"0.75rem"},fontFamily:{"display-lg":["Syne"],"code-md":["JetBrains Mono"],"headline-xl":["Syne"],"label-md":["JetBrains Mono"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Syne"],"label-lg":["JetBrains Mono"],"display-lg-mobile":["Syne"],"body-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Syne"],"headline-xl-mobile":["Syne"],"headline-sm":["Syne"],"label-xs":["JetBrains Mono"],"body-lg":["Plus Jakarta Sans"]},fontSize:{"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">BEGINNER LEARNING HUB</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a aria-current="page" class="px-space-md py-space-xs rounded-lg uppercase tracking-wider transition-all text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="cybersecurity-hub" href="#">Beginner Hub</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="interactive-roadmaps" href="#foundation-steps">3 Foundation Steps</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="security-domains" href="#security-domains">4 Core Domains</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="virtual-cyber-range-&amp;-labs" href="#free-resources">Free Practice Labs</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="certifications-&amp;-careers" href="#beginner-faq">Beginner FAQ</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-secondary-container/10 border border-secondary-container/20"><span class="h-2 w-2 rounded-full bg-secondary-container"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-secondary-fixed">No Prior Experience Needed</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" href="#foundation-steps"><span class="material-symbols-outlined text-[16px]">school</span><span>Start Learning</span></a></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full relative overflow-hidden bg-background text-on-surface">
+<!-- TOP BACKGROUND ACCENT GLOWS -->
+<div class="absolute top-0 left-1/4 w-[600px] h-[500px] bg-primary-container/10 blur-[140px] pointer-events-none rounded-full"></div>
+<div class="absolute top-48 right-10 w-[450px] h-[450px] bg-secondary-container/10 blur-[120px] pointer-events-none rounded-full"></div>
+<div class="absolute top-[850px] left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-primary-container/5 blur-[150px] pointer-events-none rounded-full"></div>
+<!-- HERO SECTION -->
+<section class="relative w-full min-h-[660px] flex flex-col justify-between pt-12 pb-16 px-margin">
+<!-- Subtle Cyber Matrix Overlay -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,rgba(17,19,25,0.9)_80%)] pointer-events-none"></div>
+<div class="absolute inset-0 bg-[linear-gradient(rgba(0,243,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(0,243,255,0.03)_1px,transparent_1px)] bg-[size:48px_48px] pointer-events-none opacity-40"></div>
+<!-- Hero Content Container -->
+<div class="relative z-10 max-w-5xl mx-auto w-full flex flex-col items-center text-center mt-4">
+<!-- Friendly Encouragement Badge -->
+<div class="inline-flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface-container-high/80 border border-primary-container/30 backdrop-blur-md shadow-[0_0_20px_rgba(0,243,255,0.15)] mb-space-lg">
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-80"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span>
+</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-primary-fixed">100% FREE BEGINNER ROADMAP</span>
+<span class="font-label-xs text-label-xs text-secondary-fixed px-1.5 py-0.5 rounded bg-surface-container-lowest">NO CODING REQUIRED</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display-lg text-display-lg md:text-[52px] leading-tight tracking-tight uppercase font-extrabold text-primary drop-shadow-[0_0_35px_rgba(0,243,255,0.35)]">
+  Cybersecurity for Beginners: <br class="hidden sm:block"/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container via-primary-fixed to-secondary-container">
+    Clear Roadmaps, Essential Basics &amp; Free Resources
+  </span>
+</h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mt-space-md leading-relaxed">
+  A clear, distraction-free learning guide designed to take you from absolute zero to your first job in tech security without feeling overwhelmed or confused.
+</p>
+<!-- Primary Action Row -->
+<div class="flex flex-wrap items-center justify-center gap-space-md mt-space-xl">
+<a class="group relative px-space-lg py-3.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold tracking-wider uppercase transition-all duration-300 shadow-[0_0_24px_rgba(0,243,255,0.4)] hover:shadow-[0_0_36px_rgba(0,243,255,0.7)] hover:bg-primary flex items-center gap-space-sm" href="#foundation-steps">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+<span>Start Step 1: The Basics</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="group relative px-space-lg py-3.5 rounded-lg bg-surface-container-high text-secondary-fixed border border-secondary-fixed/30 font-label-lg text-label-lg font-semibold tracking-wider uppercase transition-all duration-300 shadow-[0_0_18px_rgba(22,255,158,0.15)] hover:bg-surface-bright flex items-center gap-space-sm" href="#security-domains">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+<span>Explore Beginner Roadmaps</span>
+</a>
+</div>
+</div>
+<!-- Beginner Milestones Grid -->
+<div class="relative z-10 max-w-6xl mx-auto w-full mt-14">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Milestone 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/90 border border-outline-variant/30 backdrop-blur-xl shadow-lg flex flex-col justify-between group hover:border-primary-container/40 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-widest">PATHWAYS</span>
+<span class="material-symbols-outlined text-primary-container text-[22px]">route</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Step-by-Step Paths</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Structured week-by-week guides with zero guesswork.</p>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/90 border border-outline-variant/30 backdrop-blur-xl shadow-lg flex flex-col justify-between group hover:border-secondary-fixed/40 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-widest">PREREQUISITE</span>
+<span class="material-symbols-outlined text-secondary-container text-[22px]">verified</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-secondary-fixed">Zero Experience Needed</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Starts at computer hardware and basic internet fundamentals.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/90 border border-outline-variant/30 backdrop-blur-xl shadow-lg flex flex-col justify-between group hover:border-primary-fixed/40 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-widest">ACCESSIBILITY</span>
+<span class="material-symbols-outlined text-primary-fixed text-[22px]">savings</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-primary-fixed">100% Free Core Materials</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">High quality free labs, YouTube tutorials, and documentation.</p>
+</div>
+</div>
+<!-- Milestone 4 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/90 border border-outline-variant/30 backdrop-blur-xl shadow-lg flex flex-col justify-between group hover:border-secondary-container/40 transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-widest">CLARITY</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">translate</span>
+</div>
+<div class="mt-space-sm">
+<div class="font-headline-sm text-headline-sm font-bold text-secondary-fixed">Plain-English Explanations</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Complex technical acronyms broken down into everyday analogies.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 1: WHERE DO I EVEN START? (THE 3 FOUNDATION STEPS) -->
+<section class="relative w-full py-space-xl px-margin bg-surface-container-lowest" id="foundation-steps">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="h-2 w-2 bg-primary-container rounded-sm shadow-[0_0_8px_#00f3ff]"></span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-primary-container">BEGINNER FOUNDATION ROADMAP</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl font-bold tracking-tight text-primary mt-1">
+      Where Do I Even Start? (The 3 Foundation Steps)
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-1">
+      Cybersecurity is simply the practice of protecting systems and data. To protect them, you first learn how they normally function. Follow these 3 sequential steps:
+    </p>
+</div>
+<span class="px-3 py-1 rounded bg-surface-container-high font-label-xs text-label-xs text-secondary-fixed tracking-wider uppercase">NO RUSH • STEP-BY-STEP</span>
+</div>
+<!-- 3 Steps Timeline Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Step 1 -->
+<div class="relative rounded-2xl bg-surface-container-low/90 border border-outline-variant/30 p-space-lg flex flex-col justify-between shadow-xl group hover:border-primary-container/40 transition-all">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded bg-primary-container/10 border border-primary-container/30 text-primary-container font-label-xs text-label-xs font-bold tracking-wider">
+          STEP 01
+        </span>
+<span class="font-code-md text-code-md text-xs text-outline">TIME: 2-4 WEEKS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 border border-primary-container/30 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">lan</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Computer &amp; Networking</h3>
+<span class="font-label-xs text-label-xs text-secondary-fixed tracking-wider uppercase">How Data Moves Across The Web</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Before you can secure the web, you need to know how two computers talk to each other across town or across the globe.
+      </p>
+<div class="flex flex-col gap-2 pt-2">
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>IP Addresses &amp; Ports:</strong> Like postal addresses and apartment door numbers for data packets.</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Routers &amp; DNS:</strong> The internet's phonebook that translates words (google.com) into numerical IP addresses.</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>TCP vs UDP &amp; Wi-Fi:</strong> The basic rules of delivery—reliable handshakes versus fast streaming.</span>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-outline-variant/30 flex items-center justify-between text-xs">
+<span class="text-outline">Recommended: Network+ Videos</span>
+<a class="text-primary-container hover:underline font-semibold flex items-center gap-1" href="#free-resources">Free Course →</a>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative rounded-2xl bg-surface-container-low/90 border border-outline-variant/30 p-space-lg flex flex-col justify-between shadow-xl group hover:border-secondary-fixed/40 transition-all">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded bg-secondary-container/10 border border-secondary-container/30 text-secondary-fixed font-label-xs text-label-xs font-bold tracking-wider">
+          STEP 02
+        </span>
+<span class="font-code-md text-code-md text-xs text-outline">TIME: 3-5 WEEKS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/10 border border-secondary-container/30 flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-[28px]">terminal</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">OS &amp; Command Line</h3>
+<span class="font-label-xs text-label-xs text-secondary-fixed tracking-wider uppercase">Linux &amp; Windows Under The Hood</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Security pros rarely use colorful graphical buttons. Learning basic text commands unlocks immense power and system visibility.
+      </p>
+<div class="flex flex-col gap-2 pt-2">
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Linux Terminal Fundamentals:</strong> Navigating directories, viewing files, checking running processes, and users.</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>File Permissions:</strong> Understanding read, write, and execute rights (Why 'root' or Administrator matters).</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Simple Automation:</strong> Basic Bash or Python commands to search log files and automate repetitive tasks.</span>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-outline-variant/30 flex items-center justify-between text-xs">
+<span class="text-outline">Recommended: Bandit Game</span>
+<a class="text-secondary-fixed hover:underline font-semibold flex items-center gap-1" href="#free-resources">Play For Free →</a>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative rounded-2xl bg-surface-container-low/90 border border-outline-variant/30 p-space-lg flex flex-col justify-between shadow-xl group hover:border-tertiary-container/40 transition-all">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded bg-tertiary-container/10 border border-tertiary-container/30 text-tertiary-container font-label-xs text-label-xs font-bold tracking-wider">
+          STEP 03
+        </span>
+<span class="font-code-md text-code-md text-xs text-outline">TIME: 4-6 WEEKS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/10 border border-tertiary-container/30 flex items-center justify-center text-tertiary-fixed">
+<span class="material-symbols-outlined text-[28px]">shield_lock</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Core Security &amp; Defense</h3>
+<span class="font-label-xs text-label-xs text-tertiary-fixed tracking-wider uppercase">Protecting People &amp; Systems</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Connect everything together. Learn how attackers try to gain access and the standard safeguards used to block them.
+      </p>
+<div class="flex flex-col gap-2 pt-2">
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>The CIA Triad:</strong> Confidentiality (secrets), Integrity (accuracy), and Availability (systems stay online).</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Firewalls &amp; 2FA/MFA:</strong> Building protective filters and multi-factor identity checkpoints.</span>
+</div>
+<div class="flex items-start gap-2 p-2 rounded bg-surface-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Common Threats:</strong> Identifying phishing emails, social engineering tricks, malware types, and weak passwords.</span>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm border-t border-outline-variant/30 flex items-center justify-between text-xs">
+<span class="text-outline">Recommended: Security+ Roadmap</span>
+<a class="text-tertiary-container hover:underline font-semibold flex items-center gap-1" href="#free-resources">Start Practice →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: UNDERSTAND THE 4 MAIN SECURITY DOMAINS (IN PLAIN ENGLISH) -->
+<section class="relative w-full py-space-xl px-margin bg-surface" id="security-domains">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Intro -->
+<div class="text-center max-w-3xl mx-auto flex flex-col items-center">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase tracking-widest px-2.5 py-1 rounded bg-secondary-container/10 border border-secondary-container/20">CLEAR CAREER ROLES</span>
+<h2 class="font-headline-xl text-headline-xl font-bold text-primary mt-2">Understand the 4 Main Security Domains</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+    Cybersecurity isn't just one job. Discover which domain aligns with your natural personality, problem-solving style, and interests.
+  </p>
+</div>
+<!-- 4 Domain Cards Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Card 1: Blue Team (Defenders) -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between hover:border-secondary-container/40 transition-all shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-[28px]">shield</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Blue Team (Defenders)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary-container/10 border border-secondary-container/30 text-secondary-fixed font-label-xs text-label-xs font-bold uppercase">HIGH JOB DEMAND</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container font-body-sm text-body-sm text-primary">
+        💡 <strong>Everyday Analogy:</strong> Like digital security guards and surveillance monitors watching motion sensors, securing building entrances, and responding immediately when alarms go off.
+      </div>
+<div class="space-y-2 mt-2 font-body-sm text-body-sm text-on-surface-variant">
+<p><strong class="text-on-surface">Who this is great for:</strong> People who enjoy teamwork, steady detective work, monitoring patterns, and staying calm under pressure.</p>
+<p><strong class="text-on-surface">What you do daily:</strong> Review security alerts in a SOC (Security Operations Center), block suspicious IP addresses, and configure firewalls to keep attackers out.</p>
+<p><strong class="text-on-surface">Best beginner entry point:</strong> Junior SOC Analyst or IT Helpdesk stepping stone.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 flex items-center justify-between font-label-xs text-label-xs">
+<span class="text-secondary-fixed font-semibold">Common Tools: Splunk, Wireshark, CrowdStrike</span>
+<span class="text-outline">Focus: Prevention &amp; Triage</span>
+</div>
+</div>
+<!-- Card 2: Red Team (Ethical Hackers) -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between hover:border-primary-container/40 transition-all shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[28px]">sports_martial_arts</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Red Team (Ethical Hackers)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary-container/10 border border-primary-container/30 text-primary-container font-label-xs text-label-xs font-bold uppercase">OFFENSIVE SECURITY</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container font-body-sm text-body-sm text-primary">
+        💡 <strong>Everyday Analogy:</strong> Like a licensed locksmith or professional mystery auditor hired by a bank to test if someone can sneak through back windows or pick the vault door locks.
+      </div>
+<div class="space-y-2 mt-2 font-body-sm text-body-sm text-on-surface-variant">
+<p><strong class="text-on-surface">Who this is great for:</strong> Creative problem-solvers who love breaking things down, curious tinkerers, and puzzle enthusiasts who never give up.</p>
+<p><strong class="text-on-surface">What you do daily:</strong> Test client applications, scan for unpatched software vulnerabilities, try ethical phishing scenarios, and write clear fix recommendations.</p>
+<p><strong class="text-on-surface">Best beginner entry point:</strong> Junior Penetration Tester or Web Application Bug Bounty.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 flex items-center justify-between font-label-xs text-label-xs">
+<span class="text-primary-container font-semibold">Common Tools: Burp Suite, Nmap, Kali Linux</span>
+<span class="text-outline">Focus: Authorized Testing</span>
+</div>
+</div>
+<!-- Card 3: Digital Forensics & Incident Response (DFIR) -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between hover:border-tertiary-container/40 transition-all shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[28px]">search_check</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Digital Forensics (DFIR)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container/10 border border-tertiary-container/30 text-tertiary-container font-label-xs text-label-xs font-bold uppercase">INVESTIGATION</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container font-body-sm text-body-sm text-primary">
+        💡 <strong>Everyday Analogy:</strong> The digital CSI and crime-scene investigators. When a break-in happens, they preserve evidence, dust for digital fingerprints, and reconstruct what was stolen.
+      </div>
+<div class="space-y-2 mt-2 font-body-sm text-body-sm text-on-surface-variant">
+<p><strong class="text-on-surface">Who this is great for:</strong> Patient researchers, analytical minds, and detail-oriented thinkers who love uncovering hidden timelines and clues.</p>
+<p><strong class="text-on-surface">What you do daily:</strong> Recover deleted files, analyze hard drive images, inspect malware behavior in safe sandboxes, and reconstruct exact breach timelines.</p>
+<p><strong class="text-on-surface">Best beginner entry point:</strong> Incident Response Analyst or Digital Forensics Technician.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 flex items-center justify-between font-label-xs text-label-xs">
+<span class="text-tertiary-fixed font-semibold">Common Tools: Autopsy, Volatility, FTK Imager</span>
+<span class="text-outline">Focus: Evidence Reconstruction</span>
+</div>
+</div>
+<!-- Card 4: Governance, Risk & Compliance (GRC) -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between hover:border-primary-fixed/40 transition-all shadow-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[28px]">policy</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Governance &amp; Risk (GRC)</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary-fixed/10 border border-primary-fixed/30 text-primary-fixed font-label-xs text-label-xs font-bold uppercase">BUSINESS &amp; LAW</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container font-body-sm text-body-sm text-primary">
+        💡 <strong>Everyday Analogy:</strong> The building code inspectors and safety architects. They ensure organizations follow privacy laws, design sensible safety rules, and protect user data from negligence.
+      </div>
+<div class="space-y-2 mt-2 font-body-sm text-body-sm text-on-surface-variant">
+<p><strong class="text-on-surface">Who this is great for:</strong> People with strong communication skills, background in business, law, or management who prefer strategy over coding.</p>
+<p><strong class="text-on-surface">What you do daily:</strong> Assess organizational business risk, evaluate vendor security, ensure adherence to GDPR/HIPAA/ISO standards, and train employees.</p>
+<p><strong class="text-on-surface">Best beginner entry point:</strong> IT Compliance Analyst or Risk Associate.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 flex items-center justify-between font-label-xs text-label-xs">
+<span class="text-primary-fixed font-semibold">Frameworks: NIST CSF, ISO 27001, SOC 2</span>
+<span class="text-outline">Focus: Business Strategy</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: BEST FREE BEGINNER RESOURCES & PRACTICE LABS -->
+<section class="relative w-full py-space-xl px-margin bg-surface-container-lowest" id="free-resources">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="h-2 w-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed">ZERO PAYWALLS</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl font-bold tracking-tight text-primary mt-1">
+      Best Free Beginner Resources &amp; Practice Labs
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-1">
+      You don't need to spend thousands on bootcamps. These community-approved platforms are free, highly engaging, and beginner-approved.
+    </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant">ALL CURATED &amp; TESTED</span>
+</div>
+</div>
+<!-- Curated Resources Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Resource 1: TryHackMe -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-primary-container/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">100% FREE TIER</span>
+<span class="font-code-md text-code-md text-xs text-outline">~15 Hours</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">TryHackMe</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed font-medium">Pre-Security &amp; Complete Beginner Paths</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Hands-on browser-based labs where you practice on real virtual machines directly inside your browser without installing anything complex.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Teaches by doing—gamified rooms with hints and bite-sized quizzes.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">Hands-on Practice</span>
+<a class="text-primary-container font-semibold hover:underline flex items-center gap-1" href="https://tryhackme.com" rel="noopener noreferrer" target="_blank">Visit Platform ↗</a>
+</div>
+</div>
+<!-- Resource 2: OverTheWire Bandit -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-secondary-fixed/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">100% FREE</span>
+<span class="font-code-md text-code-md text-xs text-outline">Self-Paced</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">OverTheWire: Bandit</h3>
+<p class="font-body-sm text-body-sm text-secondary-fixed font-medium">Linux Command-Line Gamified Wargame</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        A legendary text-based game designed specifically to take someone with zero Linux experience to total terminal comfort level by level.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Removes the fear of the command prompt through fun scavenger hunts.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">Terminal Mastery</span>
+<a class="text-secondary-fixed font-semibold hover:underline flex items-center gap-1" href="https://overthewire.org/wargames/bandit/" rel="noopener noreferrer" target="_blank">Play Bandit ↗</a>
+</div>
+</div>
+<!-- Resource 3: Professor Messer -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-primary-fixed/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">100% FREE ON YOUTUBE</span>
+<span class="font-code-md text-code-md text-xs text-outline">~25 Hours</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Professor Messer</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed font-medium">Free CompTIA Security+ &amp; Network+ Video Series</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Comprehensive, beautifully organized video courses matching the full official exam objectives from start to finish.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Explains complex technical topics calmly, clearly, and with great graphics.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">Video Lessons</span>
+<a class="text-primary-fixed font-semibold hover:underline flex items-center gap-1" href="https://www.professormesser.com" rel="noopener noreferrer" target="_blank">Watch Free ↗</a>
+</div>
+</div>
+<!-- Resource 4: PortSwigger Web Security Academy -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-tertiary-container/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">100% FREE</span>
+<span class="font-code-md text-code-md text-xs text-outline">Interactive Labs</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">PortSwigger Academy</h3>
+<p class="font-body-sm text-body-sm text-tertiary-fixed font-medium">Free Web Application Security Course</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Created by the authors of Burp Suite. Clear articles, interactive sandbox labs, and walk-through solutions for web security flaws.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Zero installation required; step-by-step guidance on SQLi, XSS, and CSRF.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">AppSec Training</span>
+<a class="text-tertiary-container font-semibold hover:underline flex items-center gap-1" href="https://portswigger.net/web-security" rel="noopener noreferrer" target="_blank">Start Academy ↗</a>
+</div>
+</div>
+<!-- Resource 5: CyberSeek -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-primary-container/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">FREE CAREER TOOL</span>
+<span class="font-code-md text-code-md text-xs text-outline">Live Data</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">CyberSeek Career Heatmap</h3>
+<p class="font-body-sm text-body-sm text-primary font-medium">Real-World Security Jobs &amp; Demand Explorer</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        An interactive career pathway tool sponsored by NIST showing real salaries, open roles, and which certifications employers actually ask for.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Tells you exactly what entry-level jobs exist so you don't study in the dark.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">Career Planning</span>
+<a class="text-primary-container font-semibold hover:underline flex items-center gap-1" href="https://www.cyberseek.org" rel="noopener noreferrer" target="_blank">Explore Roles ↗</a>
+</div>
+</div>
+<!-- Resource 6: GitHub Curated Guides -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 hover:border-secondary-container/40 transition-all flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed font-label-xs text-label-xs font-bold">OPEN SOURCE</span>
+<span class="font-code-md text-code-md text-xs text-outline">Community</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary">Awesome-Hacking &amp; BlueTeam</h3>
+<p class="font-body-sm text-body-sm text-secondary-fixed font-medium">Free Cheatsheets, Roadmaps &amp; Tools</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Curated repositories containing free books, handy cheatsheets for commands, and recommended free YouTube channels.
+      </p>
+<div class="p-2.5 rounded bg-surface-container text-xs text-on-surface-variant">
+<strong class="text-secondary-fixed">Why it helps beginners:</strong> Quick reference whenever you forget a Linux command or need study notes.
+      </div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-xs">
+<span class="font-label-xs text-label-xs text-outline">Reference Guides</span>
+<a class="text-secondary-fixed font-semibold hover:underline flex items-center gap-1" href="#beginner-faq">Browse FAQ ↓</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: FREQUENTLY ASKED BEGINNER QUESTIONS (FAQ) -->
+<section class="relative w-full py-space-xl px-margin bg-surface" id="beginner-faq">
+<div class="max-w-4xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Intro -->
+<div class="text-center flex flex-col items-center">
+<span class="font-label-xs text-label-xs text-primary-container uppercase tracking-widest px-2.5 py-1 rounded bg-primary-container/10 border border-primary-container/20">COMMON MYTHS BUSTED</span>
+<h2 class="font-headline-xl text-headline-xl font-bold text-primary mt-2">Frequently Asked Beginner Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+    Honest answers to the most common worries students and career switchers have before starting.
+  </p>
+</div>
+<!-- Accordion / Q&A Cards -->
+<div class="flex flex-col gap-space-md">
+<!-- FAQ 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Do I need a Computer Science degree or intense coding skills?</h3>
+</div>
+<div class="pl-11 font-body-md text-body-md text-on-surface-variant leading-relaxed space-y-2">
+<p>
+<strong class="text-secondary-fixed">No! You do not need a CS degree or master-level coding skills.</strong> Many successful analysts transitioned from completely unrelated careers like retail, teaching, accounting, or military service.
+      </p>
+<p>
+        What you <em>do</em> need is strong curiosity, solid troubleshooting skills, and an eagerness to understand how computer systems fit together. Down the road, writing basic 10-line Python or Bash scripts will make your life easier, but you can learn that on the fly as you practice.
+      </p>
+</div>
+</div>
+<!-- FAQ 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-secondary-container/10 flex items-center justify-center text-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[20px]">workspace_premium</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Which certification should I get first?</h3>
+</div>
+<div class="pl-11 font-body-md text-body-md text-on-surface-variant leading-relaxed space-y-2">
+<p>
+        The gold standard entry-level certification is <strong class="text-primary">CompTIA Security+</strong>. It is globally recognized, requested by government and corporate recruiters alike, and covers the essential security vocabulary and concepts.
+      </p>
+<p>
+        If you want a gentler, more budget-friendly introduction, the <strong class="text-primary-fixed">Google Cybersecurity Certificate</strong> on Coursera is another great option to build confidence and learn beginner Python and SQL basics.
+      </p>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-tertiary-container/10 flex items-center justify-center text-tertiary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">How many hours should I study each week?</h3>
+</div>
+<div class="pl-11 font-body-md text-body-md text-on-surface-variant leading-relaxed space-y-2">
+<p>
+        A realistic and sustainable pace for working adults or students is <strong class="text-secondary-fixed">5 to 10 hours per week</strong> (for instance, 1 hour on weeknights and 3 hours over the weekend).
+      </p>
+<p>
+        Consistency beats cramming. At 7 hours a week, most beginners comfortably complete their foundation learning and earn their first certification within 3 to 6 months without burning out.
+      </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CALL TO ACTION FINAL SECTION -->
+<section class="relative w-full py-space-xl px-margin bg-surface-container-low overflow-hidden">
+<div class="max-w-5xl mx-auto rounded-2xl bg-surface-container p-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-[0_0_50px_rgba(0,0,0,0.8)] border border-primary-container/20 relative">
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-primary-container/15 blur-[90px] rounded-full pointer-events-none"></div>
+<div class="absolute -bottom-20 -right-20 w-64 h-64 bg-secondary-container/15 blur-[90px] rounded-full pointer-events-none"></div>
+<div class="flex flex-col gap-space-xs z-10 max-w-xl">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase tracking-widest font-bold">READY TO START YOUR JOURNEY?</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary">
+      Your First Step Begins Today
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+      Bookmark this hub, jump into Step 1, and take it one concept at a time. The cybersecurity community welcomes you!
+    </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-space-sm shrink-0 z-10">
+<a class="px-space-lg py-3 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold tracking-wider uppercase shadow-[0_0_20px_rgba(0,243,255,0.4)] hover:bg-primary transition-all duration-200 text-center" href="#foundation-steps">
+      Start Step 1
+    </a>
+<a class="px-space-lg py-3 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary-container font-label-md text-label-md font-bold tracking-wider uppercase transition-all duration-200 text-center" href="#free-resources">
+      Browse Free Labs
+    </a>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">COMMUNITY STATUS</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-secondary-container/20 text-secondary-fixed border border-secondary-container/30">OPEN TO EVERYONE</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">school</span><span>Free beginner curriculum &amp; roadmaps updated regularly</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">COST: $0 / FREE</span><span class="font-label-xs text-label-xs text-secondary-fixed">BEGINNER-FRIENDLY</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant">A friendly, approachable, and distraction-free learning guide dedicated to helping aspiring tech enthusiasts discover cybersecurity from scratch.</p></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Beginner Steps</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#foundation-steps">Step 1: Computer &amp; Networking</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#foundation-steps">Step 2: Linux &amp; Command Line</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#foundation-steps">Step 3: Core Security Concepts</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#security-domains">Explore the 4 Career Domains</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Free Practice Labs</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#free-resources">TryHackMe (Pre-Security)</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#free-resources">OverTheWire Bandit Game</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#free-resources">Professor Messer Videos</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#free-resources">PortSwigger Academy</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Help &amp; Guidance</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#beginner-faq">Do I need a CS Degree?</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#beginner-faq">First Certifications Guide</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#beginner-faq">Study Schedule Tips</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Community Study Discord</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs"><span class="text-outline">© Kataksh Cybertech Hub — Open educational roadmap for aspiring cybersecurity professionals.</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">All external lab trademarks belong to their respective creators.</p></div></footer></body></html>

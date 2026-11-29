@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#33353b","on-secondary-fixed":"#002110","on-primary-fixed":"#002022","outline-variant":"#3a494b","on-background":"#e2e2ea","tertiary-container":"#f1d1ff","tertiary-fixed-dim":"#e5b5ff","inverse-primary":"#00696f","inverse-surface":"#e2e2ea","on-primary":"#00373a","outline":"#849495","error":"#ffb4ab","secondary-fixed-dim":"#00e38b","surface-bright":"#37393f","primary-container":"#00f3ff","secondary":"#f5fff4","primary-fixed-dim":"#00dce6","surface-tint":"#00dce6","tertiary-fixed":"#f4d9ff","on-tertiary-fixed-variant":"#7000a8","secondary-fixed":"#56ffa8","secondary-container":"#16ff9e","background":"#111319","surface-container":"#1d2025","surface-container-low":"#191c21","primary":"#e3fdff","on-tertiary-container":"#9500df","on-error-container":"#ffdad6","primary-fixed":"#6ff6ff","on-surface-variant":"#b9cacb","surface-container-high":"#282a30","on-error":"#690005","surface-dim":"#111319","on-primary-container":"#006b71","surface":"#111319","on-surface":"#e2e2ea","surface-container-lowest":"#0c0e13","inverse-on-surface":"#2e3036","on-tertiary":"#4e0078","on-secondary-container":"#007243","on-primary-fixed-variant":"#004f53","surface-container-highest":"#33353b","on-tertiary-fixed":"#30004b","error-container":"#93000a","tertiary":"#fff6fd","on-secondary-fixed-variant":"#00522f","on-secondary":"#00391f"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem","space-md":"1rem","gutter-mobile":"0.75rem","margin":"2rem","margin-mobile":"1rem","space-lg":"1.5rem"},fontFamily:{"headline-sm":["Syne"],"display-lg":["Syne"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["JetBrains Mono"],"headline-xl":["Syne"],"headline-lg":["Syne"],"label-md":["JetBrains Mono"],"label-xs":["JetBrains Mono"],"headline-xl-mobile":["Syne"],"headline-lg-mobile":["Syne"],"code-md":["JetBrains Mono"],"display-lg-mobile":["Syne"]},fontSize:{"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">SYS.ONLINE v4.2</span></div></div></div><nav class="hidden 2xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cybersecurity-hub" href="#">Hub</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="red-team" href="#">Red Team</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a aria-current="page" class="px-space-sm py-space-xs rounded-lg uppercase tracking-wider transition-all whitespace-nowrap text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="dfir" href="#">DFIR &amp; Labs</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="grc" href="#">GRC Matrix</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="mind-map" href="#">Role Mind-Map</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="resource-vault" href="#">Vault</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cyber-range" href="#">Cyber Range</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md cursor-pointer hover:text-primary transition-colors"><span class="font-label-xs text-label-xs text-outline">CMD</span><span class="font-code-md text-code-md tracking-tight">[ Ctrl + K ]</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-error-container/20 shadow-[0_0_15px_rgba(255,180,171,0.25)]"><span class="h-2 w-2 rounded-full bg-error animate-pulse"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-error">Threat Level: ELEVATED</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" data-path="cyber-range" href="#"><span class="material-symbols-outlined text-[16px]">terminal</span><span>Access Terminal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Forensic Lab Status HUD Banner -->
+<section class="w-full px-margin py-space-md bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Title & Integrity Badge -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs uppercase bg-surface-container-high text-primary-fixed tracking-wider">LAB.ZONE // DELTA-09</span>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs uppercase bg-tertiary-container/20 text-tertiary-fixed tracking-wider">RESTRICTED EVIDENCE ACCESS</span>
+<span class="font-label-xs text-label-xs text-outline">SEC-CLEARANCE: TACTICAL-4</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight">DFIR Forensic Lab &amp; Evidence Triage</h1>
+<span class="font-label-md text-label-md text-secondary-fixed">LIVE v4.9</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          High-integrity memory parsing, volatile artifact extraction, bitstream image reconstruction, and static/dynamic malware disassembly suite under validated cryptographic custody.
+        </p>
+</div>
+<!-- Real-time Forensic Integrity Telemetry Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase text-outline">Custody Chain</span>
+<span class="material-symbols-outlined text-[14px] text-secondary-container">verified</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary-fixed">VALID</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant font-code-md">HMAC-SHA256 OK</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase text-outline">Hash Ledger</span>
+<span class="material-symbols-outlined text-[14px] text-primary-container">fingerprint</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">100% MATCH</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant font-code-md">Zero Bitdrift</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase text-outline">RAM Dumps</span>
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">memory</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed">4 ACTIVE</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant font-code-md">128 GiB Ingestion</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase text-outline">Volatility 3</span>
+<span class="h-2 w-2 rounded-full bg-secondary-fixed animate-ping"></span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary-fixed">ONLINE</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant font-code-md">Profile: Win11x64</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Evidence Order of Volatility Blueprint (Interactive Schema) -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">policy</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest">RFC 3227 Mandated Order</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Evidence Acquisition Protocol &amp; Volatility Gradient</h2>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-high px-space-md py-1.5 rounded-lg">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">lock</span>
+<span class="font-label-xs text-label-xs text-secondary-fixed">Hardware Write-Blocker ACTIVE on Bus /dev/sdb</span>
+</div>
+</div>
+<!-- Volatility Sequential Cascade Strip -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-space-sm relative">
+<!-- Stage 1 -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm relative overflow-hidden shadow-lg group hover:bg-surface-container-high transition-colors">
+<div class="absolute -right-2 -top-2 text-surface-container-highest/40 font-headline-xl text-headline-xl select-none">01</div>
+<div class="flex items-center gap-space-xs text-error">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span class="font-label-xs text-label-xs font-bold uppercase tracking-wider">Critical Volatility</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Registers &amp; Cache</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">L1/L2/L3 cache, CPU instruction pointer, running kernel state. Evaporates in nanoseconds.</p>
+<div class="mt-auto pt-space-xs flex items-center justify-between font-label-xs text-label-xs text-outline">
+<span>WINDOW</span>
+<span class="font-code-md text-error">&lt; 100ns</span>
+</div>
+</div>
+<!-- Stage 2 -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm relative overflow-hidden shadow-lg group hover:bg-surface-container-high transition-colors">
+<div class="absolute -right-2 -top-2 text-surface-container-highest/40 font-headline-xl text-headline-xl select-none">02</div>
+<div class="flex items-center gap-space-xs text-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">memory</span>
+<span class="font-label-xs text-label-xs font-bold uppercase tracking-wider">Volatile RAM</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Physical RAM Dump</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active decrypted payload, process execution trees, injected code, in-memory LSASS creds.</p>
+<div class="mt-auto pt-space-xs flex items-center justify-between font-label-xs text-label-xs text-outline">
+<span>TOOL</span>
+<span class="font-code-md text-primary-fixed">LiME / WinPmem</span>
+</div>
+</div>
+<!-- Stage 3 -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm relative overflow-hidden shadow-lg group hover:bg-surface-container-high transition-colors">
+<div class="absolute -right-2 -top-2 text-surface-container-highest/40 font-headline-xl text-headline-xl select-none">03</div>
+<div class="flex items-center gap-space-xs text-primary-container">
+<span class="material-symbols-outlined text-[20px]">lan</span>
+<span class="font-label-xs text-label-xs font-bold uppercase tracking-wider">Transient State</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Network Routing</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active socket connections, ARP cache, routing tables, and live raw socket streams.</p>
+<div class="mt-auto pt-space-xs flex items-center justify-between font-label-xs text-label-xs text-outline">
+<span>ARTIFACT</span>
+<span class="font-code-md text-primary">Netstat &amp; PCAP</span>
+</div>
+</div>
+<!-- Stage 4 -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm relative overflow-hidden shadow-lg group hover:bg-surface-container-high transition-colors">
+<div class="absolute -right-2 -top-2 text-surface-container-highest/40 font-headline-xl text-headline-xl select-none">04</div>
+<div class="flex items-center gap-space-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">save</span>
+<span class="font-label-xs text-label-xs font-bold uppercase tracking-wider">Non-Volatile</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Hard Disk &amp; NVMe</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">RAW (dd) / E01 bitstream acquisition, shadow copies, unallocated space, MFT, journal.</p>
+<div class="mt-auto pt-space-xs flex items-center justify-between font-label-xs text-label-xs text-outline">
+<span>METHOD</span>
+<span class="font-code-md text-secondary-fixed">E01 + WriteBlock</span>
+</div>
+</div>
+<!-- Stage 5 -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm relative overflow-hidden shadow-lg group hover:bg-surface-container-high transition-colors">
+<div class="absolute -right-2 -top-2 text-surface-container-highest/40 font-headline-xl text-headline-xl select-none">05</div>
+<div class="flex items-center gap-space-xs text-outline">
+<span class="material-symbols-outlined text-[20px]">archive</span>
+<span class="font-label-xs text-label-xs font-bold uppercase tracking-wider">Persistent Media</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Archival &amp; Backups</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cloud cold storage snapshots, LTO magnetic tapes, printouts, optical medium records.</p>
+<div class="mt-auto pt-space-xs flex items-center justify-between font-label-xs text-label-xs text-outline">
+<span>LIFESPAN</span>
+<span class="font-code-md text-on-surface-variant">Years+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialized Forensic Sub-Domains Mosaic -->
+<section class="w-full px-margin py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="h-2 w-2 rounded-full bg-primary-container"></span>
+<span class="font-label-xs text-label-xs uppercase text-primary-container tracking-wider">TACTICAL SPECIALIZATIONS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">5 Pillars of Advanced Forensic Engineering</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Modular deep-dive domains from low-level silicon to high-level timeline correlation.</p>
+</div>
+<!-- Specialized Modules Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- 1. Host & Disk Forensics (7 cols) -->
+<div class="lg:col-span-7 p-space-lg rounded-2xl bg-surface-container-low shadow-xl flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[28px] text-primary-container">hard_drive_2</span>
+<div>
+<span class="font-label-xs text-label-xs uppercase text-outline">SUB-DOMAIN 01</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Host &amp; Disk Forensics</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-surface-container text-primary">ARTIFACT EXTRACTION</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Forensic analysis of non-volatile storage mediums. Deep parsing of modern NTFS, APFS, and EXT4 file systems to locate execution traces, wiped records, and file modification anomalies.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container">
+<span class="font-headline-sm text-body-md font-bold text-secondary-fixed">NTFS $MFT &amp; $LogFile</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Master File Table 1024-byte record reconstruction, detecting timestomping ($STANDARD_INFO vs $FILE_NAME).</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<span class="font-headline-sm text-body-md font-bold text-secondary-fixed">Windows Registry Hives</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">SAM, SYSTEM, SOFTWARE, NTUSER.dat parsing for persistence keys, mounted devices, and user run accounts.</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<span class="font-headline-sm text-body-md font-bold text-secondary-fixed">Event Logs (.evtx)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Security 4624/4625 login forensics, 7045 service creation, Sysmon Event ID 1 (Process), 3 (Net), 10 (Injection).</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<span class="font-headline-sm text-body-md font-bold text-secondary-fixed">Amcache &amp; Shimcache</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Application Compatibility Database evidence tracking binary execution even after targeted file deletion.</p>
+</div>
+</div>
+</div>
+<!-- 2. Memory Forensics & Volatility (5 cols) -->
+<div class="lg:col-span-5 p-space-lg rounded-2xl bg-surface-container-low shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[28px] text-tertiary-fixed">memory</span>
+<div>
+<span class="font-label-xs text-label-xs uppercase text-outline">SUB-DOMAIN 02</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Memory &amp; Volatility</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-tertiary-container/20 text-tertiary-fixed">VOLATILITY 3</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Unraveling in-memory persistence and stealth execution techniques that never touch disk storage.
+          </p>
+<div class="flex flex-col gap-space-xs font-code-md text-code-md bg-surface-container p-space-sm rounded-lg">
+<div class="flex items-center justify-between text-outline">
+<span>PLUGIN</span>
+<span>TACTICAL TARGET</span>
+</div>
+<div class="flex items-center justify-between text-tertiary-fixed">
+<span>windows.pslist.PsList</span>
+<span class="text-on-surface">EPROCESS linked list</span>
+</div>
+<div class="flex items-center justify-between text-tertiary-fixed">
+<span>windows.psscan.PsScan</span>
+<span class="text-on-surface">Unlinked DKOM hidden tasks</span>
+</div>
+<div class="flex items-center justify-between text-tertiary-fixed">
+<span>windows.malfind</span>
+<span class="text-on-surface">PAGE_EXECUTE_READWRITE</span>
+</div>
+<div class="flex items-center justify-between text-tertiary-fixed">
+<span>windows.netscan</span>
+<span class="text-on-surface">Active TCP socket handles</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container text-body-sm text-on-surface-variant">
+<span class="font-headline-sm text-body-sm font-bold text-primary">Reflective DLL Injection:</span> Pinpoint memory sections injected with unhooked binaries bypassing AV/EDR runtime sensors.
+          </div>
+</div>
+<!-- 3. Network Forensics & PCAP Analysis (5 cols) -->
+<div class="lg:col-span-5 p-space-lg rounded-2xl bg-surface-container-low shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[28px] text-primary-fixed">public</span>
+<div>
+<span class="font-label-xs text-label-xs uppercase text-outline">SUB-DOMAIN 03</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Network Forensics &amp; PCAP</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-surface-container text-primary-fixed">ZEEK / SURICATA</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Reconstructing wire-level telemetry. Packet payload extraction, DNS tunneling identification, and TLS keylog decryptions.
+          </p>
+<ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container mt-1">check_circle</span>
+<span><strong>Wireshark Stream Reassembly:</strong> TCP follow-stream parsing for exfiltrated archives and command-and-control beacon traffic.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container mt-1">check_circle</span>
+<span><strong>Zeek Protocol Extraction:</strong> Synthesizing high-fidelity conn.log, dns.log, and http.log structured feeds.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container mt-1">check_circle</span>
+<span><strong>TLS Decryption Handshake:</strong> Injecting SSLKEYLOGFILE artifacts into analyzers to reveal encrypted payload contents.</span>
+</li>
+</ul>
+</div>
+<!-- 4. Malware Reverse Engineering (7 cols) -->
+<div class="lg:col-span-7 p-space-lg rounded-2xl bg-surface-container-low shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[28px] text-error">bug_report</span>
+<div>
+<span class="font-label-xs text-label-xs uppercase text-outline">SUB-DOMAIN 04</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Malware Reverse Engineering</h3>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-error-container/20 text-error">GHIDRA // IDA PRO</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Deconstructing compiled adversarial binaries (PE, ELF, Mach-O), unpackers, shellcode decryptors, and ransomware crypto-routines.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md text-primary font-bold">Static Triage</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">PE headers, IAT import parsing, high entropy section flags (UPX/packed), XOR strings decoding.</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md text-primary font-bold">Dynamic Sandbox</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Detonation inside Any.Run, CAPEv2, monitoring API calls, injected child processes, and DNS beacons.</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md text-primary font-bold">Disasm &amp; Debug</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">x64dbg / Ghidra decompiler breakpoints, tracing anti-analysis loops, IsDebuggerPresent bypass.</p>
+</div>
+</div>
+</div>
+<!-- 5. Incident Timeline Reconstruction & RCA (Full 12 cols) -->
+<div class="lg:col-span-12 p-space-lg rounded-2xl bg-surface-container-low shadow-xl flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[24px] text-secondary-fixed">schedule</span>
+<span class="font-label-xs text-label-xs uppercase text-outline">SUB-DOMAIN 05</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Incident Timeline Reconstruction &amp; Root Cause Analysis (RCA)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Correlating heterogeneous telemetry across thousands of systems. Powered by Plaso / Log2Timeline into unified "Super-timelines" to discover precise patient-zero entry points, lateral traversal paths, and exfiltration timestamps.
+            </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<div class="px-space-md py-space-sm rounded-lg bg-surface-container text-center">
+<div class="font-headline-sm text-headline-sm text-secondary-container">1.2M+</div>
+<div class="font-label-xs text-label-xs text-outline">Events Indexed/Sec</div>
+</div>
+<div class="px-space-md py-space-sm rounded-lg bg-surface-container text-center">
+<div class="font-headline-sm text-headline-sm text-primary-container">Plaso v2024</div>
+<div class="font-label-xs text-label-xs text-outline">Super-timeline Core</div>
+</div>
+<button class="px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-md hover:bg-primary transition-all flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">timeline</span>
+<span>Execute Timeline Sorter</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Artifact Inspection Workbench -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]">biotech</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest">TACTICAL WORKBENCH</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Windows Forensic Artifact Parser</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Select an artifact vector to inspect raw parsed forensic telemetry and operational significance.</p>
+</div>
+<div class="flex items-center gap-space-xs text-outline font-label-xs text-label-xs">
+<span>PARSER ENGINE: RUST-VOLATILITY-SYS</span>
+</div>
+</div>
+<!-- Workbench Interactive Display -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Artifact Vector Selector (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-xs" id="artifact-buttons">
+<button class="artifact-nav-btn text-left p-space-md rounded-xl bg-surface-container-high border-l-4 border-primary-container transition-all flex flex-col gap-1 shadow-md" onclick="switchArtifact('prefetch')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-primary">Prefetch Files (.pf)</span>
+<span class="font-label-xs text-label-xs text-primary-container font-code-md">EXEC ARTIFACT</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">C:\Windows\Prefetch execution proof and run counts.</span>
+</button>
+<button class="artifact-nav-btn text-left p-space-md rounded-xl bg-surface-container transition-all flex flex-col gap-1 shadow-md hover:bg-surface-container-high" onclick="switchArtifact('lnk')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">LNK Shortcuts &amp; Jump Lists</span>
+<span class="font-label-xs text-label-xs text-outline font-code-md">FILE ACCESS</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Target MAC timestamps, volume serials, file sizes.</span>
+</button>
+<button class="artifact-nav-btn text-left p-space-md rounded-xl bg-surface-container transition-all flex flex-col gap-1 shadow-md hover:bg-surface-container-high" onclick="switchArtifact('shellbags')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Shellbags Registry Keys</span>
+<span class="font-label-xs text-label-xs text-outline font-code-md">FOLDER BROWSING</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Proof of deleted folder traversal in Explorer.</span>
+</button>
+<button class="artifact-nav-btn text-left p-space-md rounded-xl bg-surface-container transition-all flex flex-col gap-1 shadow-md hover:bg-surface-container-high" onclick="switchArtifact('srum')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">SRUM Database</span>
+<span class="font-label-xs text-label-xs text-outline font-code-md">SYSTEM USAGE</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Network bytes exfiltrated by application over 30-days.</span>
+</button>
+<button class="artifact-nav-btn text-left p-space-md rounded-xl bg-surface-container transition-all flex flex-col gap-1 shadow-md hover:bg-surface-container-high" onclick="switchArtifact('usn')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">USN Change Journal ($J)</span>
+<span class="font-label-xs text-label-xs text-outline font-code-md">FS TRANSACTION</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Record of every file creation, rename, and deletion.</span>
+</button>
+</div>
+<!-- Terminal Output Viewport (8 cols) -->
+<div class="lg:col-span-8 rounded-xl bg-surface-container-lowest p-space-md shadow-2xl flex flex-col gap-space-sm font-code-md">
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-2 rounded-lg">
+<div class="flex items-center gap-space-xs">
+<span class="h-3 w-3 rounded-full bg-error"></span>
+<span class="h-3 w-3 rounded-full bg-secondary-fixed"></span>
+<span class="h-3 w-3 rounded-full bg-primary-container"></span>
+<span class="ml-2 font-label-xs text-label-xs text-outline">EVIDENCE_DUMP: WIN11_VOLATILE_EVAL.RAW</span>
+</div>
+<span class="font-label-xs text-label-xs text-primary-fixed" id="artifact-status">PARSING_COMPLETE [0.003s]</span>
+</div>
+<div class="p-space-sm text-code-md text-on-surface overflow-x-auto min-h-[300px]" id="artifact-display">
+<!-- Dynamic Injection Slot -->
+<div class="flex flex-col gap-2">
+<div class="text-secondary-fixed">&gt; artifact_extractor.py --target C:\Windows\Prefetch\MIMIKATZ.EXE-84E3AB21.pf --format=json</div>
+<div class="text-outline">{</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"executable_name"</span>: <span class="text-tertiary-fixed">"MIMIKATZ.EXE"</span>,</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"hash_variant"</span>: <span class="text-tertiary-fixed">"0x84E3AB21"</span>,</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"run_count"</span>: <span class="text-secondary-fixed">14</span>,</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"last_run_time_utc"</span>: <span class="text-primary">"2025-02-18 03:42:19.492014"</span>,</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"previous_run_times"</span>: [</div>
+<div class="pl-8 text-on-surface-variant">"2025-02-18 03:20:11.103991", "2025-02-17 21:04:12.871230"</div>
+<div class="pl-4 text-on-surface">],</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"loaded_dll_artifacts"</span>: [</div>
+<div class="pl-8 text-tertiary-fixed">"\DEVICE\HARDDISKVOLUME3\WINDOWS\SYSTEM32\NTDLL.DLL",</div>
+<div class="pl-8 text-tertiary-fixed">"\DEVICE\HARDDISKVOLUME3\WINDOWS\SYSTEM32\SECUR32.DLL",</div>
+<div class="pl-8 text-error">"\DEVICE\HARDDISKVOLUME3\TEMP\SVCHOST_INJECT.DLL"</div>
+<div class="pl-4 text-on-surface">],</div>
+<div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-error font-bold">"CONFIRMED_CREDENTIAL_DUMPING_EXECUTION"</span></div>
+<div class="text-outline">}</div>
+</div>
+</div>
+<div class="mt-auto pt-space-xs flex items-center justify-between text-outline text-label-xs border-t border-surface-variant/40">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary-fixed">terminal</span>
+              Forensic Parser v2.8-CLI
+            </span>
+<span class="text-primary-fixed">Encoding: UTF-8 / Little-Endian</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- DFIR Roles & Salary Pathways -->
+<section class="w-full px-margin py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">workspace_premium</span>
+<span class="font-label-xs text-label-xs uppercase text-secondary-fixed tracking-wider">TACTICAL TALENT TRACKS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">DFIR Career Hierarchy &amp; Market Compensation</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Validated enterprise salary bands for verified practitioners with defense-grade capabilities.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Tier 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-surface-container-high text-primary">LEVEL 01</span>
+<span class="font-label-xs text-label-xs text-outline">TRIAGE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Incident Responder / Triage Analyst</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Initial containment, fast-triage collection, host isolation, and preliminary alert correlation during active enterprise incidents.
+            </p>
+</div>
+<div class="flex flex-col gap-1 pt-space-md">
+<span class="font-label-xs text-label-xs text-outline uppercase">Compensation Band</span>
+<span class="font-headline-sm text-headline-sm text-secondary-fixed">$90,000 – $115,000</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Base + On-Call Incident Differential</span>
+</div>
+</div>
+<!-- Tier 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-surface-container-high text-primary-fixed">LEVEL 02</span>
+<span class="font-label-xs text-label-xs text-outline">LAB EXAMINER</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Digital Forensic Examiner</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Deep dead-box disk parsing, courtroom-admissible evidence reporting, expert testimony documentation, and cloud VM forensic extraction.
+            </p>
+</div>
+<div class="flex flex-col gap-1 pt-space-md">
+<span class="font-label-xs text-label-xs text-outline uppercase">Compensation Band</span>
+<span class="font-headline-sm text-headline-sm text-primary-container">$115,000 – $145,000</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Base + Expert Witness Stipends</span>
+</div>
+</div>
+<!-- Tier 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-tertiary-container/20 text-tertiary-fixed">LEVEL 03</span>
+<span class="font-label-xs text-label-xs text-outline">REVERSER</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Malware Reverse Engineer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Assembly disassembly, payload deobfuscation, zero-day vector analysis, C2 protocol emulation, and cryptographic key extraction.
+            </p>
+</div>
+<div class="flex flex-col gap-1 pt-space-md">
+<span class="font-label-xs text-label-xs text-outline uppercase">Compensation Band</span>
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed">$140,000 – $180,000+</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Base + High-Priority Exploit Retainers</span>
+</div>
+</div>
+<!-- Tier 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-surface-container-high text-error">LEVEL 04</span>
+<span class="font-label-xs text-label-xs text-outline">COMMAND LEAD</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Principal Breach Lead / Director</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Orchestrating multi-million dollar ransomware incident responses, executive crisis communication, and nation-state threat remediation.
+            </p>
+</div>
+<div class="flex flex-col gap-1 pt-space-md">
+<span class="font-label-xs text-label-xs text-outline uppercase">Compensation Band</span>
+<span class="font-headline-sm text-headline-sm text-error">$180,000 – $250,000+</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Base + Equity + Breach Success Bonuses</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Leading DFIR Certifications & Toolkits Arsenal -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">military_tech</span>
+<span class="font-label-xs text-label-xs uppercase text-primary tracking-wider">ARSENAL &amp; CREDENTIALS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Elite Certification Grid &amp; Forensic Tooling</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Certifications Track -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col gap-space-md shadow-xl">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-primary">Target Certifications</h3>
+<span class="font-label-xs text-label-xs text-outline">GIAC &amp; OFFSEC ALIGNED</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-primary">GCFA // SANS FOR508</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Advanced Incident Response, Threat Hunting, &amp; Enterprise DFIR</span>
+</div>
+<span class="px-2 py-1 rounded font-label-xs text-label-xs bg-primary-container text-on-primary-container font-bold">GOLD STANDARD</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-primary">GREM // SANS FOR610</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reverse-Engineering Malware: Malware Analysis Tools &amp; Techniques</span>
+</div>
+<span class="px-2 py-1 rounded font-label-xs text-label-xs bg-tertiary-container/20 text-tertiary-fixed font-bold">REVERSE SPECIALIST</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md font-bold text-primary">GCFE // SANS FOR500</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Windows Forensic Examinations &amp; In-Depth Artifact Analysis</span>
+</div>
+<span class="px-2 py-1 rounded font-label-xs text-label-xs bg-surface-container-high text-primary-fixed font-bold">HOST MASTERY</span>
+</div>
+</div>
+</div>
+<!-- Tooling Matrix -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col gap-space-md shadow-xl">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-primary">Forensic Lab Tooling</h3>
+<span class="font-label-xs text-label-xs text-secondary-fixed">TACTICAL STACK READY</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md font-bold text-primary-container">Velociraptor</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Enterprise endpoint monitoring, live hunting with VQL queries.</p>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md font-bold text-primary-container">Autopsy &amp; Sleuth Kit</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Open-source digital forensics platform for disk image investigations.</p>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md font-bold text-primary-container">FTK Imager / EnCase</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bit-by-bit physical disk copy generation with live SHA hashes.</p>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex flex-col gap-1">
+<span class="font-headline-sm text-body-md font-bold text-primary-container">Volatility 3 / Rekall</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Memory analysis framework for Windows, Linux, and macOS dumps.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Terminal Switcher Logic -->
+<script>
+    const artifactData = {
+      prefetch: {
+        status: "PARSING_COMPLETE [0.003s]",
+        code: `<div class="flex flex-col gap-2">
+  <div class="text-secondary-fixed">&gt; artifact_extractor.py --target C:\\Windows\\Prefetch\\MIMIKATZ.EXE-84E3AB21.pf --format=json</div>
+  <div class="text-outline">{</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"executable_name"</span>: <span class="text-tertiary-fixed">"MIMIKATZ.EXE"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"hash_variant"</span>: <span class="text-tertiary-fixed">"0x84E3AB21"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"run_count"</span>: <span class="text-secondary-fixed">14</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"last_run_time_utc"</span>: <span class="text-primary">"2025-02-18 03:42:19.492014"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"previous_run_times"</span>: [</div>
+  <div class="pl-8 text-on-surface-variant">"2025-02-18 03:20:11.103991", "2025-02-17 21:04:12.871230"</div>
+  <div class="pl-4 text-on-surface">],</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"loaded_dll_artifacts"</span>: [</div>
+  <div class="pl-8 text-tertiary-fixed">"\\DEVICE\\HARDDISKVOLUME3\\WINDOWS\\SYSTEM32\\NTDLL.DLL",</div>
+  <div class="pl-8 text-tertiary-fixed">"\\DEVICE\\HARDDISKVOLUME3\\WINDOWS\\SYSTEM32\\SECUR32.DLL",</div>
+  <div class="pl-8 text-error">"\\DEVICE\\HARDDISKVOLUME3\\TEMP\\SVCHOST_INJECT.DLL"</div>
+  <div class="pl-4 text-on-surface">],</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-error font-bold">"CONFIRMED_CREDENTIAL_DUMPING_EXECUTION"</span></div>
+  <div class="text-outline">}</div>
+</div>`
+      },
+      lnk: {
+        status: "PARSING_COMPLETE [0.005s]",
+        code: `<div class="flex flex-col gap-2">
+  <div class="text-secondary-fixed">&gt; lnk_parser.exe --file "C:\\Users\\admin\\Recent\\Confidential_Exfil.docx.lnk"</div>
+  <div class="text-outline">{</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"target_relative_path"</span>: <span class="text-tertiary-fixed">"..\\..\\AppData\\Local\\Temp\\Confidential_Exfil.docx"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"target_file_size_bytes"</span>: <span class="text-secondary-fixed">849201</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"drive_type"</span>: <span class="text-primary">"DRIVE_REMOVABLE (USB Thumbdrive)"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"volume_serial_number"</span>: <span class="text-primary-container">"0x4C3A-99F1"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"target_created_timestamp"</span>: <span class="text-outline">"2025-02-18 01:15:02.000 UTC"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"target_modified_timestamp"</span>: <span class="text-outline">"2025-02-18 03:39:10.000 UTC"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"local_machine_mac_id"</span>: <span class="text-tertiary-fixed">"00:1A:2B:3C:4D:5E"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-secondary-container font-bold">"PROVEN_FILE_OPENING_VIA_EXTERNAL_STORAGE"</span></div>
+  <div class="text-outline">}</div>
+</div>`
+      },
+      shellbags: {
+        status: "PARSING_COMPLETE [0.004s]",
+        code: `<div class="flex flex-col gap-2">
+  <div class="text-secondary-fixed">&gt; shellbags_viewer.py --hive UsrClass.dat --user "svc_deploy"</div>
+  <div class="text-outline">{</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"bagpath"</span>: <span class="text-tertiary-fixed">"Local Settings\\Software\\Microsoft\\Windows\\Shell\\Bags\\182\\Shell"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"folder_name"</span>: <span class="text-primary">"\\\\192.168.1.150\\c$\\Finance_Backups"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"folder_type"</span>: <span class="text-outline">"Network Shared Storage"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"first_browsed_time"</span>: <span class="text-secondary-fixed">"2025-02-18 02:45:11 UTC"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"last_browsed_time"</span>: <span class="text-secondary-fixed">"2025-02-18 03:30:45 UTC"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"folder_currently_exists_on_disk"</span>: <span class="text-error font-bold">false</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-tertiary-fixed font-bold">"RECON_OF_DELETED_OR_UNMOUNTED_DIRECTORY_CONFIRMED"</span></div>
+  <div class="text-outline">}</div>
+</div>`
+      },
+      srum: {
+        status: "PARSING_COMPLETE [0.007s]",
+        code: `<div class="flex flex-col gap-2">
+  <div class="text-secondary-fixed">&gt; srum_dump.exe --database C:\\Windows\\System32\\sru\\SRUDB.dat</div>
+  <div class="text-outline">{</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"app_identifier"</span>: <span class="text-error">"C:\\Users\\Public\\mega_uploader.exe"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"user_sid"</span>: <span class="text-primary">"S-1-5-21-39281-1001"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"bytes_sent_outbound"</span>: <span class="text-error font-bold">"18,492,108,800 (18.49 GB)"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"bytes_received"</span>: <span class="text-secondary-fixed">"1,048,576 (1 MB)"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"interface_type"</span>: <span class="text-outline">"ETHERNET (Realtek Gaming GbE)"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"timestamp_window_utc"</span>: <span class="text-tertiary-fixed">"2025-02-18 03:00:00 - 04:00:00"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-error font-bold">"MASSIVE_UNAUTHORIZED_DATA_EXFILTRATION_VERIFIED"</span></div>
+  <div class="text-outline">}</div>
+</div>`
+      },
+      usn: {
+        status: "PARSING_COMPLETE [0.002s]",
+        code: `<div class="flex flex-col gap-2">
+  <div class="text-secondary-fixed">&gt; usn_journal_parser.py -f "C:\\$Extend\\$UsnJrnl:$J"</div>
+  <div class="text-outline">{</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"usn_record_offset"</span>: <span class="text-outline">"0x000000049FA10"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"file_name"</span>: <span class="text-primary">"Company_Customer_DB.bak.enc"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"reason_flags"</span>: [</div>
+  <div class="pl-8 text-primary-container">"USN_REASON_FILE_CREATE",</div>
+  <div class="pl-8 text-primary-container">"USN_REASON_DATA_EXTEND",</div>
+  <div class="pl-8 text-error">"USN_REASON_FILE_DELETE"</div>
+  <div class="pl-4 text-on-surface">],</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"timestamp_utc"</span>: <span class="text-secondary-fixed">"2025-02-18 03:41:09.119 UTC"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"mft_reference_id"</span>: <span class="text-tertiary-fixed">"19284-3"</span>,</div>
+  <div class="pl-4 text-on-surface"><span class="text-primary-container">"forensic_finding"</span>: <span class="text-error font-bold">"RANSOMWARE_ENCRYPTION_AND_ORIGINAL_FILE_DELETION"</span></div>
+  <div class="text-outline">}</div>
+</div>`
+      }
+    };
+
+    function switchArtifact(type) {
+      const data = artifactData[type];
+      if (!data) return;
+
+      document.getElementById('artifact-status').innerText = data.status;
+      document.getElementById('artifact-display').innerHTML = data.code;
+
+      const buttons = document.querySelectorAll('.artifact-nav-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-surface-container-high', 'border-l-4', 'border-primary-container');
+        btn.classList.add('bg-surface-container');
+        const titleSpan = btn.querySelector('.font-bold');
+        if (titleSpan) {
+          titleSpan.classList.remove('text-primary');
+          titleSpan.classList.add('text-on-surface');
+        }
+      });
+
+      const currentBtn = event.currentTarget;
+      currentBtn.classList.add('bg-surface-container-high', 'border-l-4', 'border-primary-container');
+      currentBtn.classList.remove('bg-surface-container');
+      const title = currentBtn.querySelector('.font-bold');
+      if (title) {
+        title.classList.add('text-primary');
+        title.classList.remove('text-on-surface');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">DEFCON STATUS</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-error text-on-error">DEFCON 3</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-code-md text-code-md"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">sensors</span><span class="font-label-xs text-label-xs text-secondary-fixed">FEED LIVE:</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">Active exploit detected CVE-2025-1049 (Zero-Day Apache Vector) | Node 04 Mitigated</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">LATENCY: 14ms</span><span class="font-label-xs text-label-xs text-secondary-fixed">ENCRYPTION: AES-256-GCM</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Premier cybersecurity portal, specialized multi-domain roadmaps, and next-generation interactive cyber range engineered for defensive specialists and tactical operators.</p><div class="flex flex-wrap gap-space-xs mt-space-xs"><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">ISO/IEC 27001</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">SOC 2 TYPE II</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">NIST CSF 2.0</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">MITRE ATT&amp;CK</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Core Domains</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="red-team" href="#">Red Team Operations</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="dfir" href="#">DFIR &amp; Malware Lab</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="grc" href="#">GRC &amp; Risk Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Role Taxonomy Mind-Map</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Infrastructure</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cyber-range" href="#">Cyber Range Terminal</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Tactical Resource Vault</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cybersecurity-hub" href="#">Threat Intelligence Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Zero-Day Intelligence Feed</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Certification Matrix</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Grid &amp; Comms</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Encrypted Matrix Channel</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Operations Discord Grid</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Bug Bounty</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">PGP Public Keyring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Advisory Mailing List</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs"><span class="font-code-md text-code-md text-outline">SHA256: 48e89f2a03cf68b1a8d05e26c6d09c2a6bf9973273e970a2eb2d4869bbd1f9dc</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">RESTRICTED ENVIRONMENT. ALL TELEMETRY LOGGED. UNAUTHORIZED BREACH ATTEMPTS ARE MITIGATED AND PROSECUTED UNDER COMPUTER FRAUD AND ABUSE ACT (CFAA).</p></div></footer></body></html>

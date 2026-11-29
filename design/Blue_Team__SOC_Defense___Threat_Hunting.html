@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#33353b","on-secondary-fixed":"#002110","on-primary-fixed":"#002022","outline-variant":"#3a494b","on-background":"#e2e2ea","tertiary-container":"#f1d1ff","tertiary-fixed-dim":"#e5b5ff","inverse-primary":"#00696f","inverse-surface":"#e2e2ea","on-primary":"#00373a","outline":"#849495","error":"#ffb4ab","secondary-fixed-dim":"#00e38b","surface-bright":"#37393f","primary-container":"#00f3ff","secondary":"#f5fff4","primary-fixed-dim":"#00dce6","surface-tint":"#00dce6","tertiary-fixed":"#f4d9ff","on-tertiary-fixed-variant":"#7000a8","secondary-fixed":"#56ffa8","secondary-container":"#16ff9e","background":"#111319","surface-container":"#1d2025","surface-container-low":"#191c21","primary":"#e3fdff","on-tertiary-container":"#9500df","on-error-container":"#ffdad6","primary-fixed":"#6ff6ff","on-surface-variant":"#b9cacb","surface-container-high":"#282a30","on-error":"#690005","surface-dim":"#111319","on-primary-container":"#006b71","surface":"#111319","on-surface":"#e2e2ea","surface-container-lowest":"#0c0e13","inverse-on-surface":"#2e3036","on-tertiary":"#4e0078","on-secondary-container":"#007243","on-primary-fixed-variant":"#004f53","surface-container-highest":"#33353b","on-tertiary-fixed":"#30004b","error-container":"#93000a","tertiary":"#fff6fd","on-secondary-fixed-variant":"#00522f","on-secondary":"#00391f"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem","space-md":"1rem","gutter-mobile":"0.75rem","margin":"2rem","margin-mobile":"1rem","space-lg":"1.5rem"},fontFamily:{"headline-sm":["Syne"],"display-lg":["Syne"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["JetBrains Mono"],"headline-xl":["Syne"],"headline-lg":["Syne"],"label-md":["JetBrains Mono"],"label-xs":["JetBrains Mono"],"headline-xl-mobile":["Syne"],"headline-lg-mobile":["Syne"],"code-md":["JetBrains Mono"],"display-lg-mobile":["Syne"]},fontSize:{"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">SYS.ONLINE v4.2</span></div></div></div><nav class="hidden 2xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cybersecurity-hub" href="#">Hub</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="red-team" href="#">Red Team</a><a aria-current="page" class="px-space-sm py-space-xs rounded-lg uppercase tracking-wider transition-all whitespace-nowrap text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="dfir" href="#">DFIR &amp; Labs</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="grc" href="#">GRC Matrix</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="mind-map" href="#">Role Mind-Map</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="resource-vault" href="#">Vault</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cyber-range" href="#">Cyber Range</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md cursor-pointer hover:text-primary transition-colors"><span class="font-label-xs text-label-xs text-outline">CMD</span><span class="font-code-md text-code-md tracking-tight">[ Ctrl + K ]</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-error-container/20 shadow-[0_0_15px_rgba(255,180,171,0.25)]"><span class="h-2 w-2 rounded-full bg-error animate-pulse"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-error">Threat Level: ELEVATED</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" data-path="cyber-range" href="#"><span class="material-symbols-outlined text-[16px]">terminal</span><span>Access Terminal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Tactical HUD Ambient Mesh & Micro-Ticker -->
+<div class="relative w-full bg-surface-container-lowest px-margin py-space-xs overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-secondary-container/5 via-primary-container/5 to-transparent pointer-events-none"></div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm relative z-10 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-fixed"></span>
+</span>
+<span class="font-bold text-secondary-fixed tracking-widest uppercase">DEFENSE SECTOR: ALPHA-09</span>
+<span class="text-outline-variant font-light">|</span>
+<span class="font-code-md text-code-md text-on-surface">GRID ID: <span class="text-primary">SOC-GLOBAL-SYSLOG</span></span>
+</div>
+<div class="hidden lg:flex items-center gap-space-md">
+<span class="text-on-surface-variant">SURVEILLANCE NODE: <span class="text-secondary-fixed">HEALTHY (99.98%)</span></span>
+<span class="text-outline-variant">|</span>
+<span class="text-on-surface-variant">ANOMALY ENGINE: <span class="text-primary">HEURISTIC v6.12 ACTIVE</span></span>
+<span class="text-outline-variant">|</span>
+<span class="text-on-surface-variant">ISOLATION LOCKS: <span class="text-secondary-container">ARMED</span></span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-xs text-label-xs text-primary-fixed uppercase tracking-wider">SIGMA ENGINE v2.8</span>
+</div>
+</div>
+</div>
+<!-- Primary Cockpit / SOC Defense & Watch Center Banner -->
+<section class="relative w-full px-margin py-space-xl bg-surface-container-low overflow-hidden">
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-secondary-container/5 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 bottom-0 w-80 h-80 rounded-full bg-primary-container/5 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg relative z-10">
+<!-- Top Eyebrow & Status Row -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded-sm bg-secondary-container/10 text-secondary-fixed font-label-xs text-label-xs tracking-widest uppercase font-bold flex items-center gap-1.5 shadow-[0_0_12px_rgba(22,255,158,0.2)]">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+              BLUE TEAM BASTION
+            </span>
+<span class="text-outline text-label-xs font-label-xs font-semibold uppercase tracking-wider">// DEFENSIVE OPS</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight">
+            SOC Defense &amp; Cyber Watch Center
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            Real-time telemetry ingestion, proactive threat hunting infrastructure, and zero-dwell mitigation matrix engineered for tier-1 defensive superiority.
+          </p>
+</div>
+<!-- Rapid Actions Panel -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container-highest text-secondary-fixed font-label-md text-label-md uppercase tracking-wider font-bold shadow-md hover:bg-surface-variant hover:text-white transition-all duration-200 flex items-center gap-space-xs" id="toggle-isolation-btn">
+<span class="material-symbols-outlined text-[18px]">cell_wifi</span>
+<span>Simulate EDR Isolation</span>
+</button>
+<a class="px-space-md py-2.5 rounded-lg bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase tracking-wider font-extrabold shadow-[0_0_20px_rgba(22,255,158,0.35)] hover:bg-secondary-fixed hover:shadow-[0_0_28px_rgba(22,255,158,0.6)] transition-all duration-200 flex items-center gap-space-xs" href="#detection-lab">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span>Launch Rule Workbench</span>
+</a>
+</div>
+</div>
+<!-- Telemetry Quad Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
+<!-- Metric 1: MTTD -->
+<div class="p-space-md rounded-xl bg-surface-container-high relative overflow-hidden shadow-lg group hover:bg-surface-bright transition-all">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">MEAN TIME TO DETECT</span>
+<span class="material-symbols-outlined text-primary-container text-[20px]">radar</span>
+</div>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">14</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">MINS</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs">
+<span class="text-secondary-fixed font-label-xs text-label-xs font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">arrow_downward</span> 38% faster
+            </span>
+<span class="text-outline text-label-xs font-label-xs">vs. industry avg</span>
+</div>
+<!-- Sparkline Mini SVG -->
+<div class="mt-space-sm w-full h-8">
+<svg class="w-full h-full text-primary-container" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0,20 Q15,8 30,16 T60,10 T85,5 L100,3" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+<path d="M0,20 Q15,8 30,16 T60,10 T85,5 L100,3 L100,25 L0,25 Z" fill="currentColor" fill-opacity="0.1"></path>
+</svg>
+</div>
+</div>
+<!-- Metric 2: MTTC -->
+<div class="p-space-md rounded-xl bg-surface-container-high relative overflow-hidden shadow-lg group hover:bg-surface-bright transition-all">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">MEAN TIME TO CONTAIN</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">lock_clock</span>
+</div>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-secondary-fixed font-bold">&lt; 45</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">MINS</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs">
+<span class="text-secondary-fixed font-label-xs text-label-xs font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">bolt</span> Automated SOAR
+            </span>
+<span class="text-outline text-label-xs font-label-xs">92% automated</span>
+</div>
+<div class="mt-space-sm w-full h-8">
+<svg class="w-full h-full text-secondary-fixed" preserveaspectratio="none" viewbox="0 0 100 25">
+<path d="M0,22 L20,18 L40,20 L60,12 L80,9 L100,4" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+<path d="M0,22 L20,18 L40,20 L60,12 L80,9 L100,4 L100,25 L0,25 Z" fill="currentColor" fill-opacity="0.1"></path>
+</svg>
+</div>
+</div>
+<!-- Metric 3: Active SIEM Rules -->
+<div class="p-space-md rounded-xl bg-surface-container-high relative overflow-hidden shadow-lg group hover:bg-surface-bright transition-all">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">ACTIVE SIEM RULES</span>
+<span class="material-symbols-outlined text-primary text-[20px]">rule_folder</span>
+</div>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">1,420</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">RULES</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs">
+<span class="text-primary-container font-label-xs text-label-xs font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">update</span> 18 added today
+            </span>
+<span class="text-outline text-label-xs font-label-xs">Sigma / YARA</span>
+</div>
+<div class="mt-space-sm flex items-center gap-1.5">
+<div class="h-2 flex-1 rounded bg-surface-variant overflow-hidden">
+<div class="h-full bg-primary-container w-[78%]"></div>
+</div>
+<span class="font-code-md text-code-md text-primary-fixed">78% ATT&amp;CK</span>
+</div>
+</div>
+<!-- Metric 4: Dwell Time -->
+<div class="p-space-md rounded-xl bg-surface-container-high relative overflow-hidden shadow-lg group hover:bg-surface-bright transition-all">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-fixed/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">ADVERSARY DWELL TIME</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">timer_off</span>
+</div>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-headline-xl text-headline-xl text-secondary-fixed font-bold">0</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">DAYS [ZERO]</span>
+</div>
+<div class="mt-space-xs flex items-center gap-space-xs">
+<span class="text-secondary-fixed font-label-xs text-label-xs font-semibold flex items-center">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Zero Breaches
+            </span>
+<span class="text-outline text-label-xs font-label-xs">Active Perimeter</span>
+</div>
+<div class="mt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span>ISOLATION BUFFER:</span>
+<span class="text-secondary-fixed font-code-md text-code-md">100% UNCOMPROMISED</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: 5 Core Defensive Pillars Breakdown -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase tracking-widest font-semibold flex items-center gap-1.5">
+<span class="h-1.5 w-1.5 rounded-full bg-secondary-fixed"></span>
+            PILLAR ARCHITECTURE
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+            Defensive Operations Pillars
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Modular tactical disciplines engineered to neutralize advanced persistent threats (APTs), automate alert escalation, and harden cryptographic assets.
+        </p>
+</div>
+<!-- Bento Grid Layout for 5 Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Pillar 1: SOC Alert Triage & Response -->
+<div class="p-space-lg rounded-xl bg-surface-container relative flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[24px]">troubleshoot</span>
+</div>
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-primary tracking-widest uppercase">TIER 1/2/3 SOC</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Security Operations Center (SOC)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Systematic triage matrix separating low-fidelity alerts from high-consequence zero-day indicators. Multi-tier escalation workflows with dynamic false-positive suppression pipelines.
+            </p>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-2 py-1 rounded bg-surface-container-high text-primary-fixed font-code-md text-code-md text-xs">Runbook Execution</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">SLA Escalation</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">False-Positive Tuning</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span class="text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">done_all</span> 99.4% SLA adherence</span>
+<span class="text-outline">SOC-DOC #419</span>
+</div>
+</div>
+<!-- Pillar 2: SIEM / SOAR & Detection Engineering -->
+<div class="p-space-lg rounded-xl bg-surface-container relative flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[24px]">manage_search</span>
+</div>
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest uppercase">DETECTION ENG</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              SIEM / SOAR &amp; Detection Engineering
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Cross-platform correlation syntaxes, real-time telemetry streaming, and automated orchestration across Splunk SPL, Elastic KQL, and Microsoft Sentinel KQL rule engines.
+            </p>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-2 py-1 rounded bg-surface-container-high text-secondary-fixed font-code-md text-code-md text-xs">Sigma Cross-Compiler</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">YARA Engine</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">SOAR Playbooks</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span class="text-primary-container flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">bolt</span> Sub-second ingestion</span>
+<span class="text-outline">SIEM-ENG-V4</span>
+</div>
+</div>
+<!-- Pillar 3: Threat Hunting & CTI -->
+<div class="p-space-lg rounded-xl bg-surface-container relative flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[24px]">track_changes</span>
+</div>
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-primary-fixed tracking-widest uppercase">CTI &amp; INTEL</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Threat Hunting &amp; Intelligence
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Hypothesis-driven adversary sweeps mapping stealth operations against MITRE ATT&amp;CK, the Diamond Model of Intrusion, and deep automated IOC integration with MISP feeds.
+            </p>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-2 py-1 rounded bg-surface-container-high text-primary-fixed font-code-md text-code-md text-xs">MITRE Heatmaps</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">VirusTotal API</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">Diamond Adversary</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span class="text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">insights</span> 48 Active hunts</span>
+<span class="text-outline">CTI-MISP-FEED</span>
+</div>
+</div>
+<!-- Pillar 4: EDR / XDR & Endpoint Telemetry -->
+<div class="p-space-lg rounded-xl bg-surface-container relative flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[24px]">devices_other</span>
+</div>
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest uppercase">EDR / XDR</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Endpoint Detection &amp; Response
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Kernel-level behavioral hooks and telemetry capture using CrowdStrike Falcon, SentinelOne Singularity, and Wazuh open agents coupled with customized high-fidelity Sysmon configurations.
+            </p>
+<div class="flex flex-wrap gap-space-xs mt-space-xs">
+<span class="px-2 py-1 rounded bg-surface-container-high text-secondary-fixed font-code-md text-code-md text-xs">CrowdStrike RTR</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">Sysmon v15</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md text-xs">Process Tree Graph</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span class="text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">computer</span> 12,840 Agents active</span>
+<span class="text-outline">EDR-TELEMETRY</span>
+</div>
+</div>
+<!-- Pillar 5: Zero Trust Architecture & Identity -->
+<div class="p-space-lg rounded-xl bg-surface-container relative flex flex-col justify-between shadow-md hover:shadow-xl transition-all duration-300 md:col-span-2 lg:col-span-2">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[24px]">fingerprint</span>
+</div>
+<span class="font-label-xs text-label-xs px-2 py-0.5 rounded bg-surface-container-high text-primary-container tracking-widest uppercase">ZERO TRUST &amp; IAM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              Zero Trust Architecture &amp; Identity Protection
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Continuous identity verification with strict microsegmentation. Privileged Access Management (PAM), dynamic Entra ID / Okta conditional access, FIDO2 WebAuthn enforcement, and least-privilege egress filtering prevent lateral lateral adversary propagation.
+            </p>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs mt-space-xs">
+<div class="p-space-xs rounded bg-surface-container-high flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">PAM PROTOCOL</span>
+<span class="font-code-md text-code-md text-secondary-fixed">CyberArk JIT</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-high flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">MFA POLICY</span>
+<span class="font-code-md text-code-md text-primary">FIDO2 / Biometric</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-high flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">SEGMENTATION</span>
+<span class="font-code-md text-code-md text-secondary-fixed">Software-Defined</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container-high flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">TRUST SCORE</span>
+<span class="font-code-md text-code-md text-primary">Real-Time Risk 0-100</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span class="text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified_user</span> NIST SP 800-207 Compliant</span>
+<span class="text-outline">IAM-ZTA-GATEWAY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Interactive Detection Engineering Lab (Sigma / Splunk / YARA) -->
+<section class="w-full px-margin py-space-xl bg-surface-container-lowest" id="detection-lab">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-xs text-label-xs text-primary-container uppercase tracking-widest font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary-container">code</span>
+            DETECTION ARTIFACT WORKBENCH
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+            Interactive Detection Engineering Lab
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Inspect, switch, and copy production-grade rules engineered to catch critical credential theft, C2 beaconing, and living-off-the-land binaries.
+        </p>
+</div>
+<!-- Detection Console Card -->
+<div class="rounded-xl bg-surface-container-low shadow-2xl overflow-hidden">
+<!-- Workbench Toolbar & Switcher -->
+<div class="bg-surface-container-high px-space-md py-space-sm flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs overflow-x-auto py-1">
+<button class="detection-tab px-space-sm py-1.5 rounded-lg bg-secondary-container text-on-secondary-container font-label-xs text-label-xs font-bold uppercase tracking-wider flex items-center gap-1 transition-all" data-rule="pth" id="tab-pth">
+<span class="material-symbols-outlined text-[14px]">key</span>
+<span>Pass-the-Hash (Event 4624)</span>
+</button>
+<button class="detection-tab px-space-sm py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-xs text-label-xs font-bold uppercase tracking-wider hover:text-white flex items-center gap-1 transition-all" data-rule="cs" id="tab-cs">
+<span class="material-symbols-outlined text-[14px]">wifi_tethering</span>
+<span>Cobalt Strike Beaconing</span>
+</button>
+<button class="detection-tab px-space-sm py-1.5 rounded-lg bg-surface-container text-on-surface-variant font-label-xs text-label-xs font-bold uppercase tracking-wider hover:text-white flex items-center gap-1 transition-all" data-rule="lolbins" id="tab-lolbins">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+<span>LOLBins (Certutil Download)</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-lowest rounded px-1.5 py-1">
+<button class="format-btn px-2 py-0.5 rounded text-secondary-fixed bg-surface-container font-label-xs text-label-xs font-semibold" id="format-sigma">SIGMA</button>
+<button class="format-btn px-2 py-0.5 rounded text-outline hover:text-on-surface font-label-xs text-label-xs font-semibold" id="format-splunk">SPLUNK SPL</button>
+<button class="format-btn px-2 py-0.5 rounded text-outline hover:text-on-surface font-label-xs text-label-xs font-semibold" id="format-yara">YARA</button>
+</div>
+<button class="px-3 py-1 rounded bg-surface-container hover:bg-surface-variant text-primary-container font-label-xs text-label-xs font-bold uppercase flex items-center gap-1 transition-colors" id="copy-rule-btn">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span id="copy-status">Copy Rule</span>
+</button>
+</div>
+</div>
+<!-- Terminal Output Screen -->
+<div class="p-space-lg bg-surface-container-lowest relative font-code-md text-code-md">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm text-outline font-label-xs text-label-xs">
+<div class="flex items-center gap-2">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-yellow-400"></span>
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary-fixed"></span>
+<span class="ml-2 text-on-surface font-code-md" id="rule-file-name">win_security_pass_the_hash_logon.yml</span>
+</div>
+<div class="flex items-center gap-4">
+<span>ATT&amp;CK: <span class="text-secondary-fixed" id="rule-mitre">T1550.002</span></span>
+<span>SEVERITY: <span class="text-error font-bold" id="rule-severity">CRITICAL</span></span>
+</div>
+</div>
+<pre class="overflow-x-auto text-primary text-sm leading-relaxed font-code-md p-space-xs selection:bg-secondary-container selection:text-black" id="rule-code-block"><code>title: Potential Pass the Hash Logon Activity
+id: 54a7cbb0-2e06-4b44-a859-99450a8b9ef5
+status: production
+description: Detects logon events with LogonType 9 (NewCredentials) combined with NTLM authentication package and non-local network address.
+references:
+  - https://attack.mitre.org/techniques/T1550/002/
+author: Kataksh Threat Detection Ops
+date: 2025/03/12
+tags:
+  - attack.lateral_movement
+  - attack.t1550.002
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4624
+    LogonType: 9
+    LogonProcessName: 'seclogo'
+    AuthenticationPackageName: 'Negotiate'
+  filter:
+    TargetUserName|endswith: '$'
+  condition: selection and not filter
+falsepositives:
+  - Legitimate runas /netonly commands run by administrators
+level: high</code></pre>
+</div>
+<!-- Terminal Status Bar -->
+<div class="bg-surface-container px-space-md py-space-xs flex flex-wrap items-center justify-between text-outline-variant font-label-xs text-label-xs">
+<div class="flex items-center gap-space-sm">
+<span class="text-secondary-fixed flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+              SYNTAX VALIDATED (KATAKSH SIEM TESTER 4.2)
+            </span>
+<span>ENCODING: UTF-8</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="text-outline">TARGET: Windows Event Forwarding (WEF)</span>
+<span class="text-primary-container">SIGMA-AST: OK</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Incident Response Playbook Checklist & Triage Flowchart -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase tracking-widest font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">checklist</span>
+            NIST SP 800-61r2 PIPELINE
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+            Incident Response Playbook &amp; Triage Flow
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Live sequential execution framework. Select milestones to simulate containment protocols and review forensic verification gates.
+        </p>
+</div>
+<!-- Playbook Pipeline 5-Stage Stepper -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-space-sm">
+<!-- Phase 1: Identification -->
+<div class="p-space-md rounded-xl bg-surface-container relative flex flex-col justify-between shadow-sm group">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">01 // PHASE</span>
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">search</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Identification</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              High-confidence alert triage via SIEM. Forensic memory capture and process dump triggering.
+            </p>
+<ul class="text-on-surface-variant font-label-xs text-label-xs flex flex-col gap-1 mt-2">
+<li class="flex items-center gap-1 text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">check</span> Ingest EDR IOC hashes</li>
+<li class="flex items-center gap-1 text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">check</span> Triage MISP alerts</li>
+<li class="flex items-center gap-1 text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">check</span> Scope blast radius</li>
+</ul>
+</div>
+<div class="mt-space-md pt-2">
+<span class="text-secondary-container font-label-xs text-label-xs font-bold uppercase tracking-wider">PHASE COMPLETED</span>
+</div>
+</div>
+<!-- Phase 2: Containment -->
+<div class="p-space-md rounded-xl bg-surface-container-high relative flex flex-col justify-between shadow-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-code-md text-primary-container font-bold">02 // PHASE</span>
+<span class="material-symbols-outlined text-primary-container text-[20px]">leak_remove</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold mt-1">Containment</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Immediate host isolation via CrowdStrike RTR, dynamic BGP routing drops, and AD credential resets.
+            </p>
+<ul class="text-on-surface-variant font-label-xs text-label-xs flex flex-col gap-1 mt-2">
+<li class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px]">chevron_right</span> Isolate infected VLAN</li>
+<li class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px]">chevron_right</span> Revoke Kerberos TGT</li>
+<li class="flex items-center gap-1 text-primary"><span class="material-symbols-outlined text-[14px]">chevron_right</span> Blackhole C2 IPs</li>
+</ul>
+</div>
+<div class="mt-space-md pt-2">
+<span class="text-primary-container font-label-xs text-label-xs font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="h-2 w-2 rounded-full bg-primary-container animate-ping"></span> ACTIVE TRIAGE
+            </span>
+</div>
+</div>
+<!-- Phase 3: Eradication -->
+<div class="p-space-md rounded-xl bg-surface-container relative flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-code-md text-outline font-bold">03 // PHASE</span>
+<span class="material-symbols-outlined text-outline text-[20px]">delete_sweep</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Eradication</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Surgical removal of persistence artifacts, registry run keys, scheduled tasks, and rogue service daemons.
+            </p>
+<ul class="text-on-surface-variant font-label-xs text-label-xs flex flex-col gap-1 mt-2">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Purge WMI event filters</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Kill inject processes</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Patch exploited CVE</li>
+</ul>
+</div>
+<div class="mt-space-md pt-2">
+<span class="text-outline font-label-xs text-label-xs uppercase tracking-wider">STANDBY</span>
+</div>
+</div>
+<!-- Phase 4: Recovery -->
+<div class="p-space-md rounded-xl bg-surface-container relative flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-code-md text-outline font-bold">04 // PHASE</span>
+<span class="material-symbols-outlined text-outline text-[20px]">cloud_sync</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Recovery</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Re-imaging from immutable golden images, verified restore from clean backups, and deep telemetry watch.
+            </p>
+<ul class="text-on-surface-variant font-label-xs text-label-xs flex flex-col gap-1 mt-2">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Deploy clean images</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Rotate privileged keys</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Re-connect to network</li>
+</ul>
+</div>
+<div class="mt-space-md pt-2">
+<span class="text-outline font-label-xs text-label-xs uppercase tracking-wider">STANDBY</span>
+</div>
+</div>
+<!-- Phase 5: Lessons Learned -->
+<div class="p-space-md rounded-xl bg-surface-container relative flex flex-col justify-between shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-code-md text-code-md text-outline font-bold">05 // PHASE</span>
+<span class="material-symbols-outlined text-outline text-[20px]">auto_stories</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Lessons Learned</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Post-mortem root cause analysis (RCA), detection gap mapping, and new Sigma rule backports to SIEM.
+            </p>
+<ul class="text-on-surface-variant font-label-xs text-label-xs flex flex-col gap-1 mt-2">
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Draft executive RCA</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Code missing detections</li>
+<li class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-outline">remove</span> Update threat models</li>
+</ul>
+</div>
+<div class="mt-space-md pt-2">
+<span class="text-outline font-label-xs text-label-xs uppercase tracking-wider">STANDBY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Defensive Role Taxonomy & Compensation Matrix -->
+<section class="w-full px-margin py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase tracking-widest font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">payments</span>
+            CAREER &amp; COMPENSATION BENCHMARK
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+            Defensive Role Taxonomy &amp; Salary Matrix
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Market-verified compensation ranges, core required capabilities, and direct operational focus across blue team career progressions.
+        </p>
+</div>
+<!-- Matrix Table Card -->
+<div class="rounded-xl bg-surface-container shadow-xl overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider">
+<th class="py-space-md px-space-md">Role Title</th>
+<th class="py-space-md px-space-md">Experience</th>
+<th class="py-space-md px-space-md">Primary Tech Stack</th>
+<th class="py-space-md px-space-md">Core Mission</th>
+<th class="py-space-md px-space-md text-right">Base Salary Range (USD)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-sm text-body-sm">
+<!-- Tier 1 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px]">shield_person</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-bold text-sm">SOC Analyst Tier 1</div>
+<span class="font-label-xs text-label-xs text-outline">Junior Operations</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md font-code-md text-code-md text-on-surface-variant">0 - 2 Yrs</td>
+<td class="py-space-md px-space-md text-on-surface-variant font-code-md text-code-md">Splunk, Wireshark, VirusTotal, Jira</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Initial alert validation, phishing triage, initial escalation</td>
+<td class="py-space-md px-space-md text-right">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-secondary-fixed font-code-md text-code-md font-bold">$70k – $90k</span>
+</td>
+</tr>
+<!-- Tier 2 -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">verified</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-bold text-sm">SOC Analyst Tier 2</div>
+<span class="font-label-xs text-label-xs text-secondary-fixed">Incident Specialist</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md font-code-md text-code-md text-on-surface-variant">2 - 4 Yrs</td>
+<td class="py-space-md px-space-md text-on-surface-variant font-code-md text-code-md">CrowdStrike, Volatility, Elastic, Python</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Deep alert investigation, host containment, memory analysis</td>
+<td class="py-space-md px-space-md text-right">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-secondary-fixed font-code-md text-code-md font-bold">$90k – $115k</span>
+</td>
+</tr>
+<!-- Detection Engineer -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[18px]">terminal</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold text-sm">Detection Engineer</div>
+<span class="font-label-xs text-label-xs text-primary-container">Rule Architect</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md font-code-md text-code-md text-on-surface-variant">3 - 6 Yrs</td>
+<td class="py-space-md px-space-md text-on-surface-variant font-code-md text-code-md">Sigma, Splunk SPL, KQL, YARA, Git CI/CD</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Writes high-signal correlation logic, tunes out false positives</td>
+<td class="py-space-md px-space-md text-right">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md font-bold">$125k – $160k</span>
+</td>
+</tr>
+<!-- Threat Hunter -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">gps_fixed</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-secondary-container font-bold text-sm">Threat Hunter / CTI</div>
+<span class="font-label-xs text-label-xs text-secondary-container">Adversary Tracker</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md font-code-md text-code-md text-on-surface-variant">4 - 7 Yrs</td>
+<td class="py-space-md px-space-md text-on-surface-variant font-code-md text-code-md">Jupyter, ATT&amp;CK, MISP, EDR Graph API, Polars</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Hypothesis sweeps for dwelling threats, APT attribution</td>
+<td class="py-space-md px-space-md text-right">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-secondary-fixed font-code-md text-code-md font-bold">$135k – $175k</span>
+</td>
+</tr>
+<!-- Principal SecOps Manager -->
+<tr class="hover:bg-surface-bright transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">military_tech</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold text-sm">Principal SecOps Manager</div>
+<span class="font-label-xs text-label-xs text-primary">Strategic Commander</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md font-code-md text-code-md text-on-surface-variant">8+ Yrs</td>
+<td class="py-space-md px-space-md text-on-surface-variant font-code-md text-code-md">SOC Governance, SOAR Pipelines, Budgeting, C-Suite Comms</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Global 24/7 watch orchestration, breach comms, vendor lead</td>
+<td class="py-space-md px-space-md text-right">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary-container font-code-md text-code-md font-extrabold">$165k – $220k</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Top Defensive Certifications & Training Matrix -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-xs text-label-xs text-primary uppercase tracking-widest font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+            BLUE TEAM INDUSTRY BADGES
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+            Top Defensive Certifications &amp; Validation
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          Prerequisite mapping, hands-on lab requirements, and estimated preparation time for market-leading defensive badges.
+        </p>
+</div>
+<!-- Cert Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- BTL1 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container/10 text-secondary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">PRACTICAL LAB EXAM</span>
+<span class="font-code-md text-code-md text-outline">SECURITY BLUE TEAM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">BTL1 (Blue Team Level 1)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              The premier junior defensive credential. 24-hour practical incident response exam analyzing a real compromised company network.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">Phishing, SIEM, Forensics</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-secondary-fixed">70% (24-hour lab)</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">80 - 120 Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">$499 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+<!-- BTL2 -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container/10 text-secondary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">ADVANCED LAB EXAM</span>
+<span class="font-code-md text-code-md text-outline">SECURITY BLUE TEAM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">BTL2 (Blue Team Level 2)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Advanced incident response, malware analysis, threat hunting, and reverse engineering. Rigorous 72-hour practical investigation.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">Malware, Threat Hunt, CTI</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-secondary-fixed">Comprehensive RCA</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">200+ Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">$1,999 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+<!-- CySA+ -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-primary-container/10 text-primary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">DOD 8570 BASELINE</span>
+<span class="font-code-md text-code-md text-outline">COMPTIA</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">CompTIA CySA+</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Foundational behavioral analytics, vulnerability management, security architecture, and regulatory compliance validation.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">Threat Mgmt, Vuln Analysis</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-primary">750 / 900 (MCQ + PBQ)</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">60 - 90 Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-primary font-bold">$404 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+<!-- GCIA -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container/10 text-secondary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">PACKET &amp; INTRUSION</span>
+<span class="font-code-md text-code-md text-outline">GIAC / SANS SEC503</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">GIAC GCIA</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Deep packet analysis, hex dissection, Snort / Suricata signature crafting, and network intrusion forensics.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">PCAP, TCP/IP, IDS Signatures</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-secondary-fixed">67% (Proctored)</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">100 - 140 Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">$979 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+<!-- GCIH -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-secondary-container/10 text-secondary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">INCIDENT HANDLER</span>
+<span class="font-code-md text-code-md text-outline">GIAC / SANS SEC504</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">GIAC GCIH</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              The gold-standard incident handling certification covering attacker exploits, root cause eradication, and real-time containment tactics.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">Exploit Vectors, IR Handshakes</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-secondary-fixed">70% (CyberLive Lab)</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">120 - 150 Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">$979 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+<!-- CTIA -->
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col justify-between shadow-md hover:shadow-xl transition-all">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-primary-container/10 text-primary-fixed font-label-xs text-label-xs font-bold uppercase tracking-wider">INTEL &amp; THREAT MATRIX</span>
+<span class="font-code-md text-code-md text-outline">EC-COUNCIL</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">CTIA (Certified Threat Intel)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Methodical CTI lifecycles, structured analytical techniques, STIX/TAXII standards, and threat actor profiling frameworks.
+            </p>
+<div class="mt-space-sm flex flex-col gap-1 text-on-surface-variant font-label-xs text-label-xs">
+<div class="flex justify-between"><span>DOMAINS:</span> <span class="text-on-surface">OSINT, TIP Feeds, Diamond Model</span></div>
+<div class="flex justify-between"><span>PASS MARK:</span> <span class="text-primary">70% (4-hour exam)</span></div>
+<div class="flex justify-between"><span>EST. STUDY:</span> <span class="text-on-surface">80 - 100 Hours</span></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between">
+<span class="font-code-md text-code-md text-primary font-bold">$550 USD</span>
+<a class="px-3 py-1.5 rounded bg-surface-container-high hover:bg-surface-variant text-primary font-label-xs text-label-xs uppercase font-bold transition-colors" href="#">Syllabus</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Terminal Script for Rule Switching & Isolation Simulation -->
+<script>
+    (function initSocLab() {
+      // Rule definitions database
+      var rules = {
+        pth: {
+          file: 'win_security_pass_the_hash_logon.yml',
+          mitre: 'T1550.002',
+          severity: 'CRITICAL',
+          sigma: `title: Potential Pass the Hash Logon Activity
+id: 54a7cbb0-2e06-4b44-a859-99450a8b9ef5
+status: production
+description: Detects logon events with LogonType 9 (NewCredentials) combined with NTLM authentication package and non-local network address.
+references:
+  - https://attack.mitre.org/techniques/T1550/002/
+author: Kataksh Threat Detection Ops
+date: 2025/03/12
+tags:
+  - attack.lateral_movement
+  - attack.t1550.002
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4624
+    LogonType: 9
+    LogonProcessName: 'seclogo'
+    AuthenticationPackageName: 'Negotiate'
+  filter:
+    TargetUserName|endswith: '$'
+  condition: selection and not filter
+falsepositives:
+  - Legitimate runas /netonly commands run by administrators
+level: high`,
+          splunk: `index=wineventlog EventCode=4624 Logon_Type=9 Authentication_Package=Negotiate Logon_Process=seclogo
+| search NOT Target_User_Name="*$"
+| stats count min(_time) as firstTime max(_time) as lastTime by src_ip, Target_User_Name, ComputerName
+| eval message="Potential Pass-the-Hash (Type 9 Logon) on ".ComputerName
+| where count > 0`,
+          yara: `rule Cobalt_PassTheHash_Artefact {
+    meta:
+        description = "Identifies in-memory Pass-the-Hash helper payload execution"
+        author = "Kataksh SOC"
+        mitre_att = "T1550.002"
+    strings:
+        $s1 = "seclogo" ascii wide
+        $s2 = "LsaLogonUser" ascii
+        $hex1 = { 89 45 FC 8B 45 FC 83 F8 09 75 }
+    condition:
+        all of ($s*) and $hex1
+}`
+        },
+        cs: {
+          file: 'net_c2_cobaltstrike_beacon_jitter.yml',
+          mitre: 'T1071.001',
+          severity: 'HIGH',
+          sigma: `title: Cobalt Strike Default Malleable C2 Beaconing Pattern
+id: 9a2f6470-388e-4a69-a1b9-389eef345bc7
+status: production
+description: Detects outbound HTTP requests with persistent sleep-jitter timing matching default Cobalt Strike malleable profiles.
+references:
+  - https://attack.mitre.org/techniques/T1071/001/
+tags:
+  - attack.command_and_control
+  - attack.t1071.001
+logsource:
+  category: proxy
+detection:
+  selection:
+    c-uri|contains:
+      - '/match'
+      - '/submit.php?id='
+      - '/__utm.gif'
+    cs-method: 'GET'
+    cs(User-Agent)|startswith: 'Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1;'
+  condition: selection
+level: high`,
+          splunk: `index=proxy (cs_method="GET" OR cs_method="POST")
+| eval uri_path=lower(cs_uri_path)
+| search uri_path IN ("/match", "/submit.php*", "/__utm.gif")
+| stats count, distinct_count(cs_uri_path) as unique_paths, var(duration) as jitter_var by src_ip, dst_ip
+| where count > 20 AND jitter_var < 5
+| eval alert="Potential C2 Beaconing Lock"`,
+          yara: `rule CobaltStrike_Malleable_Buffer {
+    meta:
+        description = "Detects unpacked Cobalt Strike beacon stager in memory"
+        author = "Kataksh Research"
+        mitre_att = "T1071.001"
+    strings:
+        $beacon_sleep = { 68 ?? ?? ?? ?? E8 ?? ?? ?? ?? 85 C0 74 12 }
+        $c2_header = "Accept: text/html,application/xhtml+xml,application/xml" ascii
+        $cs_guid = "%08x%08x%08x%08x" ascii
+    condition:
+        2 of them
+}`
+        },
+        lolbins: {
+          file: 'win_process_lolbins_certutil_download.yml',
+          mitre: 'T1105',
+          severity: 'CRITICAL',
+          sigma: `title: Suspicious File Ingress via CertUtil LOLBin
+id: 3c26a090-671e-4503-bc97-e83713028d6c
+status: production
+description: Detects execution of CertUtil.exe with parameters used to fetch remote payloads, bypassing basic download policies.
+tags:
+  - attack.defense_evasion
+  - attack.t1105
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith: '\\certutil.exe'
+    CommandLine|contains:
+      - 'urlcache'
+      - 'verifyctl'
+      - '-split'
+      - '-f'
+  condition: selection
+level: critical`,
+          splunk: `index=wineventlog EventCode=4688 Image="*\\\\certutil.exe"
+| search CommandLine="*urlcache*" OR CommandLine="*-split*" OR CommandLine="*verifyctl*"
+| table _time, NewProcessName, CommandLine, ParentProcessName, User, ComputerName`,
+          yara: `rule LOLBIN_CertUtil_ScriptBlock {
+    meta:
+        description = "Flags certutil download payload staging inside PowerShell Event 4104"
+        author = "Kataksh Blue"
+        mitre_att = "T1105"
+    strings:
+        $c1 = "certutil" nocase ascii wide
+        $p1 = "-urlcache" nocase ascii wide
+        $p2 = "-split" nocase ascii wide
+        $p3 = "http" nocase ascii wide
+    condition:
+        $c1 and ($p1 or $p2) and $p3
+}`
+        }
+      };
+
+      var activeRuleKey = 'pth';
+      var activeFormat = 'sigma';
+
+      var codeBlock = document.getElementById('rule-code-block');
+      var fileNameEl = document.getElementById('rule-file-name');
+      var mitreEl = document.getElementById('rule-mitre');
+      var severityEl = document.getElementById('rule-severity');
+      var copyBtn = document.getElementById('copy-rule-btn');
+      var copyStatus = document.getElementById('copy-status');
+      var isolationBtn = document.getElementById('toggle-isolation-btn');
+
+      function renderRule() {
+        var ruleData = rules[activeRuleKey];
+        var text = ruleData[activeFormat] || ruleData.sigma;
+        if (codeBlock) {
+          codeBlock.querySelector('code').textContent = text;
+        }
+        if (fileNameEl) {
+          var ext = activeFormat === 'sigma' ? '.yml' : (activeFormat === 'splunk' ? '.spl' : '.yar');
+          var baseName = ruleData.file.replace('.yml', '');
+          fileNameEl.textContent = baseName + ext;
+        }
+        if (mitreEl) mitreEl.textContent = ruleData.mitre;
+        if (severityEl) {
+          severityEl.textContent = ruleData.severity;
+          severityEl.className = ruleData.severity === 'CRITICAL' ? 'text-error font-bold' : 'text-yellow-400 font-bold';
+        }
+      }
+
+      // Tab handlers
+      document.querySelectorAll('.detection-tab').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.detection-tab').forEach(function(b) {
+            b.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+            b.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          activeRuleKey = btn.getAttribute('data-rule');
+          renderRule();
+        });
+      });
+
+      // Format handlers
+      var formatBtns = {
+        sigma: document.getElementById('format-sigma'),
+        splunk: document.getElementById('format-splunk'),
+        yara: document.getElementById('format-yara')
+      };
+
+      Object.keys(formatBtns).forEach(function(fmt) {
+        var b = formatBtns[fmt];
+        if (!b) return;
+        b.addEventListener('click', function() {
+          Object.values(formatBtns).forEach(function(other) {
+            other.classList.remove('text-secondary-fixed', 'bg-surface-container');
+            other.classList.add('text-outline');
+          });
+          b.classList.add('text-secondary-fixed', 'bg-surface-container');
+          b.classList.remove('text-outline');
+          activeFormat = fmt;
+          renderRule();
+        });
+      });
+
+      // Clipboard logic
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          var ruleData = rules[activeRuleKey];
+          var text = ruleData[activeFormat] || ruleData.sigma;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(text).then(function() {
+              copyStatus.textContent = 'COPIED!';
+              setTimeout(function() { copyStatus.textContent = 'Copy Rule'; }, 2000);
+            });
+          }
+        });
+      }
+
+      // EDR Isolation Simulation
+      if (isolationBtn) {
+        var isolated = false;
+        isolationBtn.addEventListener('click', function() {
+          isolated = !isolated;
+          if (isolated) {
+            isolationBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-error">sensors_off</span><span>ISOLATION ACTIVE: HOSTS SILENCED</span>';
+            isolationBtn.classList.remove('bg-surface-container-highest', 'text-secondary-fixed');
+            isolationBtn.classList.add('bg-error-container', 'text-error');
+          } else {
+            isolationBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">cell_wifi</span><span>Simulate EDR Isolation</span>';
+            isolationBtn.classList.add('bg-surface-container-highest', 'text-secondary-fixed');
+            isolationBtn.classList.remove('bg-error-container', 'text-error');
+          }
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">DEFCON STATUS</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-error text-on-error">DEFCON 3</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-code-md text-code-md"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">sensors</span><span class="font-label-xs text-label-xs text-secondary-fixed">FEED LIVE:</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">Active exploit detected CVE-2025-1049 (Zero-Day Apache Vector) | Node 04 Mitigated</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">LATENCY: 14ms</span><span class="font-label-xs text-label-xs text-secondary-fixed">ENCRYPTION: AES-256-GCM</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Premier cybersecurity portal, specialized multi-domain roadmaps, and next-generation interactive cyber range engineered for defensive specialists and tactical operators.</p><div class="flex flex-wrap gap-space-xs mt-space-xs"><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">ISO/IEC 27001</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">SOC 2 TYPE II</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">NIST CSF 2.0</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">MITRE ATT&amp;CK</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Core Domains</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="red-team" href="#">Red Team Operations</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="dfir" href="#">DFIR &amp; Malware Lab</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="grc" href="#">GRC &amp; Risk Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Role Taxonomy Mind-Map</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Infrastructure</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cyber-range" href="#">Cyber Range Terminal</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Tactical Resource Vault</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cybersecurity-hub" href="#">Threat Intelligence Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Zero-Day Intelligence Feed</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Certification Matrix</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Grid &amp; Comms</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Encrypted Matrix Channel</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Operations Discord Grid</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Bug Bounty</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">PGP Public Keyring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Advisory Mailing List</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs"><span class="font-code-md text-code-md text-outline">SHA256: 48e89f2a03cf68b1a8d05e26c6d09c2a6bf9973273e970a2eb2d4869bbd1f9dc</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">RESTRICTED ENVIRONMENT. ALL TELEMETRY LOGGED. UNAUTHORIZED BREACH ATTEMPTS ARE MITIGATED AND PROSECUTED UNDER COMPUTER FRAUD AND ABUSE ACT (CFAA).</p></div></footer></body></html>

@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#33353b","on-secondary-fixed":"#002110","on-primary-fixed":"#002022","outline-variant":"#3a494b","on-background":"#e2e2ea","tertiary-container":"#f1d1ff","tertiary-fixed-dim":"#e5b5ff","inverse-primary":"#00696f","inverse-surface":"#e2e2ea","on-primary":"#00373a","outline":"#849495","error":"#ffb4ab","secondary-fixed-dim":"#00e38b","surface-bright":"#37393f","primary-container":"#00f3ff","secondary":"#f5fff4","primary-fixed-dim":"#00dce6","surface-tint":"#00dce6","tertiary-fixed":"#f4d9ff","on-tertiary-fixed-variant":"#7000a8","secondary-fixed":"#56ffa8","secondary-container":"#16ff9e","background":"#111319","surface-container":"#1d2025","surface-container-low":"#191c21","primary":"#e3fdff","on-tertiary-container":"#9500df","on-error-container":"#ffdad6","primary-fixed":"#6ff6ff","on-surface-variant":"#b9cacb","surface-container-high":"#282a30","on-error":"#690005","surface-dim":"#111319","on-primary-container":"#006b71","surface":"#111319","on-surface":"#e2e2ea","surface-container-lowest":"#0c0e13","inverse-on-surface":"#2e3036","on-tertiary":"#4e0078","on-secondary-container":"#007243","on-primary-fixed-variant":"#004f53","surface-container-highest":"#33353b","on-tertiary-fixed":"#30004b","error-container":"#93000a","tertiary":"#fff6fd","on-secondary-fixed-variant":"#00522f","on-secondary":"#00391f"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem","space-md":"1rem","gutter-mobile":"0.75rem","margin":"2rem","margin-mobile":"1rem","space-lg":"1.5rem"},fontFamily:{"headline-sm":["Syne"],"display-lg":["Syne"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["JetBrains Mono"],"headline-xl":["Syne"],"headline-lg":["Syne"],"label-md":["JetBrains Mono"],"label-xs":["JetBrains Mono"],"headline-xl-mobile":["Syne"],"headline-lg-mobile":["Syne"],"code-md":["JetBrains Mono"],"display-lg-mobile":["Syne"]},fontSize:{"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">SYS.ONLINE v4.2</span></div></div></div><nav class="hidden 2xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cybersecurity-hub" href="#">Hub</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="red-team" href="#">Red Team</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="dfir" href="#">DFIR &amp; Labs</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="grc" href="#">GRC Matrix</a><a aria-current="page" class="px-space-sm py-space-xs rounded-lg uppercase tracking-wider transition-all whitespace-nowrap text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="mind-map" href="#">Role Mind-Map</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="resource-vault" href="#">Vault</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cyber-range" href="#">Cyber Range</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md cursor-pointer hover:text-primary transition-colors"><span class="font-label-xs text-label-xs text-outline">CMD</span><span class="font-code-md text-code-md tracking-tight">[ Ctrl + K ]</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-error-container/20 shadow-[0_0_15px_rgba(255,180,171,0.25)]"><span class="h-2 w-2 rounded-full bg-error animate-pulse"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-error">Threat Level: ELEVATED</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" data-path="cyber-range" href="#"><span class="material-symbols-outlined text-[16px]">terminal</span><span>Access Terminal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command HUD & Ticker Bar -->
+<section class="w-full px-margin py-space-sm bg-surface-container-lowest flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex h-2 w-2 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-secondary-fixed">LIVE TAXONOMY REPOSITORY // REV 8.41</span>
+</div>
+<span class="hidden md:inline font-code-md text-code-md text-outline-variant">|</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant uppercase tracking-wider">MAPPED ROLES: <strong class="text-primary">20 TACTICAL POSITIONS</strong></span>
+<span class="hidden lg:inline font-label-xs text-label-xs text-outline-variant">|</span>
+<span class="hidden lg:inline font-label-xs text-label-xs text-outline uppercase">NICE WORKFORCE FRAMEWORK ALIGNED (SP-800-181)</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-xs text-label-xs text-outline font-label-lg">ACTIVE SCHEMA: MITRE ENG/ATT&amp;CK 14.1</span>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container text-primary font-code-md text-code-md">
+<span class="material-symbols-outlined text-[14px]">account_tree</span>
+<span class="font-label-xs text-label-xs">NODES: 85</span>
+</div>
+</div>
+</section>
+<!-- Title & Operational Control Matrix -->
+<section class="w-full px-margin pt-space-lg pb-space-md bg-surface">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="max-w-3xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary-container font-label-xs text-label-xs uppercase tracking-widest">TACTICAL WORKFORCE ARCHITECTURE</span>
+<span class="px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-xs text-label-xs uppercase tracking-wider">DEFCON OPERATIONAL GRAPH</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">Cybersecurity Role Taxonomy &amp; Neural Mind-Map</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+          Interactive multi-quadrant knowledge lattice delineating offensive tradecraft, defensive threat mitigation, digital evidence recovery, and governance risk engineering. Select any specialized practitioner terminal node to unpack live role blueprints, salary bands, toolchains, and skill prereqs.
+        </p>
+</div>
+<!-- Controls Hub -->
+<div class="flex flex-wrap items-center gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+<!-- Filter Tabs -->
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 rounded-lg" id="domain-filter-group">
+<button class="filter-btn active-filter px-3 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider transition-all bg-primary-container text-on-primary-container font-bold shadow-[0_0_12px_rgba(0,243,255,0.3)]" data-domain="all">All (4)</button>
+<button class="filter-btn px-3 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider transition-all text-on-surface-variant hover:text-error hover:bg-surface-container" data-domain="red">Red Team</button>
+<button class="filter-btn px-3 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider transition-all text-on-surface-variant hover:text-secondary-fixed hover:bg-surface-container" data-domain="blue">Blue Team</button>
+<button class="filter-btn px-3 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider transition-all text-on-surface-variant hover:text-primary-fixed hover:bg-surface-container" data-domain="dfir">DFIR &amp; Labs</button>
+<button class="filter-btn px-3 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider transition-all text-on-surface-variant hover:text-tertiary-fixed hover:bg-surface-container" data-domain="grc">GRC / Risk</button>
+</div>
+<!-- Expansion Toggle -->
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 rounded-lg">
+<button class="px-2.5 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider bg-surface-container text-primary flex items-center gap-1" id="btn-tree-full">
+<span class="material-symbols-outlined text-[14px]">unfold_more</span>
+<span>Expanded</span>
+</button>
+<button class="px-2.5 py-1.5 rounded font-label-xs text-label-xs uppercase tracking-wider text-on-surface-variant hover:text-on-surface flex items-center gap-1" id="btn-tree-compact">
+<span class="material-symbols-outlined text-[14px]">unfold_less</span>
+<span>Compact</span>
+</button>
+</div>
+<!-- Export Buttons -->
+<div class="flex items-center gap-1">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-xs text-label-xs uppercase tracking-wider flex items-center gap-1 transition-all" onclick="exportData('svg')">
+<span class="material-symbols-outlined text-[14px] text-primary">download</span>
+<span>SVG</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-xs text-label-xs uppercase tracking-wider flex items-center gap-1 transition-all" onclick="exportData('json')">
+<span class="material-symbols-outlined text-[14px] text-secondary-fixed">data_object</span>
+<span>JSON</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Mind-Map Visual Architecture Canvas -->
+<section class="w-full px-margin py-space-md bg-surface">
+<!-- Macro Mind-Map Container with Glass Backdrop & Grid -->
+<div class="w-full relative rounded-xl bg-surface-container-lowest p-space-md lg:p-space-lg overflow-hidden shadow-2xl">
+<!-- Ambient Vector Glow Blobs -->
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-error/5 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-primary-container/5 blur-3xl pointer-events-none"></div>
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-secondary-container/5 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-tertiary-container/5 blur-3xl pointer-events-none"></div>
+<!-- Core Header Canvas Labeling -->
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-xs font-label-xs text-label-xs text-outline tracking-widest uppercase">
+<span class="material-symbols-outlined text-[16px] text-primary">hub</span>
+<span>NEURAL GRAPH: [KATAKSH-ROLE-TAXONOMY-V4]</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Red Offensive</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-fixed"></span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">Blue Defense</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">DFIR &amp; Labs</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed"></span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">GRC &amp; Risk</span>
+</div>
+</div>
+</div>
+<!-- Central Core Nexus Visual Anchor -->
+<div class="w-full flex justify-center my-space-md relative z-10">
+<div class="relative group">
+<div class="px-space-xl py-space-md rounded-xl bg-surface-container-high/90 backdrop-blur-xl shadow-[0_0_30px_rgba(0,243,255,0.2)] flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[28px] animate-spin" style="animation-duration: 18s;">token</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary-container font-bold">TACTICAL NEXUS</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Kataksh Cybersecurity Taxonomy Matrix</span>
+<span class="font-code-md text-code-md text-outline">Root Identifier: [TREE-ID: 0x98A1_GLOBAL]</span>
+</div>
+<div class="hidden md:flex flex-col items-end pl-space-md">
+<span class="font-label-xs text-label-xs text-secondary-fixed">4 BRANCHES CONVERGED</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant">20 ROLES • 60 CAPABILITIES</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 4 Quadrants Grid for the Mind-Map Branches -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-space-lg relative z-10 pt-space-sm" id="mindmap-quadrants">
+<!-- BRANCH 1: RED TEAM / OFFENSIVE TRADE-CRAFT -->
+<div class="branch-card domain-red flex flex-col p-space-md lg:p-space-lg rounded-xl bg-surface-container-low/70 backdrop-blur-md transition-all duration-300">
+<!-- Branch Header -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-error-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-error text-[20px]">local_fire_department</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-error font-bold">BRANCH 01 // OFFENSIVE OPS</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-code-md text-[10px] text-outline">RED.CORE</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Red Team &amp; Adversary Emulation</h2>
+</div>
+</div>
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-error-container/20 text-error">5 SPECIALTIES</span>
+</div>
+<!-- Tree Breakdown: 5 Sub-Domains & Terminal Job Nodes -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Subdomain 1 -> Role 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="red-1">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">terminal</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-error font-mono">01.01 WEB &amp; API SECURITY</span>
+<span class="font-code-md text-[10px] text-outline">• GraphQL • OAuth Exploits • SSTI</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Application Security Penetration Tester</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">OWASP Top 10 weaponization, source-assisted gray-box audits, logic flow bypasses.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$135k-$190k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 2 -> Role 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="red-2">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">dns</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-error font-mono">01.02 ACTIVE DIRECTORY &amp; KERBEROS</span>
+<span class="font-code-md text-[10px] text-outline">• BloodHound • DCShadow • Unconstrained Delegation</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Enterprise Infrastructure Red Teamer</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Complex internal perimeter pivoting, trust hopping, Golden/Silver ticket forging.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$150k-$210k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 3 -> Role 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="red-3">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">memory</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-error font-mono">01.03 BINARY EXPLOITATION &amp; EDR BYPASS</span>
+<span class="font-code-md text-[10px] text-outline">• Syscalls • Shellcode Reflection • ROP Chains</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Offensive Tool Developer / Exploit Dev</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Custom C/C++ in-memory loaders, ETW patching, AV evasion, unhooking ntdll.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$170k-$245k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L6</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 4 -> Role 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="red-4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">cloud_circle</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-error font-mono">01.04 CLOUD OFFENSE (AWS/GCP/AZURE)</span>
+<span class="font-code-md text-[10px] text-outline">• IMDSv1 SSRF • IAM Pivot • Kubelet Compromise</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Cloud Adversary Simulation Engineer</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Multi-cloud lateral movement, container breakouts, serverless privilege escalation.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$160k-$225k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 5 -> Role 5 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="red-5">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">psychology</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-error font-mono">01.05 SOCIAL ENG &amp; PHYSICAL INFILTRATION</span>
+<span class="font-code-md text-[10px] text-outline">• Spearphishing • HID Badging • Evil Portal</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Tactical Red Team Lead Operator</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Full-scope OPSEC campaigns, physical lock bypass, covert surveillance implanting.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$180k-$260k</span>
+<span class="block font-label-xs text-[10px] text-outline">STAFF / PRINCIPAL</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- BRANCH 2: BLUE TEAM / DEFENSIVE ARCHITECTURE & SOC -->
+<div class="branch-card domain-blue flex flex-col p-space-md lg:p-space-lg rounded-xl bg-surface-container-low/70 backdrop-blur-md transition-all duration-300">
+<!-- Branch Header -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-secondary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">shield</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-secondary-fixed font-bold">BRANCH 02 // DEFENSIVE OPS</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-code-md text-[10px] text-outline">BLUE.SHIELD</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Blue Team &amp; Detection Engineering</h2>
+</div>
+</div>
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed">5 SPECIALTIES</span>
+</div>
+<!-- Tree Breakdown: 5 Sub-Domains & Terminal Job Nodes -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Subdomain 1 -> Role 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="blue-1">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] mt-0.5">monitor_heart</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-mono">02.01 24/7 SOC TRIAGE &amp; TELEMETRY</span>
+<span class="font-code-md text-[10px] text-outline">• Log Enrichment • False Positive Reduction • SIEM</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Senior SOC Analyst (Tier 2/3)</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Alert pipeline verification, PCAP inspection, immediate blast radius containment.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$105k-$145k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L3/4</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 2 -> Role 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="blue-2">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] mt-0.5">radar</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-mono">02.02 SIGMA / YARA / CORRELATION RULES</span>
+<span class="font-code-md text-[10px] text-outline">• KQL • Splunk SPL • Attack Mapping</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Detection Engineer (SecOps Automation)</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Writing CI/CD-driven telemetry pipelines, custom correlation logic for MITRE TTPS.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$140k-$195k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 3 -> Role 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="blue-3">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] mt-0.5">search_check</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-mono">02.03 HYPOTHESIS THREAT HUNTING</span>
+<span class="font-code-md text-[10px] text-outline">• Velociraptor • OSquery • Memory Baselining</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Proactive Threat Hunter</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hunting silent adversaries persisting in environments past automated alert systems.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$145k-$205k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 4 -> Role 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="blue-4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] mt-0.5">security</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-mono">02.04 ZERO TRUST &amp; BASTION DESIGN</span>
+<span class="font-code-md text-[10px] text-outline">• SASE • Microsegmentation • PAM / CyberArk</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Enterprise Security Architect</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hardened network zones, multi-layered identity gating, continuous verification.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$175k-$250k</span>
+<span class="block font-label-xs text-[10px] text-outline">STAFF / PRINCIPAL</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 5 -> Role 5 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="blue-5">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px] mt-0.5">bolt</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-mono">02.05 SOAR ORCHESTRATION &amp; WORKFLOWS</span>
+<span class="font-code-md text-[10px] text-outline">• Cortex XSOAR • Tines • Python Playbooks</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Security Automation &amp; SOAR Engineer</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Automated endpoint isolation, firewall IP blacklisting, threat containment scripts.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$135k-$190k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L4/5</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- BRANCH 3: DFIR / FORENSIC INVESTIGATION & LABS -->
+<div class="branch-card domain-dfir flex flex-col p-space-md lg:p-space-lg rounded-xl bg-surface-container-low/70 backdrop-blur-md transition-all duration-300">
+<!-- Branch Header -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-[20px]">biotech</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary-container font-bold">BRANCH 03 // FORENSIC SCIENCE</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-code-md text-[10px] text-outline">DFIR.FORENSIC</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">DFIR &amp; Reverse Engineering Labs</h2>
+</div>
+</div>
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-primary-container/20 text-primary-container">5 SPECIALTIES</span>
+</div>
+<!-- Tree Breakdown: 5 Sub-Domains & Terminal Job Nodes -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Subdomain 1 -> Role 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="dfir-1">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5">history_edu</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container font-mono">03.01 DISK, REGISTRY &amp; MEMORY RECOVERY</span>
+<span class="font-code-md text-[10px] text-outline">• Volatility 3 • FTK Imager • ShimCache</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Digital Forensics Specialist</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chain-of-custody artifact extraction, MFT parsing, memory injection identification.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$125k-$175k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L4</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 2 -> Role 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="dfir-2">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5">emergency</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container font-mono">03.02 RANSOMWARE CRISIS &amp; MITIGATION</span>
+<span class="font-code-md text-[10px] text-outline">• Scoped Containment • Threat Actor Negotiation • Recovery</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Cyber Incident Response Lead (IR Commander)</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Active breach command, executive steering, timeline reconstruction, containment.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$165k-$230k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5/6</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 3 -> Role 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="dfir-3">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5">bug_report</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container font-mono">03.03 STATIC/DYNAMIC CODE DEOBFUSCATION</span>
+<span class="font-code-md text-[10px] text-outline">• Ghidra • IDA Pro • x64dbg • C2 Protocol Extraction</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Malware Reverse Engineer</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dissecting weaponized binaries, unpacking packers, neutralizing kill-switches.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$155k-$220k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 4 -> Role 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="dfir-4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5">language</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container font-mono">03.04 APT ATTRIBUTION &amp; OSINT GRAPHING</span>
+<span class="font-code-md text-[10px] text-outline">• Maltego • MISP • Dark Web Trawling • STIX/TAXII</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Cyber Threat Intelligence (CTI) Analyst</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Geopolitical threat actor profiling, predictive vector modeling, IOC distribution.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$125k-$180k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L4</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 5 -> Role 5 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="dfir-5">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px] mt-0.5">phone_android</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container font-mono">03.05 MOBILE/EMBEDDED HARDWARE EXTRACTION</span>
+<span class="font-code-md text-[10px] text-outline">• JTAG • Cellebrite • Firmware Dumps • SQLite parsing</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Mobile &amp; IoT Forensic Investigator</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chip-off acquisitions, physical memory dumps from vehicles, smart devices, and phones.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$130k-$185k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L4/5</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- BRANCH 4: GRC / RISK MATRIX & AUDITING -->
+<div class="branch-card domain-grc flex flex-col p-space-md lg:p-space-lg rounded-xl bg-surface-container-low/70 backdrop-blur-md transition-all duration-300">
+<!-- Branch Header -->
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-tertiary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">policy</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-tertiary-fixed font-bold">BRANCH 04 // GOVERNANCE &amp; TRUST</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high font-code-md text-[10px] text-outline">GRC.MATRIX</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">GRC, Compliance &amp; Executive Risk</h2>
+</div>
+</div>
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-tertiary-container/20 text-tertiary-fixed">5 SPECIALTIES</span>
+</div>
+<!-- Tree Breakdown: 5 Sub-Domains & Terminal Job Nodes -->
+<div class="flex flex-col gap-space-sm mt-space-sm">
+<!-- Subdomain 1 -> Role 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="grc-1">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] mt-0.5">verified_user</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-tertiary-fixed font-mono">04.01 COMPLIANCE FRAMEWORKS &amp; ASSURANCE</span>
+<span class="font-code-md text-[10px] text-outline">• ISO 27001 • SOC 2 Type II • FedRAMP</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Information Security Compliance Auditor</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Control gap assessments, evidence harvesting for external auditors, continuous readiness.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$120k-$165k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L4</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 2 -> Role 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="grc-2">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] mt-0.5">pie_chart</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-tertiary-fixed font-mono">04.02 QUANTITATIVE RISK MODELING (FAIR)</span>
+<span class="font-code-md text-[10px] text-outline">• Loss Exceedance • Monte Carlo • Crown Jewels</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Cyber Risk Quantification Analyst</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Translating CVE vulnerabilities into expected financial loss curves for C-level leadership.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$135k-$195k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 3 -> Role 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="grc-3">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] mt-0.5">handshake</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-tertiary-fixed font-mono">04.03 VENDOR &amp; SUPPLY CHAIN VETTING (TPRM)</span>
+<span class="font-code-md text-[10px] text-outline">• SIG Questionnaire • SecurityScorecard • SBOM</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Third-Party Risk (TPRM) Manager</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Assessing vendor attack surfaces, contract clauses, software bill of materials risk.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$130k-$175k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 4 -> Role 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="grc-4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] mt-0.5">lock_person</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-tertiary-fixed font-mono">04.04 PRIVACY &amp; DATA SOVEREIGNTY</span>
+<span class="font-code-md text-[10px] text-outline">• GDPR • CCPA/CPRA • Data Lineage • Cryptographic Enclaves</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Data Privacy Engineering Specialist</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Anonymization pipelines, automated consent engines, cross-border regulatory architecture.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$145k-$200k</span>
+<span class="block font-label-xs text-[10px] text-outline">MEDIAN L5</span>
+</div>
+</div>
+</div>
+<!-- Subdomain 5 -> Role 5 -->
+<div class="p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors cursor-pointer role-trigger" data-role-id="grc-5">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px] mt-0.5">military_tech</span>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-tertiary-fixed font-mono">04.05 ENTERPRISE GOVERNANCE &amp; C-SUITE STEERING</span>
+<span class="font-code-md text-[10px] text-outline">• SEC Cyber Disclosures • Board Reporting • Cyber Insurance</span>
+</div>
+<div class="font-headline-sm text-[16px] text-primary font-bold mt-0.5">Director of Cyber Governance / vCISO</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Strategic alignment, security culture evangelism, capital budget defense, liability coverage.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">$210k-$320k</span>
+<span class="block font-label-xs text-[10px] text-outline">EXECUTIVE (C-SUITE)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Role Inspector Panel (Dynamic Telemetry Sheet) -->
+<section class="w-full px-margin py-space-lg bg-surface">
+<div class="w-full rounded-xl bg-surface-container-low p-space-md lg:p-space-xl shadow-xl relative overflow-hidden" id="role-inspector-container">
+<!-- Top Inspector Bar with Status -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[20px]">troubleshoot</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary-container font-bold">TACTICAL ROLE TELEMETRY INSPECTOR</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-code-md text-on-surface-variant" id="active-role-domain-tag">OFFENSIVE OPS [RED]</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-xs text-label-xs text-outline font-mono">CLICK ANY NODE ABOVE TO RE-INSPECT</span>
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase">LIVE PROFILER</span>
+</div>
+</div>
+</div>
+<!-- Main Inspector Layout (Split into 2 Main Columns) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl pt-space-md">
+<!-- Left: Role Title, Daily Reality, Artillery Tools -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div>
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-outline" id="inspector-code">JOB CODE: SEC-OPS-012</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-primary" id="inspector-title">Offensive Tool Developer / Exploit Dev</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1" id="inspector-desc">
+              Specialized reverse engineering engineer focused on custom payload creation, ring-0 driver auditing, EDR hook evasion, and weaponizing zero-day vectors before threat actors can exploit them in production environments.
+            </p>
+</div>
+<!-- Day in the life & Typical Workday -->
+<div class="p-space-md rounded-lg bg-surface-container">
+<div class="flex items-center gap-space-xs font-label-xs text-label-xs uppercase tracking-wider text-primary mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>Day in the Life &amp; Operational Routine</span>
+</div>
+<ul class="flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant" id="inspector-routine">
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-[11px] mt-0.5">09:00</span>
+<span>Reviewing updated kernel patch diffs (MS Tuesday releases) using BinDiff and Ghidra decompilation.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-[11px] mt-0.5">11:30</span>
+<span>Writing custom indirect syscall stubs in C to bypass active crowdstrike/sentinelOne user-space hooks.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-[11px] mt-0.5">14:00</span>
+<span>Running payload execution inside the Kataksh Cyber Range test harness across 12 distinct EDR configurations.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="text-primary font-mono text-[11px] mt-0.5">16:30</span>
+<span>Collaborating with Blue Team Detection Engineers to craft preventative YARA-L detection primitives.</span>
+</li>
+</ul>
+</div>
+<!-- High-Priority Artillery / Toolchain -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-outline">PRIMARY ARTILLERY &amp; COMBAT STACK</span>
+<div class="flex flex-wrap gap-2" id="inspector-tools">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Ghidra / IDA Pro
+              </span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Visual Studio (C/C++/x86_64 ASM)
+              </span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> WinDbg Kernel Debugger
+              </span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Havoc / Cobalt Strike C2
+              </span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Sysinternals Suite
+              </span>
+</div>
+</div>
+</div>
+<!-- Right: Salary Benchmarks, Certifications & 6-Month Trajectory -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Salary Benchmark Matrix -->
+<div class="p-space-md rounded-lg bg-surface-container">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs font-label-xs text-label-xs uppercase tracking-wider text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Compensation Benchmark (US/Global Tier 1)</span>
+</div>
+<span class="font-label-xs text-label-xs text-outline">UPDATED 2025</span>
+</div>
+<div class="grid grid-cols-4 gap-2 text-center" id="inspector-salary">
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">ENTRY (L3)</span>
+<span class="font-headline-sm text-[15px] font-bold text-primary mt-1">$120k</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">MID (L4)</span>
+<span class="font-headline-sm text-[15px] font-bold text-primary mt-1">$160k</span>
+</div>
+<div class="p-2 rounded bg-surface-container-high flex flex-col shadow-[0_0_10px_rgba(22,255,158,0.15)]">
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold">SENIOR (L5)</span>
+<span class="font-headline-sm text-[16px] font-bold text-secondary-container mt-1">$210k</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">PRINCIPAL</span>
+<span class="font-headline-sm text-[15px] font-bold text-primary mt-1">$265k+</span>
+</div>
+</div>
+</div>
+<!-- Top Required Certifications -->
+<div class="p-space-md rounded-lg bg-surface-container">
+<div class="flex items-center gap-space-xs font-label-xs text-label-xs uppercase tracking-wider text-primary mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">badge</span>
+<span>Industry Credential Verification</span>
+</div>
+<div class="flex flex-wrap gap-2 mt-1" id="inspector-certs">
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider font-bold">OSED (OffSec)</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider font-bold">OSEP (OffSec)</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider font-bold">GIAC GXPN</span>
+<span class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider font-bold">OSCE³ Tier</span>
+</div>
+</div>
+<!-- 6-Month Upskilling Trajectory (Progress Path) -->
+<div class="p-space-md rounded-lg bg-surface-container flex flex-col">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-wider text-primary font-bold">6-Month Accelerator Trajectory</span>
+<span class="font-code-md text-code-md text-secondary-fixed">Target: Operational L5</span>
+</div>
+<div class="flex flex-col gap-2 mt-2" id="inspector-trajectory">
+<div class="flex items-center gap-2">
+<span class="font-code-md text-[11px] text-primary-container w-16">M01 - M02</span>
+<div class="flex-1 bg-surface-container-lowest h-2 rounded overflow-hidden">
+<div class="bg-primary-container h-full w-full"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">x64 Assembly, PE Header internals &amp; Win32 API</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-code-md text-[11px] text-primary-container w-16">M03 - M04</span>
+<div class="flex-1 bg-surface-container-lowest h-2 rounded overflow-hidden">
+<div class="bg-secondary-fixed h-full w-3/4"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Writing In-Memory Loaders &amp; EDR Unhooking</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-code-md text-[11px] text-primary-container w-16">M05 - M06</span>
+<div class="flex-1 bg-surface-container-lowest h-2 rounded overflow-hidden">
+<div class="bg-error h-full w-1/3"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Kernel Driver Exploit &amp; Hardware Breakpoints</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skill Competency Radar & Foundational Prerequisite Graph -->
+<section class="w-full px-margin py-space-lg bg-surface">
+<div class="flex flex-col lg:flex-row items-stretch gap-space-lg">
+<!-- Prerequisite Directed Graph Panel -->
+<div class="w-full lg:w-7/12 p-space-md lg:p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between shadow-xl">
+<div>
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">conversion_path</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary font-bold">FOUNDATIONAL PREREQUISITE GRAPH</span>
+</div>
+<span class="font-label-xs text-label-xs text-outline font-mono">DIRECTED ACYCLIC GRAPH (DAG)</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Capability Lineage &amp; Technical Stepping Stones</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Cyber capabilities are strictly cumulative. Mastery of terminal specializations requires non-negotiable foundational competence across four core engineering strata.
+          </p>
+<!-- SVG Directed Graph Visualization -->
+<div class="w-full mt-space-md p-space-sm rounded-lg bg-surface-container-lowest overflow-x-auto">
+<svg class="w-full min-w-[550px] h-64 text-on-surface" fill="none" viewbox="0 0 650 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="cyanLine" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#00f3ff" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#00f3ff" stop-opacity="0.9"></stop>
+</lineargradient>
+<lineargradient id="emeraldLine" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#16ff9e" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#16ff9e" stop-opacity="0.9"></stop>
+</lineargradient>
+<lineargradient id="crimsonLine" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ff4757" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#ff4757" stop-opacity="0.9"></stop>
+</lineargradient>
+</defs>
+<!-- Conduit Paths -->
+<path d="M 120 50 C 200 50, 220 50, 300 50" stroke="url(#cyanLine)" stroke-dasharray="4 2" stroke-width="2"></path>
+<path d="M 120 50 C 200 50, 220 125, 300 125" stroke="url(#cyanLine)" stroke-width="2"></path>
+<path d="M 120 125 C 200 125, 220 50, 300 50" stroke="url(#emeraldLine)" stroke-width="2"></path>
+<path d="M 120 125 C 200 125, 220 200, 300 200" stroke="url(#emeraldLine)" stroke-width="2"></path>
+<path d="M 120 200 C 200 200, 220 200, 300 200" stroke="url(#crimsonLine)" stroke-width="2"></path>
+<!-- Secondary Level to Advanced Endpoints -->
+<path d="M 420 50 C 470 50, 480 80, 530 80" stroke="#00f3ff" stroke-width="2"></path>
+<path d="M 420 125 C 470 125, 480 80, 530 80" stroke="#16ff9e" stroke-width="2"></path>
+<path d="M 420 125 C 470 125, 480 170, 530 170" stroke="#16ff9e" stroke-width="2"></path>
+<path d="M 420 200 C 470 200, 480 170, 530 170" stroke="#ff4757" stroke-width="2"></path>
+<!-- Layer 1 Nodes (Foundations) -->
+<g transform="translate(10, 32)">
+<rect fill="#191c21" height="36" rx="4" width="115"></rect>
+<text fill="#00f3ff" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="57" y="22">C &amp; x86 Assembly</text>
+</g>
+<g transform="translate(10, 107)">
+<rect fill="#191c21" height="36" rx="4" width="115"></rect>
+<text fill="#16ff9e" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="57" y="22">TCP/IP &amp; Protocols</text>
+</g>
+<g transform="translate(10, 182)">
+<rect fill="#191c21" height="36" rx="4" width="115"></rect>
+<text fill="#ff4757" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="57" y="22">Linux Kernel/OS</text>
+</g>
+<!-- Layer 2 Nodes (Intermediate Mastery) -->
+<g transform="translate(300, 32)">
+<rect fill="#282a30" height="36" rx="4" width="125"></rect>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="62" y="22">Binary Exploitation</text>
+</g>
+<g transform="translate(300, 107)">
+<rect fill="#282a30" height="36" rx="4" width="125"></rect>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="62" y="22">SIEM &amp; PCAP Triage</text>
+</g>
+<g transform="translate(300, 182)">
+<rect fill="#282a30" height="36" rx="4" width="125"></rect>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="11" font-weight="600" text-anchor="middle" x="62" y="22">Memory Artifacts</text>
+</g>
+<!-- Layer 3 Nodes (Terminal Mastery) -->
+<g transform="translate(530, 62)">
+<rect fill="#00373a" height="36" rx="4" width="115"></rect>
+<text fill="#00f3ff" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle" x="57" y="22">EDR EVASION DEV</text>
+</g>
+<g transform="translate(530, 152)">
+<rect fill="#00391f" height="36" rx="4" width="115"></rect>
+<text fill="#16ff9e" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle" x="57" y="22">APT IR LEAD</text>
+</g>
+</svg>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-sm font-label-xs text-label-xs text-outline">
+<span>PIPELINE INTEGRITY: 100% VERIFIED</span>
+<span class="text-primary font-mono">AUTOMATED DRIFT DETECTION: SYNCED</span>
+</div>
+</div>
+<!-- Skill Competency Radar Profile Panel -->
+<div class="w-full lg:w-5/12 p-space-md lg:p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between shadow-xl">
+<div>
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">radar</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-secondary-fixed font-bold">RADAR TELEMETRY</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-md text-code-md text-primary">L5 BENCHMARK</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">Domain Capability Balance</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Real-time competency polygon plotting code proficiency, protocol mechanics, threat telemetry, forensics, and regulatory alignment.
+          </p>
+<!-- SVG Polygon Radar Visualization -->
+<div class="w-full flex justify-center py-space-sm">
+<svg class="w-64 h-64" fill="none" viewbox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<!-- Web Rings -->
+<polygon fill="none" points="120,30 205,80 205,160 120,210 35,160 35,80" stroke="#33353b" stroke-width="1"></polygon>
+<polygon fill="none" points="120,60 178,95 178,145 120,180 62,145 62,95" stroke="#33353b" stroke-width="1"></polygon>
+<polygon fill="none" points="120,90 150,107 150,133 120,150 90,133 90,107" stroke="#33353b" stroke-width="1"></polygon>
+<!-- Axis Rays -->
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="120" y1="120" y2="30"></line>
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="205" y1="120" y2="80"></line>
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="205" y1="120" y2="160"></line>
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="120" y1="120" y2="210"></line>
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="35" y1="120" y2="160"></line>
+<line stroke="#3a494b" stroke-dasharray="2 2" stroke-width="1" x1="120" x2="35" y1="120" y2="80"></line>
+<!-- Active Radar Shape (Offensive Dev Profile) -->
+<polygon fill="rgba(0, 243, 255, 0.25)" points="120,40 195,85 145,135 120,165 50,140 45,85" stroke="#00f3ff" stroke-width="2"></polygon>
+<!-- Radar Vertex Dots -->
+<circle cx="120" cy="40" fill="#00f3ff" r="3.5"></circle>
+<circle cx="195" cy="85" fill="#00f3ff" r="3.5"></circle>
+<circle cx="145" cy="135" fill="#00f3ff" r="3.5"></circle>
+<circle cx="120" cy="165" fill="#00f3ff" r="3.5"></circle>
+<circle cx="50" cy="140" fill="#00f3ff" r="3.5"></circle>
+<circle cx="45" cy="85" fill="#00f3ff" r="3.5"></circle>
+<!-- Axis Labels -->
+<text fill="#00f3ff" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="120" y="22">LOW-LEVEL CODE (95%)</text>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="8" x="215" y="80">EXPLOITATION (90%)</text>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="8" x="215" y="165">GRC/AUDIT (35%)</text>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="120" y="225">SOC TELEMETRY (50%)</text>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="8" text-anchor="end" x="25" y="165">DFIR LABS (70%)</text>
+<text fill="#e2e2ea" font-family="JetBrains Mono" font-size="8" text-anchor="end" x="25" y="80">NETWORKING (85%)</text>
+</svg>
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container flex items-center justify-between text-on-surface-variant font-label-xs text-label-xs">
+<span>RADAR PROFILE: <strong class="text-primary">SPECIALIST SPIKE</strong></span>
+<span class="text-secondary-fixed font-bold">READY FOR RANGE QUALIFICATION</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Download & Action Dock Banner -->
+<section class="w-full px-margin py-space-xl bg-surface">
+<div class="w-full rounded-xl bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-low p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-2xl">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-xl bg-primary-container/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container text-[32px]">picture_as_pdf</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary font-bold">OFFICIAL ARTIFACTS</span>
+<span class="px-2 py-0.5 rounded bg-surface-variant text-on-surface-variant font-label-xs text-label-xs">PDF • ULTRA-HD SVG • JSON GRAPH</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-primary mt-0.5">Export Master Cybersecurity Workforce Matrix</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Includes full NICE framework mappings, tool specifications, and compensation trajectories for organizational planning.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container-highest hover:bg-surface-variant text-primary font-label-md text-label-md uppercase tracking-wider flex items-center gap-2 transition-all" onclick="downloadMaster('pdf')">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download PDF (400 DPI)</span>
+</button>
+<button class="px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_20px_rgba(0,243,255,0.4)] flex items-center gap-2 transition-all" onclick="downloadMaster('svg')">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>Share Taxonomy Link</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Notification Toast Container -->
+<div class="fixed bottom-6 right-6 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-4" id="action-toast">
+<div class="px-space-md py-2.5 rounded-lg bg-surface-container-highest text-primary font-label-sm text-label-sm flex items-center gap-2 shadow-2xl">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">verified</span>
+<span id="toast-message">Telemetry payload exported successfully.</span>
+</div>
+</div>
+<!-- Client Micro-Interactions Script -->
+<script>
+    // Live Role Database with 20 distinct profiles
+    const roleDatabase = {
+      'red-1': {
+        code: 'JOB CODE: SEC-RED-001',
+        domain: 'OFFENSIVE OPS [RED]',
+        title: 'Application Security Penetration Tester',
+        desc: 'Specialized application breaker analyzing web architectures, GraphQL endpoints, and microservice authentications to locate logic vulnerabilities and zero-day authorization flaws.',
+        routine: [
+          { time: '09:30', text: 'Executing Burp Suite Pro active scan crawls with specialized custom macro handlers.' },
+          { time: '11:00', text: 'Auditing Next.js SSR logic flaw leading to server-side template injection (SSTI).' },
+          { time: '14:30', text: 'Proof-of-concept weaponization targeting broken object-level authorization (BOLA).' },
+          { time: '16:45', text: 'Drafting remediation patch recommendations for developer pull-request review.' }
+        ],
+        tools: ['Burp Suite Pro', 'Postman / Caido', 'Nuclei Templates', 'Semgrep SAST', 'ffuf / Gobuster'],
+        salary: { entry: '$105k', mid: '$135k', senior: '$180k', principal: '$225k' },
+        certs: ['OSWE (OffSec)', 'eWPTXv2', 'Burp Certified Practitioner', 'GIAC GWAPT'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Deep OAuth 2.0 / OpenID Connect security flows' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Automated CI/CD security pipeline integration' },
+          { period: 'M05 - M06', pct: '35%', color: 'bg-error', text: 'Source-assisted binary memory corruption audits' }
+        ]
+      },
+      'red-2': {
+        code: 'JOB CODE: SEC-RED-002',
+        domain: 'OFFENSIVE OPS [RED]',
+        title: 'Enterprise Infrastructure Red Teamer',
+        desc: 'Simulates advanced persistent threat operators targeting corporate on-prem and hybrid active directory forests, pivoting through trust boundaries, and escalating to Domain Admin.',
+        routine: [
+          { time: '09:00', text: 'Executing stealthy BloodHound Cypher queries across newly ingested forest trusts.' },
+          { time: '11:30', text: 'Kerberoasting high-value service accounts with unconstrained delegation paths.' },
+          { time: '14:00', text: 'Relaying NTLM authentication via Coerce methodologies (PetitPotam / ShadowCoerce).' },
+          { time: '16:30', text: 'Maintaining quiet persistence using Golden SAML tickets and DCSync replication.' }
+        ],
+        tools: ['BloodHound / SharpHound', 'Impacket Suite', 'Mimikatz', 'Rubeus / Certipy', 'NetExec (nxc)'],
+        salary: { entry: '$115k', mid: '$150k', senior: '$210k', principal: '$260k' },
+        certs: ['CRTP / CRTE (Altered Security)', 'OSEP (OffSec)', 'PNPT', 'GIAC GPEN'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Active Directory Certificate Services (AD CS) Exploits' },
+          { period: 'M03 - M04', pct: '70%', color: 'bg-secondary-fixed', text: 'Cross-Forest Trust Hopping & Kerberos Delegation' },
+          { period: 'M05 - M06', pct: '40%', color: 'bg-error', text: 'Hybrid Azure AD / Entra ID sync interception' }
+        ]
+      },
+      'red-3': {
+        code: 'JOB CODE: SEC-RED-003',
+        domain: 'OFFENSIVE OPS [RED]',
+        title: 'Offensive Tool Developer / Exploit Dev',
+        desc: 'Specialized reverse engineering engineer focused on custom payload creation, ring-0 driver auditing, EDR hook evasion, and weaponizing zero-day vectors before threat actors exploit them.',
+        routine: [
+          { time: '09:00', text: 'Reviewing updated kernel patch diffs using BinDiff and Ghidra decompilation.' },
+          { time: '11:30', text: 'Writing custom indirect syscall stubs in C to bypass active EDR user-space hooks.' },
+          { time: '14:00', text: 'Running payload execution inside the Cyber Range harness against 12 EDR variants.' },
+          { time: '16:30', text: 'Collaborating with Defensive Blue Team Engineers to construct preventative YARA rules.' }
+        ],
+        tools: ['Ghidra / IDA Pro', 'Visual Studio (C/C++/ASM)', 'WinDbg Kernel Debugger', 'Havoc C2', 'Sysinternals'],
+        salary: { entry: '$120k', mid: '$160k', senior: '$210k', principal: '$265k' },
+        certs: ['OSED (OffSec)', 'OSEP (OffSec)', 'GIAC GXPN', 'OSCE³ Tier'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'x64 Assembly, PE Header internals & Win32 API' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Writing In-Memory Loaders & EDR Unhooking' },
+          { period: 'M05 - M06', pct: '33%', color: 'bg-error', text: 'Kernel Driver Exploit & Hardware Breakpoints' }
+        ]
+      },
+      'red-4': {
+        code: 'JOB CODE: SEC-RED-004',
+        domain: 'OFFENSIVE OPS [RED]',
+        title: 'Cloud Adversary Simulation Engineer',
+        desc: 'Breaches cloud perimeters across AWS, GCP, and Azure through misconfigured IAM roles, vulnerable container registries, and serverless metadata extraction.',
+        routine: [
+          { time: '09:15', text: 'Exploiting SSRF vector on public API to query instance metadata (IMDSv2).' },
+          { time: '11:45', text: 'Enumerating AssumeRole policies to discover cross-account trust escalations.' },
+          { time: '14:00', text: 'Container breakout from unprivileged Kubernetes pod via exposed Docker socket.' },
+          { time: '16:15', text: 'Executing simulated data exfiltration through encrypted S3 multi-part replication.' }
+        ],
+        tools: ['Pacu (AWS Exploitation)', 'Peirates (K8s)', 'Stratus Red Team', 'CloudFox', 'ScoutSuite'],
+        salary: { entry: '$120k', mid: '$160k', senior: '$225k', principal: '$275k' },
+        certs: ['CCSP (ISC2)', 'AWS Certified Security Specialty', 'Certified K8s Security (CKS)', 'CARTP'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Multi-Cloud Identity (IAM/Entra) permission trees' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Kubernetes Container runtime breaking & CNI bypass' },
+          { period: 'M05 - M06', pct: '45%', color: 'bg-error', text: 'Serverless Lambda lateral infiltration vectors' }
+        ]
+      },
+      'red-5': {
+        code: 'JOB CODE: SEC-RED-005',
+        domain: 'OFFENSIVE OPS [RED]',
+        title: 'Tactical Red Team Lead Operator',
+        desc: 'Commands end-to-end full-scope operational campaigns combining digital social engineering, hardware physical drops, and covert long-term persistence.',
+        routine: [
+          { time: '08:30', text: 'Reviewing stealth telemetry beacons from long-haul command and control channels.' },
+          { time: '10:30', text: 'Architecting deceptive spear-phishing pretext campaign against high-value targets.' },
+          { time: '13:00', text: 'Simulating physical access bypass: badge cloning and hidden Dropbox deployment.' },
+          { time: '16:00', text: 'Briefing corporate stakeholders on defense posture gaps discovered during engagements.' }
+        ],
+        tools: ['Proxmark3 / Flipper Zero', 'GoPhish / Evilginx3', 'Covenant / Sliver C2', 'Cobalt Strike', 'WireShark'],
+        salary: { entry: '$140k', mid: '$180k', senior: '$240k', principal: '$300k+' },
+        certs: ['OSCP / OSEP', 'CRTL (Certified Red Team Lead)', 'GIAC GSE', 'CISSP'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Full Operational Security (OPSEC) doctrine & C2 redirection' },
+          { period: 'M03 - M04', pct: '85%', color: 'bg-secondary-fixed', text: 'Physical penetration tradecraft & hardware cloning' },
+          { period: 'M05 - M06', pct: '60%', color: 'bg-error', text: 'Executive de-briefing & organizational risk steering' }
+        ]
+      },
+      'blue-1': {
+        code: 'JOB CODE: SEC-BLU-001',
+        domain: 'DEFENSIVE OPS [BLUE]',
+        title: 'Senior SOC Analyst (Tier 2/3)',
+        desc: 'Frontline defensive operator triaging escalated security events, running memory investigations, and isolating compromised endpoints before enterprise breach escalation.',
+        routine: [
+          { time: '09:00', text: 'Investigating high-severity EDR alert: suspicious powershell base64 encoded process.' },
+          { time: '10:45', text: 'Extracting remote process memory using Velociraptor for string inspection.' },
+          { time: '13:15', text: 'Isolating contaminated workstation from the corporate VLAN via Cisco ISE.' },
+          { time: '15:30', text: 'Authoring initial incident chronology notes for IR handover team.' }
+        ],
+        tools: ['CrowdStrike Falcon', 'Splunk Enterprise Security', 'Wireshark', 'Velociraptor', 'VirusTotal Enterprise'],
+        salary: { entry: '$85k', mid: '$110k', senior: '$145k', principal: '$175k' },
+        certs: ['BTL1 / BTL2', 'GIAC GCIA / GCIH', 'CompTIA CySA+', 'SecOps Certified'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Advanced Windows Event Log (Sysmon) Telemetry' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Network Flow Analysis & PCAP carving' },
+          { period: 'M05 - M06', pct: '50%', color: 'bg-error', text: 'Live memory analysis with Volatility 3' }
+        ]
+      },
+      'blue-2': {
+        code: 'JOB CODE: SEC-BLU-002',
+        domain: 'DEFENSIVE OPS [BLUE]',
+        title: 'Detection Engineer (SecOps Automation)',
+        desc: 'Engineers resilient, high-fidelity detection rules mapped directly to MITRE ATT&CK techniques, minimizing false positives and testing alert logic through automated threat replay.',
+        routine: [
+          { time: '09:30', text: 'Analyzing newly disclosed CVE-2025 exploit artifacts to extract detection markers.' },
+          { time: '11:00', text: 'Authoring Sigma detection rules for unusual parent-child process relationships.' },
+          { time: '14:00', text: 'Running automated Atomic Red Team simulations to validate rule pipeline alerting.' },
+          { time: '16:00', text: 'Optimizing high-frequency KQL queries to slash monthly cloud SIEM ingestion costs.' }
+        ],
+        tools: ['Sigma / YARA', 'Atomic Red Team', 'Microsoft Sentinel / KQL', 'Splunk SPL', 'GitHub Actions'],
+        salary: { entry: '$110k', mid: '$140k', senior: '$195k', principal: '$235k' },
+        certs: ['GIAC GCDA (Certified Detection Analyst)', 'Blue Team Level 2', 'Splunk Enterprise Architect', 'Certified Threat Intelligence Analyst'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Writing resilient Sigma rules agnostic of SIEM vendors' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Detection as Code (DaC) with automated CI/CD testing' },
+          { period: 'M05 - M06', pct: '40%', color: 'bg-error', text: 'Kernel telemetry inspection using Microsoft Sysmon' }
+        ]
+      },
+      'blue-3': {
+        code: 'JOB CODE: SEC-BLU-003',
+        domain: 'DEFENSIVE OPS [BLUE]',
+        title: 'Proactive Threat Hunter',
+        desc: 'Assumes the environment is already breached. Utilizes hypothesis-driven hunting methodology to detect hidden adversaries living off the land without generating conventional alerts.',
+        routine: [
+          { time: '09:00', text: 'Formulating hunting hypothesis based on recent APT41 living-off-the-land techniques.' },
+          { time: '11:30', text: 'Querying 60 days of aggregated fleet endpoint process command-line history.' },
+          { time: '14:15', text: 'Uncovering rare WMI event subscriptions used for dormant administrative persistence.' },
+          { time: '16:30', text: 'Handing off confirmed malicious implants to Incident Response for eradication.' }
+        ],
+        tools: ['OSquery / FleetDM', 'Jupyter Notebooks (Python)', 'Elastic Security / EQL', 'Kqlmagic', 'MITRE ATT&CK Navigator'],
+        salary: { entry: '$115k', mid: '$145k', senior: '$205k', principal: '$250k' },
+        certs: ['GIAC GCWN (Windows Security)', 'GCTI (Cyber Threat Intelligence)', 'Offensive Security OSED/OSCP', 'BTL2'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Hypothesis development based on CTI threat feeds' },
+          { period: 'M03 - M04', pct: '85%', color: 'bg-secondary-fixed', text: 'Statistical anomaly hunting with Pandas & MSTICPy' },
+          { period: 'M05 - M06', pct: '50%', color: 'bg-error', text: 'Subverting living-off-the-land (LOLBAS) binaries' }
+        ]
+      },
+      'blue-4': {
+        code: 'JOB CODE: SEC-BLU-004',
+        domain: 'DEFENSIVE OPS [BLUE]',
+        title: 'Enterprise Security Architect',
+        desc: 'Designs zero-trust network boundaries, micro-segmentation architectures, and identity access frameworks protecting enterprise multi-cloud environments.',
+        routine: [
+          { time: '09:00', text: 'Reviewing enterprise network architecture diagram for zero-trust microsegmentation.' },
+          { time: '11:00', text: 'Evaluating hardware security module (HSM) key lifecycle management.' },
+          { time: '14:00', text: 'Approving cloud migration security blueprints for mission-critical core banking workloads.' },
+          { time: '16:00', text: 'Presenting enterprise cryptographic standards policy to the risk review council.' }
+        ],
+        tools: ['Zscaler ZPA/ZIA', 'HashiCorp Vault', 'Palo Alto Panorama', 'CyberArk PAM', 'Lucidchart / ArchiMate'],
+        salary: { entry: '$140k', mid: '$175k', senior: '$250k', principal: '$310k+' },
+        certs: ['CISSP-ISSAP', 'SABSA Certified Architect', 'TOGAF 9.2', 'CCSK / CCSP'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Zero Trust Architecture (NIST SP 800-207) Implementation' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Public Key Infrastructure (PKI) & Post-Quantum Cryptography' },
+          { period: 'M05 - M06', pct: '55%', color: 'bg-error', text: 'Multi-Cloud Service Mesh Security (Istio/Envoy)' }
+        ]
+      },
+      'blue-5': {
+        code: 'JOB CODE: SEC-BLU-005',
+        domain: 'DEFENSIVE OPS [BLUE]',
+        title: 'Security Automation & SOAR Engineer',
+        desc: 'Automates manual triage and containment playbooks using APIs, reducing Mean Time to Remediate (MTTR) from hours to milliseconds across the SOC.',
+        routine: [
+          { time: '09:30', text: 'Writing Python integration for automatic IP reputation lookups on firewall drops.' },
+          { time: '11:15', text: 'Building automated phishing email quarantine playbook in Cortex XSOAR.' },
+          { time: '14:30', text: 'Testing automated containment action: disconnecting compromised AWS EC2 instances.' },
+          { time: '16:30', text: 'Monitoring API rate limits and webhook failures on incident tracking ticketing.' }
+        ],
+        tools: ['Palo Alto Cortex XSOAR', 'Tines / Torq', 'Python / REST APIs', 'Jira / ServiceNow SecOps', 'Docker'],
+        salary: { entry: '$105k', mid: '$135k', senior: '$190k', principal: '$230k' },
+        certs: ['Palo Alto Certified SOC Automation', 'Python PCEP/PCAP', 'Splunk Phantom Specialist', 'GIAC GSEC'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Asynchronous Python programming & REST API design' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Playbook logic modeling & automated rollback containment' },
+          { period: 'M05 - M06', pct: '45%', color: 'bg-error', text: 'Serverless container orchestration for SecOps jobs' }
+        ]
+      },
+      'dfir-1': {
+        code: 'JOB CODE: SEC-DFIR-001',
+        domain: 'FORENSIC SCIENCE [DFIR]',
+        title: 'Digital Forensics Specialist',
+        desc: 'Recovers cryptographic proof and historical timeline evidence from hard drives, volatile RAM, and server registries in support of regulatory inquiries and criminal proceedings.',
+        routine: [
+          { time: '09:00', text: 'Performing bit-stream image acquisition of compromised SAN storage arrays.' },
+          { time: '11:00', text: 'Extracting Amcache, Shimcache, and Shellbags to verify past executable execution.' },
+          { time: '14:00', text: 'Reconstructing browser history and deleted sqlite databases from forensic unallocated space.' },
+          { time: '16:30', text: 'Sealing cryptographic evidence hashes with strict Chain-of-Custody paperwork.' }
+        ],
+        tools: ['FTK Imager / EnCase', 'Volatility 3', 'KAPE (Kroll Artifact Parser)', 'Autopsy / SleuthKit', 'X-Ways Forensics'],
+        salary: { entry: '$95k', mid: '$125k', senior: '$175k', principal: '$220k' },
+        certs: ['GIAC GCFE (Certified Forensic Examiner)', 'GCFA (Forensic Analyst)', 'EnCE', 'CCE (Certified Computer Examiner)'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Windows Registry deep artifact parsing (Shimcache/Amcache)' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Volatile RAM memory reconstruction with Volatility 3' },
+          { period: 'M05 - M06', pct: '40%', color: 'bg-error', text: 'Forensic reporting admissible in federal courts' }
+        ]
+      },
+      'dfir-2': {
+        code: 'JOB CODE: SEC-DFIR-002',
+        domain: 'FORENSIC SCIENCE [DFIR]',
+        title: 'Cyber Incident Response Lead (IR Commander)',
+        desc: 'Directs full response operations during major ransomware attacks and nation-state network intrusions, steering executive briefings and containment directives.',
+        routine: [
+          { time: '08:30', text: 'Convening daily incident situation room with external legal and insurer counsel.' },
+          { time: '10:30', text: 'Coordinating emergency credential rotations across 50,000 corporate identities.' },
+          { time: '13:30', text: 'Reviewing forensic timeline to pinpoint exact initial access vector (CVE exploit).' },
+          { time: '16:00', text: 'Authoring executive-level containment and business resumption readiness report.' }
+        ],
+        tools: ['Velociraptor', 'Cybereason IR', 'AWS CloudTrail / Azure Monitor', 'Timeline Explorer', 'Mire ATT&CK Matrix'],
+        salary: { entry: '$130k', mid: '$165k', senior: '$230k', principal: '$290k+' },
+        certs: ['GIAC GCIH / GCFA / GNFA', 'CISSP', 'CISM', 'Incident Command System (FEMA ICS-100)'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Enterprise Incident Command Systems & Legal Privilege' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Ransomware containment & AD recovery methodologies' },
+          { period: 'M05 - M06', pct: '60%', color: 'bg-error', text: 'Crisis communication & board-level breach stewardship' }
+        ]
+      },
+      'dfir-3': {
+        code: 'JOB CODE: SEC-DFIR-003',
+        domain: 'FORENSIC SCIENCE [DFIR]',
+        title: 'Malware Reverse Engineer',
+        desc: 'Dissects compiled binaries, obfuscated scripts, and kernel rootkits to extract command-and-control IP infrastructure, cryptographic keys, and internal capabilities.',
+        routine: [
+          { time: '09:00', text: 'Static inspection of weaponized Word document containing VBA macro stage.' },
+          { time: '11:00', text: 'Unpacking UPX-packed payload inside isolated x64dbg sandbox environment.' },
+          { time: '14:00', text: 'Decompiling binary functions in Ghidra to pinpoint embedded AES decryption key.' },
+          { time: '16:30', text: 'Publishing comprehensive YARA signatures to prevent payload execution worldwide.' }
+        ],
+        tools: ['Ghidra / IDA Pro', 'x64dbg / OllyDbg', 'PEStudio', 'CAPA / FLOSS', 'Wireshark'],
+        salary: { entry: '$120k', mid: '$155k', senior: '$220k', principal: '$270k' },
+        certs: ['GIAC GREM (Reverse Engineering Malware)', 'OSED (Offensive Security)', 'eCMAP', 'SANS FOR610'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'x86/x64 assembly disassembly and control-flow graphs' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Unpacking, anti-debugging, and anti-VM countermeasures' },
+          { period: 'M05 - M06', pct: '45%', color: 'bg-error', text: 'Kernel rootkit reversal and hypervisor exploit inspection' }
+        ]
+      },
+      'dfir-4': {
+        code: 'JOB CODE: SEC-DFIR-004',
+        domain: 'FORENSIC SCIENCE [DFIR]',
+        title: 'Cyber Threat Intelligence (CTI) Analyst',
+        desc: 'Monitors nation-state threat actors, underground forums, and global telemetry feeds to predict upcoming attack vectors and provide actionable attribution data.',
+        routine: [
+          { time: '08:30', text: 'Reading dark web forum chatter relating to newly dumped corporate access credentials.' },
+          { time: '10:30', text: 'Mapping infrastructure overlap between APT29 and new phishing domains using Maltego.' },
+          { time: '13:30', text: 'Writing proactive threat advisory regarding zero-day exploitation against VPN gateways.' },
+          { time: '16:00', text: 'Pushing STIX/TAXII threat indicators to production enterprise firewalls.' }
+        ],
+        tools: ['Recorded Future', 'Maltego', 'MISP (Malware Information Sharing Platform)', 'Shodan / Censys', 'DomainTools Iris'],
+        salary: { entry: '$95k', mid: '$125k', senior: '$180k', principal: '$225k' },
+        certs: ['GIAC GCTI (Threat Intelligence)', 'CTIA (EC-Council)', 'OSINT Certified', 'CISSP'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Adversary attribution modeling (Diamond Model of Intrusion)' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Automated threat hunting feeds with MISP & OpenCTI' },
+          { period: 'M05 - M06', pct: '40%', color: 'bg-error', text: 'Geopolitical analysis & underground cybercrime tracking' }
+        ]
+      },
+      'dfir-5': {
+        code: 'JOB CODE: SEC-DFIR-005',
+        domain: 'FORENSIC SCIENCE [DFIR]',
+        title: 'Mobile & IoT Forensic Investigator',
+        desc: 'Extracts physical memory and encrypted databases from mobile smartphones, telematics control units in connected vehicles, and industrial SCADA controllers.',
+        routine: [
+          { time: '09:00', text: 'Soldering JTAG test leads to extract flash firmware from compromised IoT gateway.' },
+          { time: '11:15', text: 'Executing physical acquisition extraction of locked iOS device using Cellebrite.' },
+          { time: '14:00', text: 'Deciphering encrypted SQLite databases to parse geolocation coordinates.' },
+          { time: '16:00', text: 'Documenting complete technical findings for government investigative body.' }
+        ],
+        tools: ['Cellebrite UFED / Physical Analyzer', 'Oxygen Forensic Detective', 'Ghidra (ARM)', 'Bus Pirate', 'Logic Analyzer'],
+        salary: { entry: '$100k', mid: '$130k', senior: '$185k', principal: '$235k' },
+        certs: ['GIAC GASF (Advanced Smartphone Forensics)', 'CCO / CCPA (Cellebrite)', 'CMFE', 'GIAC GICSP'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'iOS & Android file system architecture and encryption' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Hardware bus protocols (UART, JTAG, SPI, I2C) extraction' },
+          { period: 'M05 - M06', pct: '45%', color: 'bg-error', text: 'ARM binary reverse engineering & firmware extraction' }
+        ]
+      },
+      'grc-1': {
+        code: 'JOB CODE: SEC-GRC-001',
+        domain: 'GOVERNANCE & TRUST [GRC]',
+        title: 'Information Security Compliance Auditor',
+        desc: 'Ensures the enterprise meets strict international security standards, leading audit reviews for SOC 2 Type II, ISO 27001, PCI-DSS, and NIST CSF.',
+        routine: [
+          { time: '09:00', text: 'Reviewing automated control tests in Drata/Vanta for failing evidence collections.' },
+          { time: '11:00', text: 'Interviewing cloud infrastructure team regarding privileged IAM access reviews.' },
+          { time: '14:00', text: 'Reviewing quarterly external penetration test remediation timeline verification.' },
+          { time: '16:30', text: 'Compiling ISO 27001 Statement of Applicability (SoA) for external audit firm.' }
+        ],
+        tools: ['Drata / Vanta / Tugboat', 'Jira Confluence', 'AuditBoard', 'ServiceNow GRC', 'Excel PowerQuery'],
+        salary: { entry: '$90k', mid: '$120k', senior: '$165k', principal: '$210k' },
+        certs: ['CISA (ISACA)', 'ISO 27001 Lead Auditor', 'CRISC', 'PCI QSA'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'ISO 27001:2022 & SOC 2 Trust Services Criteria' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Continuous Compliance Automation with Vanta/Drata APIs' },
+          { period: 'M05 - M06', pct: '40%', color: 'bg-error', text: 'Regulatory mapping across multi-jurisdiction environments' }
+        ]
+      },
+      'grc-2': {
+        code: 'JOB CODE: SEC-GRC-002',
+        domain: 'GOVERNANCE & TRUST [GRC]',
+        title: 'Cyber Risk Quantification Analyst',
+        desc: 'Replaces subjective heat maps (red/yellow/green) with rigorous financial models based on the FAIR framework, computing actual monetary risk distributions.',
+        routine: [
+          { time: '09:30', text: 'Interviewing DBA leads to calculate annualized rate of occurrence (ARO) for database leaks.' },
+          { time: '11:30', text: 'Running 100,000 Monte Carlo simulations in RiskLens to model loss exceedance curves.' },
+          { time: '14:30', text: 'Evaluating ROI of new EDR solution versus projected loss reduction.' },
+          { time: '16:30', text: 'Presenting financial risk exposure analysis to the corporate Chief Risk Officer.' }
+        ],
+        tools: ['RiskLens (FAIR)', 'R / Python (SciPy)', 'Tableau / PowerBI', 'Excel Monte Carlo', 'OpenFAIR Tool'],
+        salary: { entry: '$105k', mid: '$135k', senior: '$195k', principal: '$240k' },
+        certs: ['Open FAIR Certification', 'CRISC (ISACA)', 'FRM (Financial Risk Manager)', 'CISM'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Factor Analysis of Information Risk (FAIR) methodology' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Monte Carlo simulation modeling & probabilistic distributions' },
+          { period: 'M05 - M06', pct: '50%', color: 'bg-error', text: 'Cyber insurance policy negotiation & value-at-risk presentations' }
+        ]
+      },
+      'grc-3': {
+        code: 'JOB CODE: SEC-GRC-003',
+        domain: 'GOVERNANCE & TRUST [GRC]',
+        title: 'Third-Party Risk (TPRM) Manager',
+        desc: 'Protects the enterprise from supply-chain compromises by assessing vendor security controls, open-source dependencies (SBOM), and SaaS vendors.',
+        routine: [
+          { time: '09:00', text: 'Evaluating security posture of prospective enterprise AI SaaS vendor.' },
+          { time: '11:15', text: 'Reviewing Software Bill of Materials (SBOM) for critical open-source CVEs.' },
+          { time: '14:00', text: 'Negotiating mandatory security breach notification clauses in enterprise vendor contract.' },
+          { time: '16:00', text: 'Auditing high-risk vendors against SecurityScorecard rating drops.' }
+        ],
+        tools: ['Whistic / OneTrust', 'SecurityScorecard / BitSight', 'Snyk / Dependency-Check', 'Archer GRC', 'DocuSign CLM'],
+        salary: { entry: '$95k', mid: '$130k', senior: '$175k', principal: '$215k' },
+        certs: ['CTPRP (Third-Party Risk Professional)', 'CISA', 'CISSP', 'CRISC'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Supply chain risk governance & SIG questionnaire auditing' },
+          { period: 'M03 - M04', pct: '75%', color: 'bg-secondary-fixed', text: 'Software Bill of Materials (SBOM) & dependency scanning' },
+          { period: 'M05 - M06', pct: '45%', color: 'bg-error', text: 'Legal contractual risk covenants and SLA remedies' }
+        ]
+      },
+      'grc-4': {
+        code: 'JOB CODE: SEC-GRC-004',
+        domain: 'GOVERNANCE & TRUST [GRC]',
+        title: 'Data Privacy Engineering Specialist',
+        desc: 'Bridges privacy legal requirements (GDPR/CCPA) with software engineering, architecting pseudonymization systems and automated consumer rights engines.',
+        routine: [
+          { time: '09:30', text: 'Reviewing user data lineage graphs across snowflake data warehouse pipelines.' },
+          { time: '11:30', text: 'Writing differential privacy requirements for machine learning recommendation model.' },
+          { time: '14:00', text: 'Testing automated Right-to-be-Forgotten data deletion webhooks across 25 databases.' },
+          { time: '16:30', text: 'Conducting Data Protection Impact Assessment (DPIA) on new telemetry logging agent.' }
+        ],
+        tools: ['OneTrust / Ketch', 'Snowflake / BigQuery', 'Privacera', 'GitLab CI/CD', 'OpenSSL / KMS'],
+        salary: { entry: '$110k', mid: '$145k', senior: '$200k', principal: '$255k' },
+        certs: ['CIPP/E (IAPP)', 'CIPM', 'CIPT (Certified Information Privacy Technologist)', 'CDPSE (ISACA)'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Global data protection regulations (GDPR, CCPA/CPRA, LGPD)' },
+          { period: 'M03 - M04', pct: '80%', color: 'bg-secondary-fixed', text: 'Privacy by Design implementation & cryptographic enclaves' },
+          { period: 'M05 - M06', pct: '50%', color: 'bg-error', text: 'Automated privacy consent frameworks & tokenization' }
+        ]
+      },
+      'grc-5': {
+        code: 'JOB CODE: SEC-GRC-005',
+        domain: 'GOVERNANCE & TRUST [GRC]',
+        title: 'Director of Cyber Governance / vCISO',
+        desc: 'Serves as executive cybersecurity leader, articulating risk metrics to the Board of Directors, aligning security spend with enterprise strategy, and ensuring defense readiness.',
+        routine: [
+          { time: '08:30', text: 'Briefing Chief Executive Officer and General Counsel on updated SEC disclosure rules.' },
+          { time: '10:30', text: 'Defending $18M cybersecurity annual capital expenditure request before Board of Directors.' },
+          { time: '13:30', text: 'Leading tabletop crisis simulation with executive officers simulating ransomware breach.' },
+          { time: '16:00', text: 'Signing off on cyber insurance renewal policy terms and coverage exclusions.' }
+        ],
+        tools: ['Board Deck Visualizers', 'MetricStream / Archer', 'FAIR Quantitative Suites', 'Tabletop Exercise Engines', 'SecOps Dashboards'],
+        salary: { entry: '$165k', mid: '$210k', senior: '$290k', principal: '$360k+' },
+        certs: ['CISM (ISACA)', 'CISSP', 'NACD Cyber Board Oversight Certificate', 'CRISC'],
+        trajectory: [
+          { period: 'M01 - M02', pct: '100%', color: 'bg-primary-container', text: 'Board reporting, cyber governance & SEC disclosure compliance' },
+          { period: 'M03 - M04', pct: '85%', color: 'bg-secondary-fixed', text: 'Executive crisis management & table-top simulations' },
+          { period: 'M05 - M06', pct: '70%', color: 'bg-error', text: 'Capital budget allocation & cyber insurance policy optimization' }
+        ]
+      }
+    };
+
+    // Filter Logic
+    const filterButtons = document.querySelectorAll('#domain-filter-group .filter-btn');
+    const branchCards = document.querySelectorAll('.branch-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-[0_0_12px_rgba(0,243,255,0.3)]');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-[0_0_12px_rgba(0,243,255,0.3)]');
+        btn.classList.remove('text-on-surface-variant');
+
+        const domain = btn.getAttribute('data-domain');
+        branchCards.forEach(card => {
+          if (domain === 'all' || card.classList.contains(`domain-${domain}`)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Expand / Compact toggle
+    const btnExpand = document.getElementById('btn-tree-full');
+    const btnCompact = document.getElementById('btn-tree-compact');
+
+    btnExpand.addEventListener('click', () => {
+      btnExpand.classList.add('bg-surface-container', 'text-primary');
+      btnExpand.classList.remove('text-on-surface-variant');
+      btnCompact.classList.remove('bg-surface-container', 'text-primary');
+      btnCompact.classList.add('text-on-surface-variant');
+      
+      document.querySelectorAll('.role-trigger p').forEach(p => p.style.display = 'block');
+    });
+
+    btnCompact.addEventListener('click', () => {
+      btnCompact.classList.add('bg-surface-container', 'text-primary');
+      btnCompact.classList.remove('text-on-surface-variant');
+      btnExpand.classList.remove('bg-surface-container', 'text-primary');
+      btnExpand.classList.add('text-on-surface-variant');
+      
+      document.querySelectorAll('.role-trigger p').forEach(p => p.style.display = 'none');
+    });
+
+    // Interactive Node Selection
+    const roleTriggers = document.querySelectorAll('.role-trigger');
+
+    roleTriggers.forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const roleId = trigger.getAttribute('data-role-id');
+        const role = roleDatabase[roleId];
+        if (!role) return;
+
+        // Visual selection indicator
+        roleTriggers.forEach(t => t.classList.remove('ring-1', 'ring-primary-container', 'bg-surface-container-high'));
+        trigger.classList.add('ring-1', 'ring-primary-container', 'bg-surface-container-high');
+
+        // Update Inspector fields
+        document.getElementById('inspector-code').textContent = role.code;
+        document.getElementById('active-role-domain-tag').textContent = role.domain;
+        document.getElementById('inspector-title').textContent = role.title;
+        document.getElementById('inspector-desc').textContent = role.desc;
+
+        // Update Routine List
+        const routineContainer = document.getElementById('inspector-routine');
+        routineContainer.innerHTML = '';
+        role.routine.forEach(item => {
+          const li = document.createElement('li');
+          li.className = 'flex items-start gap-2';
+          li.innerHTML = `<span class="text-primary font-mono text-[11px] mt-0.5">${item.time}</span><span>${item.text}</span>`;
+          routineContainer.appendChild(li);
+        });
+
+        // Update Tools
+        const toolsContainer = document.getElementById('inspector-tools');
+        toolsContainer.innerHTML = '';
+        role.tools.forEach(tool => {
+          const span = document.createElement('span');
+          span.className = 'px-2.5 py-1 rounded bg-surface-container-high text-primary font-code-md text-code-md flex items-center gap-1.5 shadow-sm';
+          span.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> ${tool}`;
+          toolsContainer.appendChild(span);
+        });
+
+        // Update Salary
+        const salaryContainer = document.getElementById('inspector-salary');
+        salaryContainer.innerHTML = `
+          <div class="p-2 rounded bg-surface-container-low flex flex-col">
+            <span class="font-label-xs text-label-xs text-outline">ENTRY (L3)</span>
+            <span class="font-headline-sm text-[15px] font-bold text-primary mt-1">${role.salary.entry}</span>
+          </div>
+          <div class="p-2 rounded bg-surface-container-low flex flex-col">
+            <span class="font-label-xs text-label-xs text-outline">MID (L4)</span>
+            <span class="font-headline-sm text-[15px] font-bold text-primary mt-1">${role.salary.mid}</span>
+          </div>
+          <div class="p-2 rounded bg-surface-container-high flex flex-col shadow-[0_0_10px_rgba(22,255,158,0.15)]">
+            <span class="font-label-xs text-label-xs text-secondary-fixed font-bold">SENIOR (L5)</span>
+            <span class="font-headline-sm text-[16px] font-bold text-secondary-container mt-1">${role.salary.senior}</span>
+          </div>
+          <div class="p-2 rounded bg-surface-container-low flex flex-col">
+            <span class="font-label-xs text-label-xs text-outline">PRINCIPAL</span>
+            <span class="font-headline-sm text-[15px] font-bold text-primary mt-1">${role.salary.principal}</span>
+          </div>
+        `;
+
+        // Update Certifications
+        const certsContainer = document.getElementById('inspector-certs');
+        certsContainer.innerHTML = '';
+        role.certs.forEach(cert => {
+          const span = document.createElement('span');
+          span.className = 'px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider font-bold';
+          span.textContent = cert;
+          certsContainer.appendChild(span);
+        });
+
+        // Update Trajectory
+        const trajContainer = document.getElementById('inspector-trajectory');
+        trajContainer.innerHTML = '';
+        role.trajectory.forEach(item => {
+          const div = document.createElement('div');
+          div.className = 'flex items-center gap-2';
+          div.innerHTML = `
+            <span class="font-code-md text-[11px] text-primary-container w-16">${item.period}</span>
+            <div class="flex-1 bg-surface-container-lowest h-2 rounded overflow-hidden">
+              <div class="${item.color} h-full" style="width: ${item.pct}"></div>
+            </div>
+            <span class="font-body-sm text-body-sm text-on-surface truncate">${item.text}</span>
+          `;
+          trajContainer.appendChild(div);
+        });
+
+        // Smooth scroll towards the inspector panel on mobile
+        if (window.innerWidth < 1024) {
+          document.getElementById('role-inspector-container').scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Toast notification handler
+    function showToast(msg) {
+      const toast = document.getElementById('action-toast');
+      const msgBox = document.getElementById('toast-message');
+      msgBox.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3500);
+    }
+
+    function exportData(type) {
+      showToast(`Generating ${type.toUpperCase()} taxonomy vector payload... export initialized.`);
+    }
+
+    function downloadMaster(format) {
+      showToast(`Compiling master Kataksh Workforce Matrix (${format.toUpperCase()})... Ready for download.`);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">DEFCON STATUS</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-error text-on-error">DEFCON 3</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-code-md text-code-md"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">sensors</span><span class="font-label-xs text-label-xs text-secondary-fixed">FEED LIVE:</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">Active exploit detected CVE-2025-1049 (Zero-Day Apache Vector) | Node 04 Mitigated</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">LATENCY: 14ms</span><span class="font-label-xs text-label-xs text-secondary-fixed">ENCRYPTION: AES-256-GCM</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Premier cybersecurity portal, specialized multi-domain roadmaps, and next-generation interactive cyber range engineered for defensive specialists and tactical operators.</p><div class="flex flex-wrap gap-space-xs mt-space-xs"><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">ISO/IEC 27001</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">SOC 2 TYPE II</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">NIST CSF 2.0</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">MITRE ATT&amp;CK</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Core Domains</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="red-team" href="#">Red Team Operations</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="dfir" href="#">DFIR &amp; Malware Lab</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="grc" href="#">GRC &amp; Risk Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Role Taxonomy Mind-Map</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Infrastructure</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cyber-range" href="#">Cyber Range Terminal</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Tactical Resource Vault</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cybersecurity-hub" href="#">Threat Intelligence Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Zero-Day Intelligence Feed</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Certification Matrix</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Grid &amp; Comms</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Encrypted Matrix Channel</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Operations Discord Grid</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Bug Bounty</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">PGP Public Keyring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Advisory Mailing List</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs"><span class="font-code-md text-code-md text-outline">SHA256: 48e89f2a03cf68b1a8d05e26c6d09c2a6bf9973273e970a2eb2d4869bbd1f9dc</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">RESTRICTED ENVIRONMENT. ALL TELEMETRY LOGGED. UNAUTHORIZED BREACH ATTEMPTS ARE MITIGATED AND PROSECUTED UNDER COMPUTER FRAUD AND ABUSE ACT (CFAA).</p></div></footer></body></html>

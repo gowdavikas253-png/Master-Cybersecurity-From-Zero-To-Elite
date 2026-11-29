@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary":"#00373a","inverse-primary":"#00696f","on-tertiary-fixed":"#30004b","on-secondary-fixed-variant":"#00522f","surface-container":"#1d2025","secondary-container":"#16ff9e","inverse-surface":"#e2e2ea","surface-container-highest":"#33353b","tertiary-container":"#f1d1ff","surface-variant":"#33353b","on-background":"#e2e2ea","on-error":"#690005","inverse-on-surface":"#2e3036","background":"#111319","on-tertiary":"#4e0078","primary-fixed-dim":"#00dce6","surface-bright":"#37393f","primary-fixed":"#6ff6ff","on-primary-fixed-variant":"#004f53","primary-container":"#00f3ff","outline-variant":"#3a494b","outline":"#849495","secondary-fixed":"#56ffa8","on-surface-variant":"#b9cacb","on-tertiary-fixed-variant":"#7000a8","error-container":"#93000a","on-tertiary-container":"#9500df","primary":"#e3fdff","surface-dim":"#111319","secondary":"#f5fff4","secondary-fixed-dim":"#00e38b","tertiary":"#fff6fd","surface-container-lowest":"#0c0e13","surface-container-high":"#282a30","surface-tint":"#00dce6","error":"#ffb4ab","on-primary-fixed":"#002022","tertiary-fixed":"#f4d9ff","surface-container-low":"#191c21","tertiary-fixed-dim":"#e5b5ff","on-secondary-container":"#007243","on-surface":"#e2e2ea","on-secondary":"#00391f","surface":"#111319","on-error-container":"#ffdad6","on-primary-container":"#006b71","on-secondary-fixed":"#002110"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-mobile":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","gutter":"1.5rem","space-md":"1rem","margin":"2rem","gutter-mobile":"0.75rem"},fontFamily:{"display-lg":["Syne"],"code-md":["JetBrains Mono"],"headline-xl":["Syne"],"label-md":["JetBrains Mono"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Syne"],"label-lg":["JetBrains Mono"],"display-lg-mobile":["Syne"],"body-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Syne"],"headline-xl-mobile":["Syne"],"headline-sm":["Syne"],"label-xs":["JetBrains Mono"],"body-lg":["Plus Jakarta Sans"]},fontSize:{"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">CAREER LAUNCHPAD ACTIVE</span></div></div></div><nav class="hidden xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="cybersecurity-hub" href="#">Cybersecurity Hub</a><a aria-current="page" class="px-space-md py-space-xs rounded-lg uppercase tracking-wider transition-all text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="interactive-roadmaps" href="#">Interactive Roadmaps</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="security-domains" href="#">Security Domains</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="virtual-cyber-range-&amp;-labs" href="#">Beginner Labs &amp; Range</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="certifications-&amp;-careers" href="#">Certifications &amp; Careers</a><a class="px-space-md py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="threat-telemetry" href="#">Threat Telemetry</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md cursor-pointer hover:text-primary transition-colors"><span class="font-label-xs text-label-xs text-outline">SEARCH</span><span class="font-code-md text-code-md tracking-tight">[ Ctrl + K ]</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-secondary-container/10 border border-secondary-fixed/20 shadow-[0_0_15px_rgba(86,255,168,0.15)]"><span class="h-2 w-2 rounded-full bg-secondary-fixed animate-pulse"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-secondary-fixed font-bold">HIRING DEMAND: HIGH</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" data-path="terminal-access" href="#"><span class="material-symbols-outlined text-[16px]">school</span><span>Start Learning Free</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command Sub-header (Updated for zero-to-employed) -->
+<section class="w-full px-margin pt-space-md pb-space-lg bg-surface-container-lowest border-b border-surface-container-high/40">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="flex flex-col max-w-3xl">
+<div class="flex flex-wrap items-center gap-2 mb-space-xs">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed/15 text-secondary-fixed border border-secondary-fixed/30 font-label-xs text-label-xs font-bold tracking-wider uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified</span>Beginner Friendly
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-container/15 text-primary-container border border-primary-container/30 font-label-xs text-label-xs font-bold tracking-wider uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">schedule</span>Est. Time: 6–12 Months
+</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-xs text-label-xs font-bold tracking-wider uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">menu_book</span>Self-Paced Guide
+</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight uppercase">
+  The Clear Cybersecurity Career Roadmap
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs max-w-2xl leading-relaxed">
+  A structured, realistic guide from zero knowledge to your first job in cybersecurity. No confusion, no gatekeeping, just verified steps.
+</p>
+</div>
+<!-- Progress Telemetry -->
+<div class="flex items-center gap-space-md bg-surface-container-low px-space-md py-space-sm rounded-xl shrink-0 border border-surface-container-highest/60">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs uppercase text-outline">CORE MILESTONES</span>
+<span class="font-code-md text-code-md text-primary font-bold">12 STEPS</span>
+</div>
+<div class="w-px h-8 bg-surface-container-highest"></div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs uppercase text-outline">EST. COMMITMENT</span>
+<span class="font-code-md text-code-md text-secondary-fixed font-bold">10-15 HRS/WK</span>
+</div>
+<div class="w-px h-8 bg-surface-container-highest"></div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs uppercase text-outline">JOB READINESS</span>
+<span class="font-code-md text-code-md text-primary-container font-bold" id="global-progress-txt">READY IN MO 12</span>
+</div>
+</div>
+</div>
+<!-- Career Track Switcher Tabs (Beginner Focus) -->
+<div class="mt-space-lg overflow-x-auto pb-space-xs flex items-center gap-space-xs">
+<button class="track-tab flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider font-semibold transition-all bg-primary-container text-on-primary-container shadow-[0_0_16px_rgba(0,243,255,0.35)]" data-track="beginner">
+<span class="material-symbols-outlined text-[16px]">stars</span>
+<span>The Complete Beginner (Start Here)</span>
+</button>
+<button class="track-tab flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider font-semibold transition-all bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high" data-track="soc">
+<span class="material-symbols-outlined text-[16px]">shield</span>
+<span>Defensive / SOC Analyst Path</span>
+</button>
+<button class="track-tab flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider font-semibold transition-all bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high" data-track="pentest">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>Ethical Hacking / Pentest Path</span>
+</button>
+<button class="track-tab flex items-center gap-space-xs px-space-md py-2.5 rounded-lg font-label-md text-label-md uppercase tracking-wider font-semibold transition-all bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high" data-track="grc">
+<span class="material-symbols-outlined text-[16px]">policy</span>
+<span>Junior GRC &amp; Compliance Path</span>
+</button>
+</div>
+</section>
+<!-- Interactive Visualizer Main Container -->
+<div class="w-full px-margin py-space-xl grid grid-cols-1 xl:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: The Roadmap Graph (8 cols on desktop) -->
+<div class="xl:col-span-8 flex flex-col gap-space-xl">
+<!-- PHASE 0: THE ABSOLUTE FUNDAMENTALS -->
+<div class="flex flex-col gap-space-md relative">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed shadow-[0_0_10px_rgba(86,255,168,0.7)]"></span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-wide">PHASE 0: THE ABSOLUTE FUNDAMENTALS (MONTH 1 - 2)</span>
+</div>
+<span class="px-2.5 py-1 rounded font-label-xs text-label-xs bg-surface-container text-secondary-fixed uppercase tracking-wider font-bold border border-secondary-fixed/20">NO TECH BACKGROUND NEEDED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Start by understanding how computers and the internet actually communicate. You do not need to be a math genius or a master programmer to begin here.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Node 1 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-1">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 01] ESSENTIAL</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">desktop_windows</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">How Computers &amp; OS Work</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Learn how Windows and Linux manage files, users, permissions, and processes. Get comfortable with basic terminal commands without fear.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Windows CLI</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Linux Terminal</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">File Permissions</span>
+</div>
+</div>
+<!-- Node 2 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-2">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 02] CRUCIAL</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">hub</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Networking 101</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Demystifying what an IP address is, ports (80 vs 443), DNS lookup, TCP vs UDP, and inspecting basic packet traffic with Wireshark.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">IPs &amp; Subnets</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">DNS &amp; Routers</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Wireshark Basics</span>
+</div>
+</div>
+<!-- Node 3 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-3">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 03] AUTOMATION</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">terminal</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Basic Python &amp; Bash for Beginners</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Write simple scripts to automate tedious tasks: search text in log files, automate repetitive commands, and learn simple logic.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Python Variables/Loops</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Bash Scripts</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Log Parsing</span>
+</div>
+</div>
+<!-- Node 4 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-4">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 04] CORE CONCEPTS</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">verified_user</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Core Security Concepts</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Master foundational principles: The CIA Triad (Confidentiality, Integrity, Availability), password hashing, Multi-Factor Auth (MFA), and zero trust basics.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">CIA Triad</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">MFA &amp; Passwords</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Encryption 101</span>
+</div>
+</div>
+</div>
+<!-- Free Learning Materials Callout for Phase 0 -->
+<div class="p-space-sm rounded-lg bg-surface-container-high/60 border border-primary-container/20 flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">school</span>
+<span class="font-label-md text-label-md text-primary font-bold">Recommended Free Phase 0 Materials:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Professor Messer Network+ Videos &amp; TryHackMe Pre-Security Learning Path</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary-fixed font-bold uppercase tracking-wider">100% FREE</span>
+</div>
+</div>
+<!-- Connector Vector Line -->
+<div class="w-full flex items-center justify-center py-space-xs">
+<div class="h-10 w-0.5 bg-gradient-to-b from-secondary-fixed via-primary-container to-primary-container"></div>
+</div>
+<!-- PHASE 1: HANDS-ON PRACTICE & PRACTICAL LABS -->
+<div class="flex flex-col gap-space-md relative">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-primary-container animate-pulse shadow-[0_0_12px_rgba(0,243,255,0.8)]"></span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-wide">PHASE 1: HANDS-ON PRACTICE &amp; PRACTICAL LABS (MONTH 3 - 4)</span>
+</div>
+<span class="px-2.5 py-1 rounded font-label-xs text-label-xs bg-primary-container/15 text-primary-container uppercase tracking-wider font-bold border border-primary-container/30">HANDS-ON MILESTONE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Theory is useless without muscle memory. Build your first isolated lab machine and practice real offensive and defensive mechanisms safely.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Node 5 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-5">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container uppercase font-bold tracking-widest">[STEP 05] FREE LAB SETUP</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">devices</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Virtual Machines &amp; Lab Sandbox</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Install VirtualBox or VMware Workstation Player for free. Spin up Ubuntu and Kali Linux without risking your main computer.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">VirtualBox</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Kali Linux</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Ubuntu Server</span>
+</div>
+</div>
+<!-- Node 6 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-6">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container uppercase font-bold tracking-widest">[STEP 06] GAMIFIED LEARNING</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">sports_esports</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Beginner Lab Platforms</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Tackle OverTheWire Bandit for Linux command mastery and complete beginner rooms on TryHackMe to solve your first realistic CTF flags.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">TryHackMe</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">OverTheWire Bandit</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">PicoCTF</span>
+</div>
+</div>
+<!-- Node 7 (ACTIVE FOCUS NODE) -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container ring-1 ring-primary-container shadow-[0_0_24px_rgba(0,243,255,0.25)] transition-all duration-200" data-node="node-7">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container uppercase font-bold tracking-widest flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-ping"></span>
+  [STEP 07] UNDERSTANDING ATTACKS
+</span>
+<span class="px-1.5 py-0.5 rounded bg-primary-container font-label-xs text-label-xs text-on-primary-container font-bold">CURRENT ACTIVE</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Common Attacks Explained Simply</h2>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Demystify phishing vectors, brute force password attacks, and straightforward web bugs like SQL Injection and XSS without mathematical jargon.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-primary-container/20 font-label-xs text-label-xs text-primary-container font-semibold">Phishing Analysis</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 font-label-xs text-label-xs text-primary-container font-semibold">SQL Injection 101</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 font-label-xs text-label-xs text-primary-container font-semibold">XSS Demo</span>
+</div>
+</div>
+<!-- Node 8 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-8">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 08] CERT MILESTONE</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">workspace_premium</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">First Beginner Certification</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Validate your knowledge with an entry credential that HR filters look for: CompTIA Security+ or Google Cybersecurity Professional Certificate.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">CompTIA Security+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Google Cyber Cert</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">HR Verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Connector Vector Line -->
+<div class="w-full flex items-center justify-center py-space-xs">
+<div class="h-10 w-0.5 bg-gradient-to-b from-primary-container via-surface-container-highest to-surface-container-highest"></div>
+</div>
+<!-- PHASE 2: CHOOSE YOUR SPECIALIZATION -->
+<div class="flex flex-col gap-space-md relative">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-outline"></span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-wide">PHASE 2: CHOOSE YOUR SPECIALIZATION (MONTH 5 - 8)</span>
+</div>
+<span class="px-2.5 py-1 rounded font-label-xs text-label-xs bg-surface-container text-on-surface-variant uppercase tracking-wider font-bold">PICK ONE TARGET TRACK</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Don't try to learn everything at once. Focus 100% of your energy on the specific track that matches your natural interests.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Node 9: Path A -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-9">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-primary-container uppercase font-bold tracking-widest">[PATH A] BLUE TEAM</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">shield</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Junior SOC Analyst</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Focus on log analysis, alert triage, incident response steps, and learning basic SIEM tools like Splunk or Microsoft Sentinel.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Splunk / Sentinel</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Alert Triage</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Incident Response</span>
+</div>
+</div>
+<!-- Node 10: Path B -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-10">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-error uppercase font-bold tracking-widest">[PATH B] RED TEAM</span>
+<span class="material-symbols-outlined text-[18px] text-error">bolt</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Junior Pen-Tester</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Learn vulnerability scanning (Nmap, Nessus), basic privilege escalation concepts in Windows/Linux, and Burp Suite web testing.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Nmap Scanning</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Burp Suite</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Priv Escalation</span>
+</div>
+</div>
+<!-- Node 11: Path C -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-11">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[PATH C] GRC / AUDIT</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">policy</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Junior GRC &amp; IT Auditor</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Perfect for organized thinkers: understand security controls, policy compliance (NIST, ISO 27001, SOC 2), and third-party vendor risk.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">NIST CSF</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">ISO 27001</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Risk Assessment</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Connector Vector Line -->
+<div class="w-full flex items-center justify-center py-space-xs">
+<div class="h-10 w-0.5 bg-gradient-to-b from-surface-container-highest via-secondary-fixed to-secondary-fixed"></div>
+</div>
+<!-- PHASE 3: BUILDING PROOF OF WORK & GETTING HIRED -->
+<div class="flex flex-col gap-space-md relative">
+<div class="flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-secondary-fixed shadow-[0_0_10px_rgba(86,255,168,0.7)]"></span>
+<span class="font-headline-sm text-headline-sm text-primary tracking-wide">PHASE 3: BUILDING PROOF OF WORK &amp; GETTING HIRED (MONTH 9 - 12)</span>
+</div>
+<span class="px-2.5 py-1 rounded font-label-xs text-label-xs bg-secondary-container/20 text-secondary-fixed uppercase tracking-wider font-bold border border-secondary-fixed/30">CAREER BREAKTHROUGH</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">The bridge between learning and getting hired is verifiable proof of work. Stand out from thousands of generic applicants with real evidence.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Node 12 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-12">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 11] PORTFOLIO</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">code</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">GitHub / Notion Lab Portfolio</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Publish write-ups of your completed labs, network diagrams, and scripts on GitHub or a clean Notion blog. This acts as undeniable proof of your skills.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Lab Write-ups</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">GitHub READMEs</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Notion Portfolio</span>
+</div>
+</div>
+<!-- Node 13 -->
+<div class="node-card cursor-pointer p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/40 hover:border-primary-container/60 transition-all duration-200 hover:bg-surface-container" data-node="node-13">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-fixed uppercase font-bold tracking-widest">[STEP 12] INTERVIEWS &amp; RESUME</span>
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">work</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Home Lab Storytelling &amp; Career Switcher Resume</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Frame previous career skills (customer service, troubleshooting, communication) as strengths. Walk interviewers through your active home lab architecture.</p>
+<div class="flex flex-wrap gap-1 mt-space-sm">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Home Lab Setup</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Interview Stories</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-xs text-label-xs text-on-surface">Resume Optimization</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky HUD Node Inspector Drawer (4 cols on desktop) -->
+<div class="xl:col-span-4 sticky top-24 flex flex-col gap-space-md">
+<!-- Tactical Inspection HUD Card (Plain English & Encouraging) -->
+<div class="p-space-lg rounded-xl bg-surface-container-low border border-surface-container-highest/60 shadow-[0_4px_30px_rgba(0,0,0,0.6)] flex flex-col gap-space-md">
+<!-- Header details -->
+<div class="flex flex-col gap-1 pb-space-sm border-b border-surface-container-highest/40">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary-container font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">info</span>TOPIC INSPECTOR
+</span>
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs bg-primary-container/20 text-primary-container font-bold" id="hud-badge">STEP 07</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mt-1" id="hud-node-title">
+  Common Attacks Explained Simply
+</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="hud-node-desc">
+  Demystify phishing vectors, brute force password attacks, and straightforward web bugs like SQL Injection and XSS without mathematical jargon.
+</p>
+</div>
+<!-- 1. Why this matters (plain explanation) -->
+<div class="flex flex-col gap-1.5 bg-surface-container p-space-sm rounded-lg border border-surface-container-highest/50">
+<div class="flex items-center gap-1.5 text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">psychology</span>
+<span class="font-label-xs text-label-xs uppercase tracking-wider font-bold">Why This Matters</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface" id="hud-why">
+  Security teams don't expect entry-level hires to write complex zero-day exploits. They expect you to understand how everyday attacks work so you can recognize malicious activity in logs and help protect real users.
+</p>
+</div>
+<!-- 2. Free Tutorials & Guides -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 text-outline">
+<span class="material-symbols-outlined text-[16px] text-primary-container">link</span>
+<span class="font-label-xs text-label-xs uppercase tracking-wider font-bold">Free Tutorials &amp; Guides</span>
+</div>
+<div class="flex flex-col gap-1.5" id="hud-guides">
+<a class="flex items-center justify-between p-2 rounded bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface border border-surface-container-highest/40" href="#">
+<span class="font-body-sm text-body-sm">PortSwigger Web Security Academy (Free OWASP Labs)</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">open_in_new</span>
+</a>
+<a class="flex items-center justify-between p-2 rounded bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface border border-surface-container-highest/40" href="#">
+<span class="font-body-sm text-body-sm">TryHackMe: Web Fundamentals Beginner Room</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">open_in_new</span>
+</a>
+<a class="flex items-center justify-between p-2 rounded bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface border border-surface-container-highest/40" href="#">
+<span class="font-body-sm text-body-sm">OWASP Top 10 Official Visual Cheat Sheet</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- 3. Common Pitfalls to Avoid -->
+<div class="flex flex-col gap-1.5 bg-error-container/10 p-space-sm rounded-lg border border-error/30">
+<div class="flex items-center gap-1.5 text-error">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+<span class="font-label-xs text-label-xs uppercase tracking-wider font-bold">Common Pitfall To Avoid</span>
+</div>
+<p class="font-body-sm text-body-sm text-error/90" id="hud-pitfall">
+  Don't memorize attack payloads blindly or try to learn 5 programming languages simultaneously. Understand the logic of why an attack succeeds—that is what interviewers test.
+</p>
+</div>
+<!-- Hands-On Mastery Checklist -->
+<div class="flex flex-col gap-2 pt-2 border-t border-surface-container-highest/40">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase text-outline tracking-wider">YOUR PROGRESS CHECKLIST</span>
+<span class="font-code-md text-code-md text-secondary-fixed font-bold" id="checklist-counter">3 / 6 COMPLETED</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full transition-all duration-300" id="checklist-bar" style="width: 50%;"></div>
+</div>
+<div class="flex flex-col gap-2 mt-2 max-h-56 overflow-y-auto pr-1">
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input checked="" class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Understood the difference between authentication and authorization</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input checked="" class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Inspected HTTP requests and response headers in browser devtools</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input checked="" class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Practiced simple login form bypass on an intentional lab</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Learned what Cross-Site Scripting (XSS) does to browser cookies</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Explored OWASP Juice Shop in a local Docker container</span>
+</label>
+<label class="flex items-center gap-2.5 p-2 rounded bg-surface-container cursor-pointer select-none border border-surface-container-highest/40">
+<input class="checklist-item rounded border-none bg-surface-container-highest text-secondary-fixed focus:ring-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface">Wrote a 1-page summary explaining an attack in simple terms</span>
+</label>
+</div>
+</div>
+<!-- Launch Guide Action -->
+<button class="w-full py-3 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Launch Beginner Walkthrough</span>
+</button>
+</div>
+<!-- Friendly Mentorship Callout Banner -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-surface-container-highest/60 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[24px]">sentiment_satisfied</span>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs uppercase font-bold text-secondary-fixed">ZERO GATEKEEPING GUARANTEE</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Every senior security analyst was once a complete beginner. Consistent daily practice of 45–60 minutes beats 10-hour weekend burnout every time.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Action Bar -->
+<section class="w-full px-margin py-space-lg bg-surface-container-lowest mt-space-lg border-t border-surface-container-high/40">
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[28px]">explore</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">SAVE &amp; TRACK YOUR LEARNING JOURNEY</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Save this roadmap checklist to your browser or export a personalized PDF schedule.</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md uppercase tracking-wider font-semibold hover:bg-surface-container-high transition-colors flex items-center gap-2 border border-surface-container-highest/50" id="btn-export">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Beginner Checklist (PDF)</span>
+</button>
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container text-secondary-fixed font-label-md text-label-md uppercase tracking-wider font-semibold hover:bg-surface-container-high transition-colors flex items-center gap-2 border border-surface-container-highest/50" id="btn-fork">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Bookmark Progress</span>
+</button>
+<button class="px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.35)] hover:bg-primary transition-all flex items-center gap-2" id="btn-share">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>Share Roadmap</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Interactive Script for Beginner Roadmap Nodes & Dynamic HUD Updates -->
+<script>
+    (function initBeginnerRoadmap() {
+      const nodeData = {
+        'node-1': {
+          badge: 'STEP 01',
+          title: 'How Computers & OS Work (Windows & Linux)',
+          desc: 'Get comfortable with operating systems under the hood. Learn how processes run, how file permissions protect sensitive data, and how to comfortably navigate the terminal.',
+          why: 'You cannot secure or defend a system if you do not understand how it works normally. Over 80% of cybersecurity tools run on Linux, while enterprise users work on Windows.',
+          guides: [
+            { name: 'OverTheWire: Bandit (Free Gamified Linux CLI)' },
+            { name: 'Ubuntu Linux Terminal Basics for Absolute Beginners' },
+            { name: 'Windows Command Prompt & PowerShell 101' }
+          ],
+          pitfall: 'Don\'t try to memorize every command flag. Instead, learn how to use the "man" command and search for flags when you need them.'
+        },
+        'node-2': {
+          badge: 'STEP 02',
+          title: 'Networking 101 (IP, Ports, DNS, Wireshark)',
+          desc: 'Understand how devices talk to each other across the internet without panic. Demystify IP addresses, ports (80 HTTP, 443 HTTPS), DNS lookups, and TCP handshakes.',
+          why: 'Every single cyber attack travels across a network. Knowing how normal packets look allows you to spot abnormal traffic effortlessly.',
+          guides: [
+            { name: 'Professor Messer CompTIA Network+ (Free YouTube Course)' },
+            { name: 'TryHackMe Network Fundamentals Module' },
+            { name: 'Wireshark Beginner Packet Inspection Guide' }
+          ],
+          pitfall: 'Don\'t get bogged down in complex binary subnet calculations initially. Focus first on the big picture: how data moves from computer A to server B.'
+        },
+        'node-3': {
+          badge: 'STEP 03',
+          title: 'Basic Python & Bash Scripting for Beginners',
+          desc: 'Learn basic automation: writing 10-line Python scripts to open log files, search for error keywords, or automate repetitive terminal commands.',
+          why: 'Cyber analysts analyze thousands of log lines daily. Knowing basic scripting turns a 4-hour manual search into a 2-second command.',
+          guides: [
+            { name: 'Automate the Boring Stuff with Python (Free Online Book)' },
+            { name: 'Linux Bash Scripting for Beginners Tutorial' },
+            { name: 'TryHackMe Python Basics Room' }
+          ],
+          pitfall: 'Avoid getting trapped in tutorial hell trying to become a full-stack software engineer. You only need simple scripts to read files and automate tasks.'
+        },
+        'node-4': {
+          badge: 'STEP 04',
+          title: 'Core Security Concepts & The CIA Triad',
+          desc: 'The foundational compass of security: Confidentiality, Integrity, and Availability. Understand how passwords work, why MFA is essential, and what symmetric vs asymmetric encryption does.',
+          why: 'Every single security policy, firewall rule, and audit requirement links back to protecting the CIA Triad.',
+          guides: [
+            { name: 'TryHackMe Pre-Security Learning Track (Free)' },
+            { name: 'CyberChef: Interactive Encryption & Hashing Sandbox' },
+            { name: 'Google Cybersecurity Certificate: Module 1 Foundations' }
+          ],
+          pitfall: 'Don\'t confuse encryption with hashing. Remember: hashing is a one-way fingerprint (passwords), while encryption is two-way with a decryption key.'
+        },
+        'node-5': {
+          badge: 'STEP 05',
+          title: 'Setting Up Your Free Virtual Machine Lab',
+          desc: 'Safely practice without touching your personal computer by setting up VirtualBox or VMware Workstation Player with Kali Linux and Ubuntu.',
+          why: 'Employers love seeing that you have a self-built home lab. It proves hands-on curiosity and practical troubleshooting skills.',
+          guides: [
+            { name: 'Step-by-Step Guide: Installing VirtualBox & Kali Linux' },
+            { name: 'Creating an Isolated Virtual Network in VirtualBox' },
+            { name: 'Ubuntu Desktop VM Setup for Safe Browsing' }
+          ],
+          pitfall: 'Don\'t install Kali Linux as your primary laptop OS! Run it inside a Virtual Machine so you can take snapshots and restore whenever something breaks.'
+        },
+        'node-6': {
+          badge: 'STEP 06',
+          title: 'Beginner Lab Platforms (TryHackMe & Bandit)',
+          desc: 'Engage with guided, browser-based hands-on rooms that teach you step-by-step with practical questions and immediate feedback.',
+          why: 'Gamified labs bridge the gap between reading a textbook and doing the actual work.',
+          guides: [
+            { name: 'TryHackMe: Complete Beginner Pathway' },
+            { name: 'OverTheWire: Bandit Level 0 to 20 Walkthrough' },
+            { name: 'PicoCTF: Friendly High School & College CTF Challenges' }
+          ],
+          pitfall: 'Don\'t jump straight into HackTheBox Hard machines on day one. You will feel frustrated. Stick with TryHackMe guided rooms until your foundations are rock solid.'
+        },
+        'node-7': {
+          badge: 'STEP 07',
+          title: 'Common Attacks Explained Simply',
+          desc: 'Demystify phishing vectors, brute force password attacks, and straightforward web bugs like SQL Injection and XSS without mathematical jargon.',
+          why: 'Security teams don\'t expect entry-level hires to write complex zero-day exploits. They expect you to understand how everyday attacks work so you can recognize malicious activity.',
+          guides: [
+            { name: 'PortSwigger Web Security Academy (Free OWASP Labs)' },
+            { name: 'TryHackMe: Web Fundamentals Beginner Room' },
+            { name: 'OWASP Top 10 Official Visual Cheat Sheet' }
+          ],
+          pitfall: 'Don\'t memorize attack payloads blindly or try to learn 5 programming languages simultaneously. Understand the logic of why an attack succeeds.'
+        },
+        'node-8': {
+          badge: 'STEP 08',
+          title: 'First Beginner Certification Milestone',
+          desc: 'Study for and pass CompTIA Security+ (SY0-701) or complete the Google Cybersecurity Certificate to pass recruiter screen filters.',
+          why: 'HR recruiters use certifications as keyword filters. Having Security+ on your LinkedIn profile will drastically increase recruiter outreach.',
+          guides: [
+            { name: 'Professor Messer Security+ SY0-701 Free Video Playlist' },
+            { name: 'Google Cybersecurity Professional Certificate (Coursera)' },
+            { name: 'CompTIA Security+ Official Exam Objectives Breakdown' }
+          ],
+          pitfall: 'Don\'t collect 6 random beginner certifications. One respected baseline cert (like Security+) paired with hands-on lab proof is infinitely better.'
+        },
+        'node-9': {
+          badge: 'PATH A',
+          title: 'Junior SOC Analyst (Blue Team / Defense)',
+          desc: 'Master the daily tasks of a defender: reading security logs, filtering false positives, triaging phishing reports, and using SIEMs like Splunk.',
+          why: 'SOC Analyst Tier 1 is one of the highest-volume entry-level cybersecurity roles in the market today.',
+          guides: [
+            { name: 'LetsDefend.io: Blue Team Simulator for Beginners' },
+            { name: 'Splunk Free 7-Day Fundamentals & Search Tutorial' },
+            { name: 'Blue Team Labs Online (BTLO) Junior Investigation' }
+          ],
+          pitfall: 'Don\'t just click around in SIEM dashboards—make sure you understand which Windows Event IDs (like 4624 for successful logon, 4625 for failure) matter.'
+        },
+        'node-10': {
+          badge: 'PATH B',
+          title: 'Junior Penetration Tester (Red Team / Offense)',
+          desc: 'Learn ethical discovery: port scanning with Nmap, finding outdated software, running Nessus, and basic privilege escalation methodology.',
+          why: 'Offensive knowledge makes you a sharper security analyst and prepares you for junior pentesting roles or security engineering.',
+          guides: [
+            { name: 'TCM Security: Practical Ethical Hacking Starter' },
+            { name: 'TryHackMe Junior Penetration Tester Learning Path' },
+            { name: 'HackTheBox Starting Point Tier 1 & Tier 2' }
+          ],
+          pitfall: 'Never attack or scan systems you do not have explicit written permission to test. Always use authorized labs like TryHackMe.'
+        },
+        'node-11': {
+          badge: 'PATH C',
+          title: 'Junior GRC & IT Auditor (Governance & Risk)',
+          desc: 'Focus on policies, regulatory frameworks (NIST CSF, ISO 27001), evaluating third-party vendor risks, and auditing access permissions.',
+          why: 'GRC roles are ideal for individuals who prefer structured problem solving, auditing, and organizational communication over coding.',
+          guides: [
+            { name: 'NIST Cybersecurity Framework (CSF 2.0) Quick Start Guide' },
+            { name: 'ISO/IEC 27001 Overview for IT Beginners' },
+            { name: 'AuditBoard: What Does an IT Auditor Do Daily?' }
+          ],
+          pitfall: 'Don\'t view compliance as boring paperwork—GRC professionals are the strategists who ensure companies don\'t get fined millions of dollars.'
+        },
+        'node-12': {
+          badge: 'STEP 11',
+          title: 'Building a GitHub / Notion Proof of Work',
+          desc: 'Create a clean, well-formatted public portfolio documenting your lab walk-throughs, home lab setup diagrams, and lessons learned.',
+          why: 'When applying with no direct job title experience, your portfolio is your tangible proof that you can actually do the job on day one.',
+          guides: [
+            { name: 'How to Write a Great Cybersecurity Lab Write-Up' },
+            { name: 'GitHub Markdown Guide for Technical Portfolios' },
+            { name: 'Free Notion Security Portfolio Template' }
+          ],
+          pitfall: 'Don\'t just copy-paste answers from other blogs. Write in your own words, especially what problems you encountered and how you solved them.'
+        },
+        'node-13': {
+          badge: 'STEP 12',
+          title: 'Home Lab Storytelling & Resume Optimization',
+          desc: 'Format your resume around practical skills, home lab configurations, and relevant transferable soft skills from past non-tech jobs.',
+          why: 'In interviews, when asked "Tell me about a time you solved a technical issue," you can talk passionately about troubleshooting your home lab.',
+          guides: [
+            { name: 'Cybersecurity Resume Template for Career Switchers' },
+            { name: 'How to Confidently Discuss Your Home Lab in Interviews' },
+            { name: 'Top 25 Entry-Level SOC Analyst Interview Questions' }
+          ],
+          pitfall: 'Don\'t hide previous career experience (like retail or hospitality). Highlight your communication, pressure management, and troubleshooting attitude!'
+        }
+      };
+
+      const nodeCards = document.querySelectorAll('.node-card');
+      const badgeEl = document.getElementById('hud-badge');
+      const titleEl = document.getElementById('hud-node-title');
+      const descEl = document.getElementById('hud-node-desc');
+      const whyEl = document.getElementById('hud-why');
+      const guidesEl = document.getElementById('hud-guides');
+      const pitfallEl = document.getElementById('hud-pitfall');
+
+      nodeCards.forEach(card => {
+        card.addEventListener('click', () => {
+          nodeCards.forEach(c => {
+            c.classList.remove('ring-1', 'ring-primary-container', 'shadow-[0_0_24px_rgba(0,243,255,0.25)]');
+          });
+          card.classList.add('ring-1', 'ring-primary-container', 'shadow-[0_0_24px_rgba(0,243,255,0.25)]');
+
+          const nodeId = card.getAttribute('data-node');
+          const data = nodeData[nodeId];
+          if (!data) return;
+
+          badgeEl.textContent = data.badge;
+          titleEl.textContent = data.title;
+          descEl.textContent = data.desc;
+          whyEl.textContent = data.why;
+          pitfallEl.textContent = data.pitfall;
+
+          guidesEl.innerHTML = data.guides.map(guide => `
+            <a href="#" class="flex items-center justify-between p-2 rounded bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface border border-surface-container-highest/40">
+              <span class="font-body-sm text-body-sm">${guide.name}</span>
+              <span class="material-symbols-outlined text-[16px] text-primary-container">open_in_new</span>
+            </a>
+          `).join('');
+        });
+      });
+
+      // Interactive Checklist Counter Logic
+      const checkboxes = document.querySelectorAll('.checklist-item');
+      const counterEl = document.getElementById('checklist-counter');
+      const barEl = document.getElementById('checklist-bar');
+
+      function updateChecklist() {
+        const total = checkboxes.length;
+        const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+        counterEl.textContent = `${checked} / ${total} COMPLETED`;
+        const percentage = (checked / total) * 100;
+        barEl.style.width = `${percentage}%`;
+      }
+
+      checkboxes.forEach(cb => {
+        cb.addEventListener('change', updateChecklist);
+      });
+
+      // Track switcher tabs handling
+      const tabs = document.querySelectorAll('.track-tab');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => {
+            t.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_16px_rgba(0,243,255,0.35)]');
+            t.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          tab.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          tab.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-[0_0_16px_rgba(0,243,255,0.35)]');
+
+          const track = tab.getAttribute('data-track');
+          if (track === 'soc') {
+            document.querySelector('[data-node="node-9"]')?.click();
+          } else if (track === 'pentest') {
+            document.querySelector('[data-node="node-10"]')?.click();
+          } else if (track === 'grc') {
+            document.querySelector('[data-node="node-11"]')?.click();
+          } else {
+            document.querySelector('[data-node="node-1"]')?.click();
+          }
+        });
+      });
+
+      // Action feedback buttons
+      const btnExport = document.getElementById('btn-export');
+      const btnFork = document.getElementById('btn-fork');
+      const btnShare = document.getElementById('btn-share');
+
+      btnExport.addEventListener('click', () => {
+        btnExport.innerHTML = '<span class="material-symbols-outlined text-[18px]">done</span><span>Checklist PDF Ready!</span>';
+        setTimeout(() => {
+          btnExport.innerHTML = '<span class="material-symbols-outlined text-[18px]">download</span><span>Download Beginner Checklist (PDF)</span>';
+        }, 2000);
+      });
+
+      btnFork.addEventListener('click', () => {
+        btnFork.innerHTML = '<span class="material-symbols-outlined text-[18px]">bookmark_added</span><span>Saved to Browser!</span>';
+        setTimeout(() => {
+          btnFork.innerHTML = '<span class="material-symbols-outlined text-[18px]">bookmark</span><span>Bookmark Progress</span>';
+        }, 2000);
+      });
+
+      btnShare.addEventListener('click', () => {
+        navigator.clipboard?.writeText(window.location.href);
+        btnShare.innerHTML = '<span class="material-symbols-outlined text-[18px]">link</span><span>Link Copied</span>';
+        setTimeout(() => {
+          btnShare.innerHTML = '<span class="material-symbols-outlined text-[18px]">share</span><span>Share Roadmap</span>';
+        }, 2000);
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl border-t border-surface-container-high/40"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">COMMUNITY ADVISORY</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-secondary-container text-on-secondary-container">OPEN TO ALL LEARNERS</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-code-md text-code-md"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">school</span><span class="font-label-xs text-label-xs text-secondary-fixed">MENTOR TIP:</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">30 minutes of hands-on Linux lab practice daily is worth 5 hours of passive reading.</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">BEGINNER TRACK: ACTIVE</span><span class="font-label-xs text-label-xs text-secondary-fixed">GUIDE VERSION: 2025.1</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Empowering aspiring cybersecurity specialists worldwide with transparent, accessible, and structured zero-to-employed roadmaps.</p><div class="flex flex-wrap gap-space-xs mt-space-xs"><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">COMPTIA SEC+</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">GOOGLE CYBER CERT</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">TRYHACKME PATHWAYS</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">NIST CSF</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Beginner Tracks</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="beginner-track" href="#">Phase 0: Fundamentals</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="intermediate-track" href="#">Phase 1: Practical Labs</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="advanced-track" href="#">Phase 2: Blue Team SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cloud-sec-track" href="#">Phase 2: Pentest Red Team</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="malware-analysis-track" href="#">Phase 3: Proof of Work</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Free Learning Labs</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="virtual-cyber-range-&amp;-labs" href="#">TryHackMe Pre-Security</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="interactive-roadmaps" href="#">OverTheWire Bandit Guide</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="threat-telemetry" href="#">PortSwigger Web Academy</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cve-database" href="#">Professor Messer Playlists</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="certifications-&amp;-careers" href="#">VirtualBox Lab Setup Guide</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Community &amp; Support</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Beginner Study Discord</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Resume Review Forum</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Mentorship Matching</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Home Lab Showcase</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Weekly Q&amp;A Sessions</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs border-t border-surface-container-high/40"><span class="font-code-md text-code-md text-outline">KATAKSH CYBERTECH CAREER INITIATIVE © 2025</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">NO CONFUSION. NO GATEKEEPING. DESIGNED FOR ASPIRING PROFESSIONALS FROM ALL BACKGROUNDS.</p></div></footer></body></html>

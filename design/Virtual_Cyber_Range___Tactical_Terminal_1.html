@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#33353b","on-secondary-fixed":"#002110","on-primary-fixed":"#002022","outline-variant":"#3a494b","on-background":"#e2e2ea","tertiary-container":"#f1d1ff","tertiary-fixed-dim":"#e5b5ff","inverse-primary":"#00696f","inverse-surface":"#e2e2ea","on-primary":"#00373a","outline":"#849495","error":"#ffb4ab","secondary-fixed-dim":"#00e38b","surface-bright":"#37393f","primary-container":"#00f3ff","secondary":"#f5fff4","primary-fixed-dim":"#00dce6","surface-tint":"#00dce6","tertiary-fixed":"#f4d9ff","on-tertiary-fixed-variant":"#7000a8","secondary-fixed":"#56ffa8","secondary-container":"#16ff9e","background":"#111319","surface-container":"#1d2025","surface-container-low":"#191c21","primary":"#e3fdff","on-tertiary-container":"#9500df","on-error-container":"#ffdad6","primary-fixed":"#6ff6ff","on-surface-variant":"#b9cacb","surface-container-high":"#282a30","on-error":"#690005","surface-dim":"#111319","on-primary-container":"#006b71","surface":"#111319","on-surface":"#e2e2ea","surface-container-lowest":"#0c0e13","inverse-on-surface":"#2e3036","on-tertiary":"#4e0078","on-secondary-container":"#007243","on-primary-fixed-variant":"#004f53","surface-container-highest":"#33353b","on-tertiary-fixed":"#30004b","error-container":"#93000a","tertiary":"#fff6fd","on-secondary-fixed-variant":"#00522f","on-secondary":"#00391f"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem","space-md":"1rem","gutter-mobile":"0.75rem","margin":"2rem","margin-mobile":"1rem","space-lg":"1.5rem"},fontFamily:{"headline-sm":["Syne"],"display-lg":["Syne"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["JetBrains Mono"],"headline-xl":["Syne"],"headline-lg":["Syne"],"label-md":["JetBrains Mono"],"label-xs":["JetBrains Mono"],"headline-xl-mobile":["Syne"],"headline-lg-mobile":["Syne"],"code-md":["JetBrains Mono"],"display-lg-mobile":["Syne"]},fontSize:{"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["13px",{"lineHeight":"18px","letterSpacing":"0.06em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"label-xs":["9px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"code-md":["14px",{"lineHeight":"22px","fontWeight":"500"}],"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.6)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="Kataksh Cybertech Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAIujkfMaRoOc2KoSBYQpWXqZPS_98z-JHu9swoARU8v6kP-t9i01TowiJCJu_HBnlj-U2JEFwynazBgr-9cQL8-E9zI1MkvwjJPj6Mohgb31ECTaGJ-tvJnNhlA7qVYSJ3Ol2FuWXBtFNhz0qj9Ms0yXQnHagk1x5sBxJuxjy1HE3PvRScp8Ck9jUTk6CJ2RLZM2O1tbMrA4Qz-4Fx4CkYgozMwqp3FE_ZrK-uCc3E"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><div class="flex items-center gap-space-xs mt-0.5"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span class="font-label-xs text-label-xs uppercase px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed tracking-widest">SYS.ONLINE v4.2</span></div></div></div><nav class="hidden 2xl:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-low" data-active-classes="text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]"><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="cybersecurity-hub" href="#">Hub</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="red-team" href="#">Red Team</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="dfir" href="#">DFIR &amp; Labs</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="grc" href="#">GRC Matrix</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="mind-map" href="#">Role Mind-Map</a><a class="px-space-sm py-space-xs rounded-lg font-label-md text-label-md uppercase tracking-wider text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" data-path="resource-vault" href="#">Vault</a><a aria-current="page" class="px-space-sm py-space-xs rounded-lg uppercase tracking-wider transition-all whitespace-nowrap text-primary-container bg-surface-container-high font-semibold shadow-[0_0_12px_rgba(0,243,255,0.2)]" data-path="cyber-range" href="#">Cyber Range</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant font-code-md text-code-md cursor-pointer hover:text-primary transition-colors"><span class="font-label-xs text-label-xs text-outline">CMD</span><span class="font-code-md text-code-md tracking-tight">[ Ctrl + K ]</span></div><div class="hidden sm:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-error-container/20 shadow-[0_0_15px_rgba(255,180,171,0.25)]"><span class="h-2 w-2 rounded-full bg-error animate-pulse"></span><span class="font-label-xs text-label-xs tracking-wider uppercase text-error">Threat Level: ELEVATED</span></div><a class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-[0_0_16px_rgba(0,243,255,0.4)] hover:shadow-[0_0_24px_rgba(0,243,255,0.7)] hover:bg-primary transition-all duration-200 flex items-center gap-space-xs" data-path="cyber-range" href="#"><span class="material-symbols-outlined text-[16px]">terminal</span><span>Access Terminal</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Command Telemetry Bar -->
+<section class="w-full px-margin py-space-md bg-surface-container-lowest shadow-xl relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary-container/5 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-primary-container/10 text-primary-container tracking-widest font-bold">TACTICAL_GRID // VIRTUAL RANGE 4.8</span>
+<span class="font-label-xs text-label-xs text-outline">//</span>
+<span class="font-label-xs text-label-xs uppercase text-secondary-fixed tracking-widest flex items-center gap-1">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary-container animate-ping"></span>
+            LIVE HYPERVISOR V2.9
+          </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight">
+          Virtual Cyber Range <span class="text-outline-variant font-light">&amp;</span> Live Attack Matrix
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Isolated high-fidelity enterprise subnetworks. Emulate nation-state offensive vectors, execute real-time payload binaries, and intercept kernel-level exploit traces in isolated VLAN sandboxes.
+        </p>
+</div>
+<!-- Quick Telemetry HUD Gauges -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm bg-surface-container-low p-space-sm rounded-xl shadow-inner">
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">Sandboxes</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">28</span>
+<span class="font-label-xs text-label-xs text-secondary-container">ONLINE</span>
+</div>
+<span class="font-label-xs text-label-xs text-on-surface-variant/70 mt-0.5">VLAN: Enclave 09-D</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">Target Enclaves</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-secondary-container font-bold">AIRGAP</span>
+</div>
+<span class="font-label-xs text-label-xs text-on-surface-variant/70 mt-0.5">VxLAN Isolation 100%</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">Botnet Swarm</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-on-surface-variant font-bold">STANDBY</span>
+</div>
+<span class="font-label-xs text-label-xs text-outline mt-0.5">DDoS Vector Muted</span>
+</div>
+<div class="flex flex-col p-space-xs bg-surface-container rounded">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-wider">Hypervisor Uptime</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-primary-fixed-dim font-bold">99.98%</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary-fixed mt-0.5">Telemetry: 14ms</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Operations Deck: Split Terminal & Live Target Map -->
+<section class="w-full px-margin py-space-lg max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Top Action Ribbon -->
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container p-space-sm rounded-xl shadow-lg">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-outline uppercase tracking-widest mr-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary-container">bolt</span>
+          QUICK TACTICAL DISPATCH:
+        </span>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-xs text-label-xs uppercase tracking-wider transition-colors shadow-sm flex items-center gap-1" onclick="runSimulatedCommand('nmap -sS -sV -O -p- 10.240.12.0/24')">
+<span class="material-symbols-outlined text-[13px]">radar</span>
+<span>Nmap Syn-Sweep</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-xs text-label-xs uppercase tracking-wider transition-colors shadow-sm flex items-center gap-1" onclick="runSimulatedCommand('hydra -L targets/users.txt -P rockyou.txt 10.240.12.45 smb -t 16')">
+<span class="material-symbols-outlined text-[13px]">lock_open</span>
+<span>Hydra Kerberos Attack</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-error font-label-xs text-label-xs uppercase tracking-wider transition-colors shadow-sm flex items-center gap-1" onclick="runSimulatedCommand('msfconsole -q -x &quot;use exploit/multi/handler; set PAYLOAD windows/x64/meterpreter/reverse_tcp; exploit&quot;')">
+<span class="material-symbols-outlined text-[13px]">coronavirus</span>
+<span>Deploy Reverse Shell</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-secondary-container font-label-xs text-label-xs uppercase tracking-wider transition-colors shadow-sm flex items-center gap-1" onclick="runSimulatedCommand('volatility -f memdump.raw --profile=Win10x64 malfind')">
+<span class="material-symbols-outlined text-[13px]">memory</span>
+<span>Memory Volatility Triaging</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface font-label-xs text-label-xs uppercase tracking-wider transition-colors shadow-sm flex items-center gap-1" onclick="runSimulatedCommand('suricata-tail -i eth0 -k')">
+<span class="material-symbols-outlined text-[13px]">stream</span>
+<span>Suricata IDS Stream</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs ml-auto">
+<button class="px-space-sm py-1.5 rounded bg-surface-container-low hover:bg-surface-variant text-on-surface font-label-xs text-label-xs uppercase tracking-wider transition-colors flex items-center gap-1 shadow-sm" onclick="openCredentialsModal()">
+<span class="material-symbols-outlined text-[15px] text-primary-container">key</span>
+<span>SSH Keys &amp; Credentials</span>
+</button>
+<button class="px-space-md py-1.5 rounded bg-primary-container hover:bg-primary text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-lg shadow-primary-container/20 transition-all flex items-center gap-1.5" id="deploySandboxBtn" onclick="deployNewSandbox()">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span id="deployBtnText">Provision Fresh Sandbox</span>
+</button>
+</div>
+</div>
+<!-- Main Workspace Grid: Interactive Terminal (7 Col) + Target Topology HUD (5 Col) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Interactive Virtual Terminal -->
+<div class="lg:col-span-7 flex flex-col bg-surface-container-lowest rounded-xl shadow-2xl overflow-hidden min-h-[460px]">
+<!-- Terminal Titlebar -->
+<div class="h-10 bg-surface-container-low px-space-md flex items-center justify-between select-none">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-outline inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-container inline-block"></span>
+<span class="ml-space-sm font-label-xs text-label-xs text-on-surface-variant">tty1 // operator@kataksh-range: /opt/tactical/arsenal</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-xs text-label-xs text-secondary-container flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+              ENCLAVE: ONLINE
+            </span>
+<button class="text-outline hover:text-on-surface transition-colors" onclick="clearTerminal()" title="Clear Terminal Buffer">
+<span class="material-symbols-outlined text-[16px]">cleaning_services</span>
+</button>
+</div>
+</div>
+<!-- Terminal Output Stream Body -->
+<div class="flex-1 p-space-md font-code-md text-code-md text-on-surface space-y-2 overflow-y-auto max-h-[380px] bg-surface-container-lowest" id="terminalStream">
+<div class="text-on-surface-variant font-label-xs text-label-xs tracking-wider">
+            KATAKSH CYBERTECH OS v4.9.12-x86_64-hardened (VIRTUAL RANGE INSTANCE #2819)<br/>
+            [+] Cryptographic hardware root-of-trust verified: SHA256[e4b029ff10...]<br/>
+            [+] Network sandbox isolated. Default route mapped to 10.240.12.1 virtual gateway.<br/>
+            [i] Type <span class="text-primary-container font-bold">help</span> or click tactical dispatch buttons above to launch operations.
+          </div>
+<div class="pt-2 text-primary">
+<span class="text-secondary-container font-bold">operator@kataksh-range</span>:<span class="text-primary-fixed-dim">~</span>$ <span class="text-on-surface">nmap -sn 10.240.12.0/24</span>
+</div>
+<div class="text-on-surface-variant font-code-md text-code-md leading-relaxed whitespace-pre-wrap">Starting Nmap 7.94 ( https://nmap.org ) at 2025-02-23 04:12 UTC
+Nmap scan report for dc01.enclave.kataksh.local (10.240.12.10) [Active Directory DC]
+Nmap scan report for plc-modbus.enclave.kataksh.local (10.240.12.80) [Siemens S7-1200 Emulated]
+Nmap scan report for api-gateway.internal (10.240.12.105) [OWASP BOLA Vulnerable Target]
+Nmap scan report for vault-storage.s3-mock (10.240.12.204) [Cloud IAM Emulation Node]
+Nmap done: 256 IP addresses (4 hosts up) scanned in 0.84 seconds.</div>
+</div>
+<!-- Interactive Terminal Prompt Input Bar -->
+<div class="p-space-sm bg-surface-container-low flex items-center gap-space-xs">
+<span class="font-code-md text-code-md text-secondary-container font-bold pl-2 shrink-0">operator@kataksh-range:~$</span>
+<form class="w-full flex items-center" onsubmit="handleCommandSubmit(event)">
+<input autocomplete="off" class="w-full bg-transparent border-0 focus:outline-none focus:ring-0 text-primary font-code-md text-code-md px-2 placeholder:text-outline/50" id="terminalInput" placeholder="Enter tactical command (e.g., nmap, hydra, metasploit, status, clear)..." spellcheck="false" type="text"/>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-primary font-label-xs text-label-xs uppercase transition-colors shrink-0" type="submit">
+              EXEC
+            </button>
+</form>
+</div>
+</div>
+<!-- Right HUD: Live Target Topology & Threat Matrix -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Live Target Node Topology Visualizer -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[18px]">hub</span>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Live Enclave Topology</span>
+</div>
+<span class="font-label-xs text-label-xs text-secondary-container px-2 py-0.5 rounded bg-secondary-container/10">SUBSET // 10.240.12.0/24</span>
+</div>
+<!-- Inline Topology SVG Map -->
+<div class="w-full h-44 bg-surface-container-lowest rounded-lg p-2 my-2 relative overflow-hidden flex items-center justify-center">
+<svg class="w-full h-full text-outline-variant" fill="none" viewbox="0 0 400 160" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid lines -->
+<path d="M10 80 H390 M200 10 V150" stroke="currentColor" stroke-dasharray="2 4" stroke-opacity="0.3"></path>
+<!-- Connection conduits -->
+<path d="M50 80 L130 40 L240 40 L340 70" stroke="#00f3ff" stroke-opacity="0.6" stroke-width="1.5"></path>
+<path d="M50 80 L130 120 L250 120 L340 90" stroke="#16ff9e" stroke-opacity="0.6" stroke-width="1.5"></path>
+<path d="M130 40 L130 120" stroke="#ff4757" stroke-dasharray="3 3" stroke-width="1"></path>
+<!-- Node: Attacker Origin -->
+<circle cx="50" cy="80" fill="#0c1017" r="14" stroke="#00f3ff" stroke-width="2"></circle>
+<text fill="#e3fdff" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="50" y="83">ATTK</text>
+<text fill="#b9cacb" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="50" y="105">10.240.12.5</text>
+<!-- Node: Target Active Directory -->
+<circle cx="130" cy="40" fill="#0c1017" r="12" stroke="#ff4757" stroke-width="2"></circle>
+<text fill="#ffdad6" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="130" y="43">DC01</text>
+<text fill="#b9cacb" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="130" y="25">10.240.12.10</text>
+<!-- Node: API Gateway -->
+<circle cx="240" cy="40" fill="#0c1017" r="11" stroke="#00f3ff" stroke-width="1.5"></circle>
+<text fill="#00f3ff" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="240" y="43">API-GW</text>
+<!-- Node: SCADA Modbus PLC -->
+<circle cx="130" cy="120" fill="#0c1017" r="12" stroke="#16ff9e" stroke-width="2"></circle>
+<text fill="#16ff9e" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="130" y="123">PLC-01</text>
+<text fill="#b9cacb" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="130" y="142">10.240.12.80</text>
+<!-- Node: Cloud Storage / IAM -->
+<circle cx="250" cy="120" fill="#0c1017" r="11" stroke="#e5b5ff" stroke-width="1.5"></circle>
+<text fill="#e5b5ff" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="250" y="123">S3-IAM</text>
+<!-- Destination: Ransomware Honeynet -->
+<circle cx="340" cy="80" fill="#0c1017" r="15" stroke="#ff4757" stroke-width="2"></circle>
+<text fill="#ff4757" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="340" y="83">EXPLOIT</text>
+<text fill="#b9cacb" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="340" y="106">C2 Vector</text>
+</svg>
+<div class="absolute bottom-1 right-2 font-label-xs text-label-xs text-outline">LATENCY: 14ms (RTT)</div>
+</div>
+<!-- Active Sandbox Metrics -->
+<div class="grid grid-cols-3 gap-space-xs mt-1">
+<div class="bg-surface-container p-2 rounded">
+<span class="font-label-xs text-label-xs text-outline block">VLAN Firewall</span>
+<span class="font-label-md text-label-md text-secondary-container font-semibold">Strict Airgap</span>
+</div>
+<div class="bg-surface-container p-2 rounded">
+<span class="font-label-xs text-label-xs text-outline block">RAM Allocated</span>
+<span class="font-label-md text-label-md text-primary font-semibold">64 GB ECC</span>
+</div>
+<div class="bg-surface-container p-2 rounded">
+<span class="font-label-xs text-label-xs text-outline block">vCPUs Engaged</span>
+<span class="font-label-md text-label-md text-primary-fixed-dim font-semibold">16 Threads</span>
+</div>
+</div>
+</div>
+<!-- MITRE ATT&CK Matrix Ticker -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs text-primary font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-error">security</span>
+              MITRE ATT&amp;CK Live TTP Vector
+            </span>
+<span class="font-label-xs text-label-xs text-outline">TACTIC: TA0006 / CRED-ACCESS</span>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-on-surface-variant font-code-md text-code-md bg-surface-container p-1.5 rounded">
+<span class="text-error font-semibold">T1558.003</span>
+<span class="truncate max-w-[200px] text-on-surface">Kerberoasting (SPN Request)</span>
+<span class="font-label-xs text-label-xs text-secondary-fixed">CAPTURED</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-code-md text-code-md bg-surface-container p-1.5 rounded">
+<span class="text-primary-container font-semibold">T1078.004</span>
+<span class="truncate max-w-[200px] text-on-surface">Cloud Service Account Token</span>
+<span class="font-label-xs text-label-xs text-error">EXPLOITED</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-code-md text-code-md bg-surface-container p-1.5 rounded">
+<span class="text-secondary-container font-semibold">T1059.001</span>
+<span class="truncate max-w-[200px] text-on-surface">PowerShell Reverse Payload</span>
+<span class="font-label-xs text-label-xs text-outline">TRACED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cyber Range Scenario Modules & Live Sandboxes -->
+<section class="w-full px-margin py-space-xl max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-xs text-label-xs text-secondary-container uppercase tracking-widest font-bold">OFFENSIVE &amp; DEFENSIVE GAUNTLETS</span>
+<span class="text-outline font-label-xs text-label-xs">//</span>
+<span class="font-label-xs text-label-xs text-on-surface-variant uppercase">MISSION CATALOG</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">
+          High-Stakes Live Combat Scenarios
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Deploy hardened sandbox instances equipped with custom hypervisor introspection tools, mock crown-jewel assets, and full telemetry logging.
+        </p>
+</div>
+<!-- Filter Controls -->
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-lg">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-primary font-label-xs text-label-xs uppercase font-semibold">All Modules</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-xs text-label-xs uppercase transition-colors">Offensive Red</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-xs text-label-xs uppercase transition-colors">Defensive SOC</button>
+<button class="px-space-sm py-1 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-xs text-label-xs uppercase transition-colors">SCADA/OT</button>
+</div>
+</div>
+<!-- Scenarios Grid: Bento Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Scenario Alpha: Active Directory Forest Takeover -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between group hover:shadow-2xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 rounded-full bg-error/10 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-error-container/20 text-error font-bold tracking-wider">DIFFICULTY: HARD</span>
+<span class="font-label-xs text-label-xs text-outline">VLAN: #SEC-AD-01</span>
+</div>
+<!-- Scenario Visual Asset -->
+<div class="w-full h-36 rounded-lg overflow-hidden relative shadow-md bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-tech server room rack with glowing red cyber intrusion diagnostics and digital network cables inside an isolated dark security facility in cyan and obsidian lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsKD8u3xapaXrtG9C52Spki00Pzf4t2IIHIXAfR2Er7p1YNQUtikonLRCmdRZLGetGIfH0iZbOnlL3jPmBREK2nV322Ql9J5z5EEOyEH4XwFsNMwY_lJnnVDCH76wHUTscmpyiysTQyXM5aQQJKngP2_qqnzBkvn9wRm_6nULkUVAanZJt0RMweffOqQrazo53G52hrGKbAiO6uXYTap4HfPf06KarO70Imr592rA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-2 left-2 flex items-center gap-1 font-label-xs text-label-xs text-primary-container bg-surface-container-lowest/80 px-2 py-0.5 rounded backdrop-blur">
+<span class="material-symbols-outlined text-[14px]">domain</span>
+<span>FOREST: KATAKSH.LOCAL</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold group-hover:text-primary-container transition-colors">
+              Active Directory Forest Takeover
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Perform reconnaissance against an isolated multi-domain Windows forest. Execute Kerberoasting to acquire Service Principal Account hashes, crack offline tickets, and orchestrate DCSync replication escalation to Domain Admin.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 font-label-xs text-label-xs text-on-surface-variant">
+<span class="px-2 py-0.5 rounded bg-surface-container">Kerberos</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">BloodHound</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">DCSync</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Mimikatz</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md border-0 bg-surface-container-lowest -mx-space-md -mb-space-md p-space-md">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">EST. TIME</span>
+<span class="font-code-md text-code-md text-primary font-bold">1h 45m</span>
+</div>
+<button class="px-space-md py-2 rounded bg-primary-container hover:bg-primary text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold transition-all shadow-md flex items-center gap-1" onclick="launchScenario('Active Directory Forest Takeover', '10.240.12.10')">
+<span>Spin Up VM</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Scenario Beta: Enterprise Ransomware Triage -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between group hover:shadow-2xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 rounded-full bg-error-container/20 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-error text-on-error font-bold tracking-wider">DIFFICULTY: INSANE</span>
+<span class="font-label-xs text-label-xs text-secondary-container">BLUE TEAM / DFIR</span>
+</div>
+<div class="w-full h-36 rounded-lg overflow-hidden relative shadow-md bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic digital forensics workstation with memory dump hex code strings, dark obsidian aesthetics, neon amber and alert red cryptographic warning prompts on multiple curved glass displays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjRq3EQp-iZJO6jjLeHydc5-cuqyvniKtSzm4l_LWt4c0QzeYxqid_q4GHvyh4JHRoTRmgDTJ8CwWyMFHAUM2hvnY7BwHdv23rPM-zeGoufdt_eZPA1pkRhpBypdFw3RqX2ZGLfUFVoxhL0scQrEaNs3i4vGDB5vHXPfn-qjwf0evhirmng5BiiDvkGyC9FfY3wVKHXINZ0tmgsNw79UHr1HUxTiPUGfNoIbRc4yI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-2 left-2 flex items-center gap-1 font-label-xs text-label-xs text-error bg-surface-container-lowest/80 px-2 py-0.5 rounded backdrop-blur">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+<span>LOCKBIT-V4 PAYLOAD ACTIVE</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold group-hover:text-primary-container transition-colors">
+              Enterprise Ransomware Triage
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Ransomware process is executing across 14 simulated hypervisor nodes. Cut egress network connectivity, isolate the patient zero endpoint, capture live volatile memory, and extract AES-256 decryption keys before file encryption completes.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 font-label-xs text-label-xs text-on-surface-variant">
+<span class="px-2 py-0.5 rounded bg-surface-container">Volatility 3</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Ghidra</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Memory Forensics</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Suricata</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md border-0 bg-surface-container-lowest -mx-space-md -mb-space-md p-space-md">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">EST. TIME</span>
+<span class="font-code-md text-code-md text-primary font-bold">2h 30m</span>
+</div>
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-md text-label-md uppercase tracking-wider font-bold transition-all shadow-md flex items-center gap-1" onclick="launchScenario('Enterprise Ransomware Triage', '10.240.12.99')">
+<span>Mount Snapshot</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Scenario Gamma: OWASP API Breach & BOLA -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between group hover:shadow-2xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 rounded-full bg-primary-container/10 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-secondary-container/20 text-secondary-container font-bold tracking-wider">DIFFICULTY: MEDIUM</span>
+<span class="font-label-xs text-label-xs text-outline">REST / GRAPHQL</span>
+</div>
+<div class="w-full h-36 rounded-lg overflow-hidden relative shadow-md bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern cyber software development interface with highlighted JSON tokens, glowing cyan API gateways, and authorization vulnerability alerts on dark glass screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA235XnqdGS4FKX2P8MPWn4ai6O2Dh-6LYFRUAGv2n1AWZMVDr85a5RlXAceGEr2l3YB34_mMDSMBBNekgwsBYaWgdauhOrmLr8oh3ifnfVTZLmYJZgms2TJl116cH6Pd_CdYYzR6dMNXjPDSDRNIAZ1Wqt03rKgxDN64OTrwOPKg0XR1WwMFC_051VFd1N6eAzL_DZun57VdEiKrxmNoI0DmVLD_Pbgv_Tzqzgx_w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+<div class="absolute bottom-2 left-2 flex items-center gap-1 font-label-xs text-label-xs text-primary bg-surface-container-lowest/80 px-2 py-0.5 rounded backdrop-blur">
+<span class="material-symbols-outlined text-[14px]">api</span>
+<span>API V2 ENDPOINT</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold group-hover:text-primary-container transition-colors">
+              OWASP API Breach &amp; BOLA
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+              Intercept microservice REST API calls to discover Broken Object Level Authorization flaws. Reverse engineer JWT signature verification routines, forge elevated tenant tokens, and extract 120,000 synthetic patient records.
+            </p>
+</div>
+<div class="flex flex-wrap gap-1 font-label-xs text-label-xs text-on-surface-variant">
+<span class="px-2 py-0.5 rounded bg-surface-container">Burp Suite</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Postman</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">JWT Replay</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">IDOR/BOLA</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md border-0 bg-surface-container-lowest -mx-space-md -mb-space-md p-space-md">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">EST. TIME</span>
+<span class="font-code-md text-code-md text-primary font-bold">45m</span>
+</div>
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-md text-label-md uppercase tracking-wider font-bold transition-all shadow-md flex items-center gap-1" onclick="launchScenario('OWASP API Breach &amp; BOLA', '10.240.12.105')">
+<span>Spin Up VM</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Scenario Delta: Cloud IAM Privilege Escalation -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between group hover:shadow-2xl transition-all duration-300 relative overflow-hidden">
+<div class="absolute -right-8 -top-8 w-24 h-24 rounded-full bg-primary-fixed-dim/10 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-error-container/20 text-error font-bold tracking-wider">DIFFICULTY: HARD</span>
+<span class="font-label-xs text-label-xs text-outline">AWS/GCP EMULATION</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]">cloud_sync</span>
+<span class="font-label-xs text-label-xs uppercase tracking-wider font-bold">Cloud Security Matrix</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold group-hover:text-primary-container transition-colors">
+              Cloud IAM Privilege Escalation
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Initial compromise of a serverless micro-instance with read-only IAM privileges. Exploit a misconfigured policy permission matrix (`iam:PassRole`, `lambda:UpdateFunctionCode`) to bypass boundary limits and pivot to Organization Administrator.
+            </p>
+</div>
+<!-- Micro Terminal Snippet -->
+<div class="bg-surface-container-lowest p-2 rounded font-code-md text-code-md text-outline-variant">
+<span class="text-secondary-fixed">$</span> aws sts get-caller-identity<br/>
+<span class="text-primary-container">"Arn": "arn:aws:iam::112233445566:role/LambdaWorker"</span>
+</div>
+<div class="flex flex-wrap gap-1 font-label-xs text-label-xs text-on-surface-variant">
+<span class="px-2 py-0.5 rounded bg-surface-container">Pacu</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">ScoutSuite</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">IAM Policy</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Lambda Pivot</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-lowest -mx-space-md -mb-space-md p-space-md">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">CONTAINER ID</span>
+<span class="font-code-md text-code-md text-primary font-bold">#CNTR-IAM-88</span>
+</div>
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-md text-label-md uppercase tracking-wider font-bold transition-all shadow-md flex items-center gap-1" onclick="launchScenario('Cloud IAM Privilege Escalation', '10.240.12.204')">
+<span>Spin Up VM</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Scenario Epsilon: Industrial SCADA Modbus Interception -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-xl flex flex-col justify-between group hover:shadow-2xl transition-all duration-300 relative overflow-hidden lg:col-span-2">
+<div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-secondary-container/10 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-xs text-label-xs uppercase px-2 py-0.5 rounded bg-secondary-container/20 text-secondary-container font-bold tracking-wider">DIFFICULTY: EXPERT</span>
+<span class="font-label-xs text-label-xs text-primary-container">CRITICAL INFRASTRUCTURE / OT LAB</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold group-hover:text-primary-container transition-colors">
+                Industrial SCADA Modbus Interception
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Enter an air-gapped simulated water treatment supervisory control system. Inject crafted TCP Modbus function codes (0x05 Write Single Coil) to override centrifugal water pump safety governors without tripping local safety relay sensors.
+              </p>
+<div class="flex flex-wrap gap-1 font-label-xs text-label-xs text-on-surface-variant mt-auto">
+<span class="px-2 py-0.5 rounded bg-surface-container">Modbus TCP</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Scapy</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Wireshark / TShark</span>
+<span class="px-2 py-0.5 rounded bg-surface-container">Siemens S7 Protocol</span>
+</div>
+</div>
+<!-- SCADA Telemetry Visual Mini-Dashboard -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline font-label-xs text-label-xs">
+<span>SIMULATED PLC REGISTERS</span>
+<span class="text-secondary-fixed">LIVE REPLICATION</span>
+</div>
+<div class="grid grid-cols-2 gap-2 my-2 font-code-md text-code-md">
+<div class="bg-surface-container p-2 rounded">
+<span class="text-outline font-label-xs text-label-xs block">Coil 0001 (Valve A)</span>
+<span class="text-secondary-container font-bold">STATE: 0x01 [OPEN]</span>
+</div>
+<div class="bg-surface-container p-2 rounded">
+<span class="text-outline font-label-xs text-label-xs block">Coil 0002 (Governor)</span>
+<span class="text-error font-bold">STATE: 0x00 [ALERT]</span>
+</div>
+<div class="bg-surface-container p-2 rounded">
+<span class="text-outline font-label-xs text-label-xs block">Register 40001 (RPM)</span>
+<span class="text-primary font-bold">3,850 RPM (HIGH)</span>
+</div>
+<div class="bg-surface-container p-2 rounded">
+<span class="text-outline font-label-xs text-label-xs block">Modbus Port</span>
+<span class="text-primary font-bold">TCP :502 LISTENING</span>
+</div>
+</div>
+<span class="font-label-xs text-label-xs text-outline-variant">Integrity verification checksum: OK (CRC-16 Modbus)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md bg-surface-container-lowest -mx-space-md -mb-space-md p-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">TARGET PLC</span>
+<span class="font-code-md text-code-md text-primary font-bold">10.240.12.80</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-xs text-label-xs text-outline">EST. TIME</span>
+<span class="font-code-md text-code-md text-primary font-bold">1h 15m</span>
+</div>
+</div>
+<button class="px-space-md py-2 rounded bg-primary-container hover:bg-primary text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold transition-all shadow-md flex items-center gap-1" onclick="launchScenario('Industrial SCADA Modbus Interception', '10.240.12.80')">
+<span>Spin Up VM</span>
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Live DEFCON Threat Feed & Real-Time MITRE Telemetry Streaming -->
+<section class="w-full px-margin py-space-xl bg-surface-container-lowest shadow-2xl">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-error text-[18px] animate-pulse">crisis_alert</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-error font-bold">DEFCON-3 THREAT INTELLIGENCE STREAM</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">
+            Real-Time Tactical Exploit Telemetry
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+            Live telemetry captured from honeypot perimeter sensors and multi-tenant cyber range attack traces worldwide.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-xs text-label-xs text-secondary-fixed flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+            SYNC: SOCKET CONNECTED
+          </span>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-xs text-label-xs uppercase tracking-wider transition-colors" onclick="pauseTelemetryStream(this)">
+            Pause Feed
+          </button>
+</div>
+</div>
+<!-- Live Stream Table / Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Live Alert 1 -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-lg flex flex-col justify-between gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-error text-on-error uppercase">CRITICAL CVSS 9.8</span>
+<span class="font-label-xs text-label-xs text-outline">00:03s AGO</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-code-md text-code-md text-primary font-bold">CVE-2025-1049 (Apache Path Traversal)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Inbound automated exploitation attempt targeting legacy Tomcat reverse proxies. Payload successfully sandboxed by WAF.
+            </p>
+</div>
+<div class="pt-space-xs font-label-xs text-label-xs text-on-surface-variant flex items-center justify-between bg-surface-container p-2 rounded">
+<span>SOURCE: 185.220.101.5</span>
+<span class="text-secondary-fixed font-bold">MITIGATED // SINKHOLED</span>
+</div>
+</div>
+<!-- Live Alert 2 -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-lg flex flex-col justify-between gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-secondary-container/20 text-secondary-container uppercase">INSPECTION EVENT</span>
+<span class="font-label-xs text-label-xs text-outline">00:18s AGO</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-code-md text-code-md text-primary font-bold">Honeytoken Access Detected</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Canary AWS access key `AKIAIOSFODNN7EXAMPLE` queried from external proxy IP. Automated forensic snapshot invoked.
+            </p>
+</div>
+<div class="pt-space-xs font-label-xs text-label-xs text-on-surface-variant flex items-center justify-between bg-surface-container p-2 rounded">
+<span>CANARY ID: #CAN-9021</span>
+<span class="text-primary-container font-bold">FORENSIC SNAPSHOT OK</span>
+</div>
+</div>
+<!-- Live Alert 3 -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-lg flex flex-col justify-between gap-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-tertiary-container/30 text-tertiary-fixed font-bold uppercase">MALWARE EXTRACTION</span>
+<span class="font-label-xs text-label-xs text-outline">00:44s AGO</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-code-md text-code-md text-primary font-bold">Golang Ransomware Dropper</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Binary uploaded to Cyber Range Sandbox #04. Static string decompilation indicates C2 endpoint hardcoded to `.onion` relay.
+            </p>
+</div>
+<div class="pt-space-xs font-label-xs text-label-xs text-on-surface-variant flex items-center justify-between bg-surface-container p-2 rounded">
+<span>HASH: 8f44d18...</span>
+<span class="text-secondary-container font-bold">ANALYSIS QUEUE 100%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sandbox Provisioning & Teardown Management Console -->
+<section class="w-full px-margin py-space-xl max-w-7xl mx-auto flex flex-col gap-space-md">
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-2 max-w-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[20px]">tune</span>
+<span class="font-label-xs text-label-xs uppercase tracking-widest text-primary-container font-bold">HYPERVISOR CONTAINER CONTROLS</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary font-bold">
+          Manage Your Isolated Virtual Enclave
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Each training sandbox operates on an ephemeral KVM/Docker hypervisor node. All memory state, network packet captures, and logs are automatically encrypted with your private ephemeral key.
+        </p>
+<div class="flex items-center gap-space-md pt-2">
+<div class="flex items-center gap-1.5 font-label-xs text-label-xs text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Zero Persistence Guarantee</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-xs text-label-xs text-primary-container">
+<span class="material-symbols-outlined text-[16px]">speed</span>
+<span>Spawn Time: &lt; 2.4s</span>
+</div>
+</div>
+</div>
+<!-- Controls Action Cluster -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm shrink-0">
+<button class="px-space-lg py-3 rounded-lg bg-primary-container hover:bg-primary text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold shadow-xl shadow-primary-container/20 transition-all flex items-center justify-center gap-2" onclick="deployNewSandbox()">
+<span class="material-symbols-outlined text-[18px]">add_box</span>
+<span>Deploy Fresh Sandbox Node</span>
+</button>
+<button class="px-space-lg py-3 rounded-lg bg-error-container/20 hover:bg-error hover:text-on-error text-error font-label-md text-label-md uppercase tracking-wider font-bold transition-all flex items-center justify-center gap-2" onclick="teardownSandboxes()">
+<span class="material-symbols-outlined text-[18px]">delete_sweep</span>
+<span>Purge All Active Enclaves</span>
+</button>
+<button class="px-space-lg py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-xs text-label-xs uppercase tracking-wider transition-all flex items-center justify-center gap-1.5" onclick="openCredentialsModal()">
+<span class="material-symbols-outlined text-[16px]">vpn_key</span>
+<span>Show SSH / WireGuard Configs</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Ephemeral Credentials Modal Overlay (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-surface-container-lowest/80 backdrop-blur-md hidden items-center justify-center p-space-md" id="credentialsModal">
+<div class="bg-surface-container-low max-w-xl w-full rounded-xl p-space-lg shadow-2xl flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-container text-[20px]">vpn_key</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Range Access Credentials</span>
+</div>
+<button class="text-outline hover:text-on-surface" onclick="closeCredentialsModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Use these credentials to connect your local terminal or Kali Linux VM directly into your isolated range subnet via WireGuard or SSH tunneling.
+      </p>
+<div class="space-y-space-sm">
+<div class="bg-surface-container p-space-sm rounded">
+<span class="font-label-xs text-label-xs text-outline block">SSH COMMAND</span>
+<code class="font-code-md text-code-md text-primary-container select-all block mt-1">ssh operator@vpn.range.kataksh.net -p 443 -i ~/.ssh/kataksh_id_ed25519</code>
+</div>
+<div class="bg-surface-container p-space-sm rounded">
+<span class="font-label-xs text-label-xs text-outline block">EPHEMERAL ROOT TOKEN (EXPIRES IN 58m)</span>
+<code class="font-code-md text-code-md text-secondary-container select-all block mt-1">ktk_live_49f82bc710ea4a8d05e26c6d09c2a6bf</code>
+</div>
+<div class="bg-surface-container p-space-sm rounded">
+<span class="font-label-xs text-label-xs text-outline block">VLAN WIREGUARD PEER IP</span>
+<code class="font-code-md text-code-md text-on-surface select-all block mt-1">10.240.12.5/24 (Tunnel: wg0)</code>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-xs text-label-xs uppercase" onclick="closeCredentialsModal()">
+          Dismiss
+        </button>
+<button class="px-space-md py-2 rounded bg-primary-container hover:bg-primary text-on-primary-container font-label-md text-label-md uppercase font-bold" onclick="copyCredentialsToast()">
+          Copy All Configs
+        </button>
+</div>
+</div>
+</div>
+<!-- Notification Toast Container -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toastNotification">
+<div class="bg-surface-container-high px-space-md py- space-sm rounded-lg shadow-2xl flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary-container">check_circle</span>
+<span id="toastMessage">Operation executed successfully</span>
+</div>
+</div>
+</div>
+<!-- Terminal and Simulation Scripting -->
+<script>
+  function showToast(msg) {
+    const toast = document.getElementById('toastNotification');
+    const label = document.getElementById('toastMessage');
+    if (!toast || !label) return;
+    label.innerText = msg;
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    setTimeout(() => {
+      toast.classList.add('translate-y-24', 'opacity-0');
+    }, 3200);
+  }
+
+  function appendToTerminal(htmlContent) {
+    const stream = document.getElementById('terminalStream');
+    if (!stream) return;
+    const div = document.createElement('div');
+    div.innerHTML = htmlContent;
+    stream.appendChild(div);
+    stream.scrollTop = stream.scrollHeight;
+  }
+
+  function runSimulatedCommand(cmdText) {
+    appendToTerminal(`
+      <div class="pt-2 text-primary">
+        <span class="text-secondary-container font-bold">operator@kataksh-range</span>:<span class="text-primary-fixed-dim">~</span>$ <span class="text-on-surface">${escapeHtml(cmdText)}</span>
+      </div>
+    `);
+
+    // Simulated execution latency
+    setTimeout(() => {
+      let output = '';
+      if (cmdText.includes('nmap')) {
+        output = `
+<div class="text-on-surface-variant font-code-md text-code-md leading-relaxed whitespace-pre-wrap">Starting Nmap SYN Stealth Scan against 10.240.12.0/24...
+Discovered open port 88/tcp (Kerberos) on 10.240.12.10
+Discovered open port 389/tcp (LDAP) on 10.240.12.10
+Discovered open port 502/tcp (Modbus) on 10.240.12.80
+Discovered open port 443/tcp (REST-API) on 10.240.12.105
+[+] 4 hosts responsive. VLAN perimeter filtered with 0 packet drops.</div>`;
+      } else if (cmdText.includes('hydra')) {
+        output = `
+<div class="text-on-surface-variant font-code-md text-code-md leading-relaxed whitespace-pre-wrap">Hydra v9.5 (c) 2025 by van Hauser / THC - Starting kerberos audit
+[DATA] attacking smb://10.240.12.45:445/
+[445][smb] host: 10.240.12.45   login: svc_backup   password: Password2024!
+[STATUS] 1 valid password found (elapsed: 00:00:04, rate: 84.2/sec)</div>`;
+      } else if (cmdText.includes('msfconsole')) {
+        output = `
+<div class="text-error font-code-md text-code-md leading-relaxed whitespace-pre-wrap">[*] Started reverse TCP handler on 10.240.12.5:4444
+[*] Sending stage (200774 bytes) to 10.240.12.99
+[*] Meterpreter session 1 opened (10.240.12.5:4444 -> 10.240.12.99:49218)
+meterpreter > getuid
+Server username: NT AUTHORITY\\SYSTEM</div>`;
+      } else if (cmdText.includes('volatility')) {
+        output = `
+<div class="text-secondary-container font-code-md text-code-md leading-relaxed whitespace-pre-wrap">Volatility 3 Framework 2.5.0
+Offset: 0x24a8000 | PID: 3412 (svchost_hidden.exe) | Protection: PAGE_EXECUTE_READWRITE
+Malfind heuristic: Injected PE header detected in heap memory region!
+Decrypted key candidates written to /tmp/carved_keys.bin</div>`;
+      } else if (cmdText.includes('suricata')) {
+        output = `
+<div class="text-on-surface-variant font-code-md text-code-md leading-relaxed whitespace-pre-wrap">[i] Suricata 7.0.2 [IDS Live Feed - Interface eth0]
+02/23/2025-04:15:02.192 [**] [1:2018959:4] ET EXPLOIT MS08-067 NetAPI Buffer Overflow [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 10.240.12.5:54992 -> 10.240.12.10:445</div>`;
+      } else {
+        output = `<div class="text-outline font-code-md text-code-md">Command executed. Sandbox state synchronized.</div>`;
+      }
+      appendToTerminal(output);
+      showToast(`Command "${cmdText.split(' ')[0]}" finished`);
+    }, 450);
+  }
+
+  function handleCommandSubmit(e) {
+    e.preventDefault();
+    const input = document.getElementById('terminalInput');
+    if (!input || !input.value.trim()) return;
+    const cmd = input.value.trim();
+    input.value = '';
+
+    if (cmd.toLowerCase() === 'clear') {
+      clearTerminal();
+      return;
+    }
+
+    if (cmd.toLowerCase() === 'help') {
+      appendToTerminal(`
+        <div class="pt-2 text-primary font-code-md text-code-md">
+          Available range commands:<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">nmap</span> - Run port audit on virtual enclave<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">hydra</span> - Execute dictionary authentication audit<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">msfconsole</span> - Launch exploitation framework<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">volatility</span> - Inspect memory dump artifacts<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">status</span> - View virtual sandbox health telemetry<br/>
+          &nbsp;&bull; <span class="text-primary-container font-bold">clear</span> - Flush terminal view buffer
+        </div>
+      `);
+      return;
+    }
+
+    if (cmd.toLowerCase() === 'status') {
+      appendToTerminal(`
+        <div class="pt-2 text-secondary-fixed font-code-md text-code-md">
+          [+] HYPERVISOR: KVM Node #09 Online (14ms latency)<br/>
+          [+] SANDBOXES: 28 Online / 0 Compromised permanently<br/>
+          [+] AIRGAP VLAN: 10.240.12.0/24 (Strict Enclave)
+        </div>
+      `);
+      return;
+    }
+
+    runSimulatedCommand(cmd);
+  }
+
+  function clearTerminal() {
+    const stream = document.getElementById('terminalStream');
+    if (!stream) return;
+    stream.innerHTML = `
+      <div class="text-on-surface-variant font-label-xs text-label-xs tracking-wider">
+        [+] Terminal buffer reset. Hypervisor connection preserved.
+      </div>
+    `;
+    showToast('Terminal buffer cleared');
+  }
+
+  function launchScenario(name, ip) {
+    runSimulatedCommand(`provision-scenario --target "${name}" --ip ${ip}`);
+    showToast(`Spinning up VM for: ${name}`);
+  }
+
+  function deployNewSandbox() {
+    const btn = document.getElementById('deployBtnText');
+    if (btn) btn.innerText = 'Allocating Hypervisor...';
+    showToast('Allocating dedicated KVM sandbox...');
+
+    setTimeout(() => {
+      if (btn) btn.innerText = 'Provision Fresh Sandbox';
+      appendToTerminal(`
+        <div class="text-secondary-fixed font-code-md text-code-md pt-2">
+          [+] New ephemeral container provisioned: #CNTR-KATAKSH-${Math.floor(1000 + Math.random() * 9000)}<br/>
+          [+] Assigned IP: 10.240.12.${Math.floor(150 + Math.random() * 50)}<br/>
+          [+] Cryptographic telemetry bridge ready.
+        </div>
+      `);
+      showToast('Sandbox successfully initialized');
+    }, 1200);
+  }
+
+  function teardownSandboxes() {
+    if (confirm('Are you sure you want to terminate and purge all running cyber range virtual sandboxes?')) {
+      showToast('Purging enclaves and shredding cryptographic states...');
+      appendToTerminal(`
+        <div class="text-error font-code-md text-code-md pt-2">
+          [!] TEARDOWN ORDER ISSUED: Ephemeral volumes zero-wiped (DoD 5220.22-M).<br/>
+          [!] Hypervisor instances recycled.
+        </div>
+      `);
+    }
+  }
+
+  function pauseTelemetryStream(btn) {
+    if (btn.innerText.includes('Pause')) {
+      btn.innerText = 'Resume Feed';
+      showToast('Telemetry streaming paused');
+    } else {
+      btn.innerText = 'Pause Feed';
+      showToast('Telemetry streaming resumed');
+    }
+  }
+
+  function openCredentialsModal() {
+    const modal = document.getElementById('credentialsModal');
+    if (modal) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+  }
+
+  function closeCredentialsModal() {
+    const modal = document.getElementById('credentialsModal');
+    if (modal) {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+
+  function copyCredentialsToast() {
+    closeCredentialsModal();
+    showToast('Credentials copied to clipboard');
+  }
+
+  function escapeHtml(str) {
+    return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+</script></main><footer class="w-full bg-surface-container-lowest shadow-[0_-4px_30px_rgba(0,0,0,0.6)] mt-space-xl"><div class="w-full bg-surface-container-low px-margin py-space-sm flex flex-wrap items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-label-xs text-label-xs uppercase text-outline">DEFCON STATUS</span><span class="px-2 py-0.5 rounded font-label-xs text-label-xs font-bold bg-error text-on-error">DEFCON 3</span></div><div class="hidden md:flex items-center gap-space-xs text-on-surface-variant font-code-md text-code-md"><span class="material-symbols-outlined text-[16px] text-secondary-fixed">sensors</span><span class="font-label-xs text-label-xs text-secondary-fixed">FEED LIVE:</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">Active exploit detected CVE-2025-1049 (Zero-Day Apache Vector) | Node 04 Mitigated</span></div></div><div class="flex items-center gap-space-md"><span class="font-label-xs text-label-xs text-on-surface-variant">LATENCY: 14ms</span><span class="font-label-xs text-label-xs text-secondary-fixed">ENCRYPTION: AES-256-GCM</span></div></div><div class="w-full px-margin py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm tracking-wider text-primary font-bold">KATAKSH</span><span class="font-headline-sm text-headline-sm text-outline-variant font-light">//</span><span class="font-headline-sm text-headline-sm tracking-wider text-on-surface font-semibold">CYBERTECH</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Premier cybersecurity portal, specialized multi-domain roadmaps, and next-generation interactive cyber range engineered for defensive specialists and tactical operators.</p><div class="flex flex-wrap gap-space-xs mt-space-xs"><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">ISO/IEC 27001</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">SOC 2 TYPE II</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">NIST CSF 2.0</span><span class="px-2.5 py-1 rounded bg-surface-container font-label-xs text-label-xs text-on-surface-variant tracking-wider">MITRE ATT&amp;CK</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Core Domains</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="red-team" href="#">Red Team Operations</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blue-team" href="#">Blue Team &amp; SOC</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="dfir" href="#">DFIR &amp; Malware Lab</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="grc" href="#">GRC &amp; Risk Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Role Taxonomy Mind-Map</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Infrastructure</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cyber-range" href="#">Cyber Range Terminal</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Tactical Resource Vault</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cybersecurity-hub" href="#">Threat Intelligence Matrix</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resource-vault" href="#">Zero-Day Intelligence Feed</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="mind-map" href="#">Certification Matrix</a></div><div class="flex flex-col gap-space-sm"><span class="font-label-md text-label-md uppercase tracking-wider text-primary">Tactical Grid &amp; Comms</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Encrypted Matrix Channel</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Operations Discord Grid</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Security Bug Bounty</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">PGP Public Keyring</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Advisory Mailing List</a></div></div><div class="w-full px-margin py-space-md bg-surface-container-lowest flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-label-xs text-label-xs"><span class="font-code-md text-code-md text-outline">SHA256: 48e89f2a03cf68b1a8d05e26c6d09c2a6bf9973273e970a2eb2d4869bbd1f9dc</span><p class="text-center md:text-right font-body-sm text-body-sm text-outline">RESTRICTED ENVIRONMENT. ALL TELEMETRY LOGGED. UNAUTHORIZED BREACH ATTEMPTS ARE MITIGATED AND PROSECUTED UNDER COMPUTER FRAUD AND ABUSE ACT (CFAA).</p></div></footer></body></html>
