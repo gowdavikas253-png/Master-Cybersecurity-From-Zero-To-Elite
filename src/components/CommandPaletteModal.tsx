@@ -129,12 +129,20 @@ export function CommandPaletteModal({
       },
       {
         id: 'nav-range',
-        label: 'Virtual Cyber Range — Tactical Terminal Sandbox',
-        category: 'SANDBOX',
-        shortcut: 'TERM',
+        label: 'Practice Labs & Simulated Demo Terminal',
+        category: 'LAB DIRECTORY',
+        shortcut: 'LABS',
         icon: 'terminal',
         accent: 'text-secondary-container',
         action: () => onNavigate('cyber-range'),
+      },
+      {
+        id: 'nav-privacy',
+        label: 'Privacy Policy & Educational Disclaimer',
+        category: 'LEGAL & NOTICE',
+        icon: 'gavel',
+        accent: 'text-tertiary-container',
+        action: () => onNavigate('privacy'),
       },
       {
         id: 'act-audio',
@@ -249,7 +257,7 @@ export function CommandPaletteModal({
               <strong className="text-primary-container">Ctrl+M</strong> Toggle Audio
             </span>
             <span>
-              <strong className="text-primary-container">1–5</strong> Launch Range VM (In Range)
+              <strong className="text-primary-container">Esc</strong> Close Palette
             </span>
           </div>
           <span className="text-secondary-fixed">KATAKSH // NAV_BUS</span>

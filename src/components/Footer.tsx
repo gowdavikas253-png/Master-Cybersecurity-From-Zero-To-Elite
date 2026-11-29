@@ -1,7 +1,9 @@
-import { MouseEvent } from 'react';
+import { MouseEvent, useState } from 'react';
+import { DISCLAIMER_PARAGRAPHS, DISCLAIMER_TITLE } from '../data/disclaimer';
 import { KATAKSH_LOGO_URL } from '../data/roadmapsData';
 import { AppView, DomainSubTab, RoadmapMode } from '../types/cyber';
 import { getViewHref } from '../utils/navigation';
+import { DisclaimerModal } from './DisclaimerModal';
 import { ResilientImage } from './ResilientImage';
 
 interface FooterProps {
@@ -9,6 +11,8 @@ interface FooterProps {
 }
 
 export function Footer({ onNavigate }: FooterProps) {
+  const [disclaimerOpen, setDisclaimerOpen] = useState(false);
+
   const handleLink = (
     e: MouseEvent<HTMLAnchorElement>,
     view: AppView,
@@ -22,19 +26,25 @@ export function Footer({ onNavigate }: FooterProps) {
 
   return (
     <footer className="border-t border-outline-variant/20 bg-surface-container-lowest">
-      {/* Live DEFCON Status Strip */}
+      {/* Educational Status Strip */}
       <div className="border-b border-outline-variant/15 bg-surface-container-low/70 py-3">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-margin-mobile md:px-margin">
           <div className="flex items-center gap-2 font-label-xs text-label-xs text-secondary-fixed">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-secondary-container" />
-            <span>KATAKSH GLOBAL OPS // DEFCON 3 // HYPERVISOR ENCLAVE ONLINE</span>
+            <span className="h-2 w-2 rounded-full bg-secondary-container" />
+            <span>KATAKSH CYBERTECH // EDUCATIONAL ROADMAP &amp; REAL LAB DIRECTORY</span>
           </div>
           <div className="flex flex-wrap items-center gap-3 font-label-xs text-label-xs text-outline">
-            <span>CVE-2025-21910 [MONITORED]</span>
+            <span>SIMULATED UI DEMOS ONLY</span>
             <span className="text-outline-variant">|</span>
             <span>MITRE ATT&amp;CK v16.1</span>
             <span className="text-outline-variant">|</span>
-            <span>UPTIME 99.98%</span>
+            <a
+              href={getViewHref('privacy')}
+              onClick={(e) => handleLink(e, 'privacy')}
+              className="text-primary-container hover:underline"
+            >
+              PRIVACY POLICY
+            </a>
           </div>
         </div>
       </div>
@@ -58,16 +68,16 @@ export function Footer({ onNavigate }: FooterProps) {
                   KATAKSH CYBERTECH
                 </div>
                 <div className="font-label-xs text-label-xs text-primary-container">
-                  UNIFIED ADVERSARY &amp; DEFENSE PORTAL
+                  CYBERSECURITY ROADMAPS &amp; PRACTICE HUB
                 </div>
               </div>
             </div>
             <p className="mt-4 max-w-md font-body-sm text-body-sm text-on-surface-variant">
-              Engineering elite cybersecurity readiness from complete zero-knowledge foundations to
-              adversary emulation, live forensic triage, and quantitative enterprise governance.
+              Educational cybersecurity career roadmaps, domain guides, curated training vault,
+              and links to official hands-on practice platforms.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              {['ISO/IEC 27001', 'SOC 2 TYPE II', 'NIST CSF 2.0', 'MITRE ATT&CK'].map((badge) => (
+              {['TRYHACKME', 'PORTSWIGGER ACADEMY', 'HACK THE BOX', 'NIST CSF 2.0'].map((badge) => (
                 <span
                   key={badge}
                   className="rounded border border-outline-variant/30 bg-surface-container px-2.5 py-1 font-label-xs text-label-xs text-on-surface-variant"
@@ -168,10 +178,10 @@ export function Footer({ onNavigate }: FooterProps) {
             </ul>
           </div>
 
-          {/* Operations & Labs */}
+          {/* Practice & Legal */}
           <div>
             <h4 className="mb-3 font-label-md text-label-md text-tertiary-container uppercase">
-              Operations &amp; Vault
+              Practice &amp; Legal
             </h4>
             <ul className="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
               <li>
@@ -180,7 +190,7 @@ export function Footer({ onNavigate }: FooterProps) {
                   onClick={(e) => handleLink(e, 'cyber-range')}
                   className="transition-colors hover:text-primary"
                 >
-                  Virtual Cyber Range
+                  Real Practice Labs &amp; Demo
                 </a>
               </li>
               <li>
@@ -194,37 +204,69 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href={getViewHref('domains', { domainSubTab: 'overview' })}
-                  onClick={(e) => handleLink(e, 'domains', { domainSubTab: 'overview' })}
+                  href={getViewHref('privacy')}
+                  onClick={(e) => handleLink(e, 'privacy')}
                   className="transition-colors hover:text-primary"
                 >
-                  Domain Deep-Dive Matrix
+                  Privacy Policy
                 </a>
               </li>
               <li>
-                <a
-                  href={getViewHref('hub')}
-                  onClick={(e) => handleLink(e, 'hub')}
-                  className="transition-colors hover:text-primary"
+                <button
+                  type="button"
+                  onClick={() => setDisclaimerOpen(true)}
+                  className="text-left transition-colors hover:text-tertiary-container"
                 >
-                  Command Center Overview
-                </a>
+                  Educational Disclaimer
+                </button>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-outline-variant/15 pt-6 font-label-xs text-label-xs text-outline sm:flex-row sm:items-center">
-          <div>
-            © {new Date().getFullYear()} KATAKSH CYBERTECH // ALL OPERATIONAL TELEMETRY ISOLATED
+        {/* Mandatory Educational Purpose & AI-Generated Content Disclaimer Banner */}
+        <div className="mt-8 rounded-xl border border-tertiary-container/30 bg-surface-container-low p-5">
+          <div className="font-label-xs text-label-xs text-tertiary-container uppercase">
+            {DISCLAIMER_TITLE}
           </div>
-          <div className="flex items-center gap-4">
+          <div className="mt-2 space-y-1 font-body-sm text-xs text-on-surface-variant">
+            {DISCLAIMER_PARAGRAPHS.map((line, idx) => (
+              <p key={idx}>{line}</p>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 border-t border-outline-variant/15 pt-6 font-label-xs text-label-xs text-outline sm:flex-row sm:items-center">
+          <div>
+            © {new Date().getFullYear()} KATAKSH CYBERTECH // AI-GENERATED EDUCATIONAL RESOURCE
+          </div>
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href={getViewHref('privacy')}
+              onClick={(e) => handleLink(e, 'privacy')}
+              className="text-primary-container hover:underline"
+            >
+              PRIVACY POLICY
+            </a>
+            <button
+              type="button"
+              onClick={() => setDisclaimerOpen(true)}
+              className="text-tertiary-container uppercase hover:underline"
+            >
+              DISCLAIMER
+            </button>
             <span>CTRL+K PALETTE</span>
             <span>CTRL+M AUDIO</span>
-            <span className="text-primary-container">AES-256-GCM SESSION</span>
           </div>
         </div>
       </div>
+
+      <DisclaimerModal
+        open={disclaimerOpen}
+        onAcknowledge={() => setDisclaimerOpen(false)}
+        onClose={() => setDisclaimerOpen(false)}
+      />
     </footer>
   );
 }
+

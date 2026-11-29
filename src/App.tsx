@@ -7,6 +7,7 @@ import { CyberRangeView } from './pages/CyberRangeView';
 import { DomainsView } from './pages/DomainsView';
 import { HubView } from './pages/HubView';
 import { MindMapView } from './pages/MindMapView';
+import { PrivacyPolicyView } from './pages/PrivacyPolicyView';
 import { RoadmapsView } from './pages/RoadmapsView';
 import { VaultView } from './pages/VaultView';
 import { AppView, DomainSubTab, RoadmapMode } from './types/cyber';
@@ -168,6 +169,9 @@ export default function App() {
             onToggleAudio={handleToggleAudio}
             onNotify={showToast}
           />
+        )}
+        {activeView === 'privacy' && (
+          <PrivacyPolicyView onNavigate={(view) => handleNavigate(view)} />
         )}
       </main>
 

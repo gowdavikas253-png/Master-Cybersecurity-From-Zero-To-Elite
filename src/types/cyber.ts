@@ -4,7 +4,8 @@ export type AppView =
   | 'domains'
   | 'mind-map'
   | 'vault'
-  | 'cyber-range';
+  | 'cyber-range'
+  | 'privacy';
 
 export type RoadmapMode = 'elite' | 'beginner' | 'guide';
 
@@ -112,6 +113,24 @@ export interface PractitionerReview {
   kei: string;
 }
 
+export interface RealLabLink {
+  label: string;
+  platform: string;
+  url: string;
+  tier?: 'Free' | 'Freemium' | 'Open Source';
+}
+
+export interface PracticePlatform {
+  id: string;
+  name: string;
+  badge: string;
+  focus: string;
+  description: string;
+  url: string;
+  primary?: boolean;
+  cost: string;
+}
+
 export interface RangeScenario {
   id: string;
   category: 'red' | 'blue' | 'dfir' | 'cloud' | 'ot';
@@ -127,6 +146,8 @@ export interface RangeScenario {
   fallbackIcon: string;
   fallbackGradient: string;
   command: string;
+  realLabs: RealLabLink[];
+  availabilityNote?: string;
 }
 
 export interface ThreatAlert {

@@ -63,8 +63,8 @@ export function HubView({ onNavigate }: HubViewProps) {
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl font-body-lg text-body-lg text-on-surface-variant">
-              An integrated command architecture uniting beginner zero-to-job pathways, 20 specialized
-              security roles, offensive/defensive war rooms, and live browser cyber ranges.
+              An educational cybersecurity roadmap and resource hub uniting beginner zero-to-job
+              pathways, 20 specialized security roles, domain guides, and verified real-lab links.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -87,7 +87,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 <span aria-hidden="true" className="material-symbols-outlined select-none text-[20px]">
                   terminal
                 </span>
-                <span>Launch Cyber Range</span>
+                <span>Real Labs &amp; Demo</span>
               </a>
 
               <a
@@ -126,9 +126,9 @@ export function HubView({ onNavigate }: HubViewProps) {
                 opts: { roadmapMode: 'elite' as RoadmapMode },
               },
               {
-                label: 'ISOLATED ENCLAVES',
-                value: '48',
-                sub: 'AD, Cloud & SCADA Sandboxes',
+                label: 'PRACTICE PATHS',
+                value: '5',
+                sub: 'Guided Real-Lab Directories',
                 icon: 'dns',
                 color: 'text-tertiary-container',
                 border: 'border-tertiary-container/25',
@@ -388,7 +388,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 <span className="h-2.5 w-2.5 rounded-full bg-primary-container" />
                 <span className="h-2.5 w-2.5 rounded-full bg-secondary-container" />
                 <span className="ml-2 font-label-md text-label-md text-on-surface">
-                  KALI-01 // QUICK TACTICAL DISPATCH
+                  TERMINAL PREVIEW (SIMULATED DEMO)
                 </span>
               </div>
               <a
@@ -396,7 +396,7 @@ export function HubView({ onNavigate }: HubViewProps) {
                 onClick={(e) => handleLink(e, 'cyber-range')}
                 className="font-label-xs text-label-xs text-primary-container uppercase hover:underline"
               >
-                Open Full Cyber Range →
+                Open Real Labs &amp; Demo →
               </a>
             </div>
 
@@ -482,14 +482,14 @@ export function HubView({ onNavigate }: HubViewProps) {
         <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-primary-container/35 bg-gradient-to-r from-surface-container-low via-surface-container to-surface-container-low p-8 lg:flex-row lg:items-center">
           <div>
             <div className="font-label-xs text-label-xs text-primary-container">
-              READY TO DEPLOY?
+              READY TO PRACTICE?
             </div>
             <h2 className="mt-2 font-headline-lg text-headline-lg text-on-surface">
-              Enter the Kataksh Tactical War Room
+              Explore Domain Playbooks &amp; Official Hands-On Labs
             </h2>
             <p className="mt-2 max-w-2xl font-body-md text-body-md text-on-surface-variant">
-              Run interactive exploits, inspect Windows forensic artifacts, model enterprise cyber
-              risk, or follow a personalized zero-to-elite roadmap.
+              Study forensic artifacts, model enterprise cyber risk, follow a zero-to-elite
+              roadmap, or launch real hands-on labs on TryHackMe and PortSwigger Academy.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
@@ -505,7 +505,7 @@ export function HubView({ onNavigate }: HubViewProps) {
               onClick={(e) => handleLink(e, 'cyber-range')}
               className="rounded-lg bg-primary-container px-6 py-3 font-label-md text-label-md font-bold text-on-primary-fixed uppercase shadow-[0_0_24px_rgba(0,243,255,0.28)] hover:bg-primary-fixed"
             >
-              Boot Enclave Terminal
+              Open Practice Labs &amp; Demo
             </a>
           </div>
         </div>

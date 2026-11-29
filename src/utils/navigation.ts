@@ -27,6 +27,7 @@ export function parseHashRoute(hash: string): {
   if (cleaned === 'mind-map') return { view: 'mind-map' };
   if (cleaned === 'vault') return { view: 'vault' };
   if (cleaned === 'cyber-range') return { view: 'cyber-range' };
+  if (cleaned === 'privacy' || cleaned === 'privacy-policy') return { view: 'privacy' };
 
   if (cleaned.startsWith('roadmaps')) {
     const sub = cleaned.split('/')[1] as RoadmapMode | undefined;

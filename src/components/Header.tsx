@@ -13,12 +13,12 @@ interface HeaderProps {
 }
 
 const NAV_ITEMS: { id: AppView; label: string }[] = [
-  { id: 'hub', label: 'Cybersecurity Hub' },
-  { id: 'roadmaps', label: 'Interactive Roadmaps' },
-  { id: 'domains', label: 'Security Domains' },
-  { id: 'mind-map', label: 'Role Mind-Map' },
-  { id: 'vault', label: 'Resource Vault' },
-  { id: 'cyber-range', label: 'Cyber Range' },
+  { id: 'hub', label: 'Hub' },
+  { id: 'roadmaps', label: 'Roadmaps' },
+  { id: 'domains', label: 'Domains' },
+  { id: 'mind-map', label: 'Mind-Map' },
+  { id: 'vault', label: 'Vault' },
+  { id: 'cyber-range', label: 'Practice Labs' },
 ];
 
 export function Header({
@@ -44,12 +44,12 @@ export function Header({
 
   return (
     <header className="fixed top-0 right-0 left-0 z-40 h-20 border-b border-outline-variant/20 bg-surface-container-lowest/85 backdrop-blur-xl">
-      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between px-margin-mobile md:px-margin">
+      <div className="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-4 px-margin-mobile md:px-margin">
         {/* Brand */}
         <a
           href={getViewHref('hub')}
           onClick={(e) => handleLinkClick(e, 'hub', true)}
-          className="group flex items-center gap-3 text-left"
+          className="group flex shrink-0 items-center gap-3 text-left"
         >
           <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-lg border border-primary-container/40 bg-surface-container-low shadow-[0_0_16px_rgba(0,243,255,0.2)] transition-transform group-hover:scale-105">
             <ResilientImage
@@ -64,14 +64,14 @@ export function Header({
               KATAKSH <span className="text-primary-container">// CYBERTECH</span>
             </div>
             <div className="mt-1 flex items-center gap-1.5 font-label-xs text-label-xs text-secondary-fixed">
-              <span className="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-secondary-container" />
-              <span>SYS.ONLINE v4.2</span>
+              <span className="inline-block h-1.5 w-1.5 rounded-full bg-secondary-container" />
+              <span>EDU HUB v4.2</span>
             </div>
           </div>
         </a>
 
         {/* Primary Desktop Navigation */}
-        <nav aria-label="Primary Navigation" className="hidden items-center gap-5 xl:flex">
+        <nav aria-label="Primary Navigation" className="hidden items-center gap-6 xl:flex">
           {NAV_ITEMS.map((item) => {
             const isActive = activeView === item.id;
             return (
@@ -80,7 +80,7 @@ export function Header({
                 href={getViewHref(item.id)}
                 aria-current={isActive ? 'page' : undefined}
                 onClick={(e) => handleLinkClick(e, item.id)}
-                className={`border-b-2 py-1 font-label-md text-label-md uppercase transition-colors ${
+                className={`whitespace-nowrap border-b-2 py-1 font-label-md text-label-md uppercase transition-colors ${
                   isActive
                     ? 'border-primary-container text-primary-container'
                     : 'border-transparent text-on-surface-variant hover:text-primary'
@@ -93,12 +93,12 @@ export function Header({
         </nav>
 
         {/* Right HUD Controls */}
-        <div className="flex items-center gap-2.5 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
           <button
             type="button"
             onClick={onOpenCommandPalette}
             title="Open Command Palette (Ctrl+K)"
-            className="hidden items-center gap-2 rounded-lg border border-outline-variant/40 bg-surface-container-low px-3 py-1.5 font-label-xs text-label-xs text-on-surface-variant transition-colors hover:border-primary-container/60 hover:text-primary md:flex"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-lg border border-outline-variant/40 bg-surface-container-low px-3 py-1.5 font-label-xs text-label-xs text-on-surface-variant transition-colors hover:border-primary-container/60 hover:text-primary md:flex"
           >
             <span
               aria-hidden="true"
@@ -116,7 +116,7 @@ export function Header({
             type="button"
             onClick={onToggleAudio}
             title="Toggle Audio FX (Ctrl+M)"
-            className={`flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 font-label-xs text-label-xs transition-colors ${
+            className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg border px-2.5 py-1.5 font-label-xs text-label-xs transition-colors ${
               audioEnabled
                 ? 'border-secondary-container/40 bg-secondary-container/10 text-secondary-fixed'
                 : 'border-outline-variant/40 bg-surface-container-low text-outline'
@@ -128,17 +128,12 @@ export function Header({
             <span className="hidden sm:inline">{audioEnabled ? 'FX ON' : 'MUTED'}</span>
           </button>
 
-          <div className="hidden items-center gap-2 rounded-full border border-error/30 bg-error-container/20 px-3 py-1.5 sm:flex">
-            <span className="h-2 w-2 animate-ping rounded-full bg-error" />
-            <span className="font-label-xs text-label-xs text-error">ELEVATED</span>
-          </div>
-
           <a
             href={getViewHref('cyber-range')}
             onClick={(e) => handleLinkClick(e, 'cyber-range', true)}
-            className="rounded-lg bg-primary-container px-4 py-2 font-label-md text-label-md font-bold text-on-primary-fixed uppercase shadow-[0_0_20px_rgba(0,243,255,0.28)] transition-all hover:bg-primary-fixed"
+            className="whitespace-nowrap rounded-lg bg-primary-container px-4 py-2 font-label-md text-label-md font-bold text-on-primary-fixed uppercase shadow-[0_0_20px_rgba(0,243,255,0.28)] transition-all hover:bg-primary-fixed"
           >
-            Access Terminal
+            Demo &amp; Labs
           </a>
 
           <button
